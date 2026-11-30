@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-11-30T13:10:36.200250+00:00",
+  "updatedAt": "2026-11-30T13:23:01.488763+00:00",
+  "manualVideoIds": [
+    "VlyXVW-4ATE"
+  ],
+  "unavailableManualIds": [],
   "note": "Discovery candidates; upload date is not verified release date. Search queries are not verified genres.",
   "videos": [
     {
       "id": "S9Fy-UbMvBI",
+      "manualSubmission": false,
       "title": "TECH HOUSE 2026 🔥 Dirty Basslines & Heavy Club Grooves | Underground DJ Mix",
       "channel": "ZYVEX",
       "channelId": "UCZIf39cAV-D_NbEvTRmIIAQ",
@@ -20,6 +25,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -27,6 +38,7 @@
     },
     {
       "id": "eU56XfPhehU",
+      "manualSubmission": false,
       "title": "Tech House Mix 2026 | Tech Rap | Rap Vocal EDM Mix | Tech House Playlist | Vol.6 | Part 2   #techrap",
       "channel": "WEEPZERO",
       "channelId": "UCKhy6u1fvcbJdZySyHlDIpQ",
@@ -43,6 +55,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -50,6 +68,7 @@
     },
     {
       "id": "eylIeRTwakI",
+      "manualSubmission": false,
       "title": "Raw Tech House Club Mix | DROVIX Express",
       "channel": "TECH HOUSE IDENTITY",
       "channelId": "UCyEDsqpzdH_27ZY4qvvvLcA",
@@ -66,6 +85,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -73,6 +98,7 @@
     },
     {
       "id": "c2gjeUEsKT0",
+      "manualSubmission": false,
       "title": "LATE NIGHT TECH HOUSE 🌑 Hypnotic Rhythms & Deep Bass | Underground Mix 2026 | Chill Club Vibes.",
       "channel": "OBSYRA - X",
       "channelId": "UCSLPyTm7AS6o5kSfgpqBJaw",
@@ -89,6 +115,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -96,6 +128,7 @@
     },
     {
       "id": "x-rqUzcMH6k",
+      "manualSubmission": false,
       "title": "Dark Tech House Mix | Hypnotic Deep Bass for Night Drives & Late-Night Focus",
       "channel": "Shadow House Mixes",
       "channelId": "UCpuAMXwSIWhMx_mn9wna_MA",
@@ -112,6 +145,12 @@
           "views": 2,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -119,6 +158,7 @@
     },
     {
       "id": "B8vTnGF5d_Q",
+      "manualSubmission": false,
       "title": "Velvet Skyline - Let the Feeling In | Vocal Deep House / Melodic House / Late Night Deep House",
       "channel": "Velvet Skyline Records",
       "channelId": "UCqIcl7fYJgulpz0mOh-tJgw",
@@ -135,6 +175,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -142,6 +188,7 @@
     },
     {
       "id": "LQHt3BAWyX0",
+      "manualSubmission": false,
       "title": "ETHAN KALIXA  - LET ME GO (extended remix)|Melodic Techno |New Release |2026",
       "channel": "Ethan Kalixa ",
       "channelId": "UCzRhGp7212KR_o6gBsMeMGw",
@@ -158,6 +205,12 @@
           "views": 10,
           "likes": 4,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 10,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -165,6 +218,7 @@
     },
     {
       "id": "FtMImLBgLN8",
+      "manualSubmission": false,
       "title": "Dark Tech House 2026 🖤 The Warm-Up Set Became the Main Event · Underground House Mix",
       "channel": "BLACKROOM HOUSE",
       "channelId": "UCNEyaZUBpWHDwbUNlDqSgSQ",
@@ -181,6 +235,12 @@
           "views": 4,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 4,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -188,6 +248,7 @@
     },
     {
       "id": "fP6wBS1JBkc",
+      "manualSubmission": false,
       "title": "AURENDEEP – Best Song of October (Vocal Deep House & Chill Drive)",
       "channel": "Auren Deep",
       "channelId": "UCU4csWQeoxTei_38R11odIA",
@@ -204,6 +265,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -211,6 +278,7 @@
     },
     {
       "id": "JTbEhGV3d0U",
+      "manualSubmission": false,
       "title": "Tech House Mix 2026 | Heavy Bass & Afterhours Minimal Bangers 🔥",
       "channel": "DJ MAVRO TH",
       "channelId": "UCSLI9_exHu07hrRG6d0kOuA",
@@ -227,6 +295,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -234,6 +308,7 @@
     },
     {
       "id": "5Rj4LeGwgpQ",
+      "manualSubmission": false,
       "title": "What So Not & Jack Blom - CANDY FLIPPING (Just A Gent Flip)",
       "channel": "Flip Nation",
       "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
@@ -250,6 +325,12 @@
           "views": 56,
           "likes": 4,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 64,
+          "likes": 5,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -257,6 +338,7 @@
     },
     {
       "id": "C-o6ZkvPDUU",
+      "manualSubmission": false,
       "title": "Deep House & Minimal Tech House Mix 2026 | NIGHT ROADS VOL. 3 | INFINITY ANTHEM",
       "channel": "INFINITY ANTHEM",
       "channelId": "UCxXhhAlpjLWRI5CI_twGAPw",
@@ -273,6 +355,12 @@
           "views": 4,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 4,
+          "likes": 2,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -280,6 +368,7 @@
     },
     {
       "id": "Y1XQ24lOZ0M",
+      "manualSubmission": false,
       "title": "SIRR",
       "channel": "Dj Aadoo",
       "channelId": "UCbVvcn7htv1Y6RLuG1v_--g",
@@ -296,6 +385,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -303,6 +398,7 @@
     },
     {
       "id": "WvLx1Z-dIjU",
+      "manualSubmission": false,
       "title": "Diwani - Arabic Techno House 2026 #shorts #clips",
       "channel": "Sabha Music",
       "channelId": "UC11DEeRuZ0Ei2QvDPSCuFKg",
@@ -319,6 +415,12 @@
           "views": 14,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 24,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -326,6 +428,7 @@
     },
     {
       "id": "dqvxUN0f3JI",
+      "manualSubmission": false,
       "title": "„Zeit, die nie vergeht“ (Deep House  Ambient Dub Techno Minimal Remix 2026)",
       "channel": "Icke der Dj",
       "channelId": "UCOdeZOBYaJcdan-at7zHwug",
@@ -342,6 +445,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -349,6 +458,7 @@
     },
     {
       "id": "g9dGC3Wpm2w",
+      "manualSubmission": false,
       "title": "DJ Xirako -Christmas Groove(Official Clip-vidéo #house #housemusic  #christmasmusic  #christmas   )",
       "channel": "DJ XIRAKO",
       "channelId": "UCY-BA3cC2tMHhsIj4B6AxrA",
@@ -365,6 +475,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -372,6 +488,7 @@
     },
     {
       "id": "uv01MzX5j4s",
+      "manualSubmission": false,
       "title": "Tech House Mix 2026 • Deep Minimal Grooves & Dark Club Vibes",
       "channel": "Tech House Melodic",
       "channelId": "UCdAUPgyQDMaOI6UejAuw8xQ",
@@ -388,6 +505,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -395,6 +518,7 @@
     },
     {
       "id": "rN5_Onh9hJo",
+      "manualSubmission": false,
       "title": "🚨 TECH HOUSE 2026 💣 Peak Time Party Mix | Explosive Club Energy | Best Techno Playlist l Noir Theory",
       "channel": "Noir Theory",
       "channelId": "UCbLWrSXw9Zz8Ug29HeWcYwQ",
@@ -411,6 +535,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -418,6 +548,7 @@
     },
     {
       "id": "OiMv543y2Uo",
+      "manualSubmission": false,
       "title": "Ibiza Sunset 🌊 | Euphoric Melodic Progressive House & Female Vocals Mix | LUNAR FLOW",
       "channel": "Lunar Flow",
       "channelId": "UCcOskm_UQjejff3CMXNanZg",
@@ -434,6 +565,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -441,6 +578,7 @@
     },
     {
       "id": "_b6wi9uuyzU",
+      "manualSubmission": false,
       "title": "When the beat drops and you forget everything ⚡️ #shorts #melodichouse #housemusic #progressivehouse",
       "channel": "Maxin",
       "channelId": "UCz7i__LO_qFyp23BFZQD3YQ",
@@ -457,6 +595,12 @@
           "views": 696,
           "likes": 4,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 724,
+          "likes": 4,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -464,6 +608,7 @@
     },
     {
       "id": "NCOCH3r2MfA",
+      "manualSubmission": false,
       "title": "Tech House Club Vibes 2026 Peak Time Energy",
       "channel": "Bass Theory Sessions 696",
       "channelId": "UCf0592tLx063AeRoS407AwQ",
@@ -480,6 +625,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -487,6 +638,7 @@
     },
     {
       "id": "SHaJdbe6eZk",
+      "manualSubmission": false,
       "title": "BLACK NEON SESSION 🖤 Hypnotic Acid Tech House Mix 2026 | NEON AFTERHOURS",
       "channel": "ELECTRO VISION",
       "channelId": "UC-3LRPaScsZWtoNL_BtL0kQ",
@@ -503,6 +655,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 7,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -510,6 +668,7 @@
     },
     {
       "id": "mmipjH9tqAw",
+      "manualSubmission": false,
       "title": "TECH HOUSE MUSIC 2026 💥 CLUB VIBES DJ SET | VELTRO",
       "channel": "VELTRO",
       "channelId": "UCpX-f2GH3pWxZFS1rqClMhg",
@@ -526,6 +685,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -533,6 +698,7 @@
     },
     {
       "id": "oeybVlTIqhE",
+      "manualSubmission": false,
       "title": "Tech House 2026 Best Mix VIRAL CLUB VIBES | Tech House Playlist | Techno Music",
       "channel": "BARTEX",
       "channelId": "UCdkLFM5W4Q9gBmc3lQAjdNg",
@@ -549,6 +715,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -556,6 +728,7 @@
     },
     {
       "id": "3PIbvgousWw",
+      "manualSubmission": false,
       "title": "Smoke Mood - Just Relax | Deep House Mix 🚘 Night Drive Vol  50",
       "channel": "Night Bill",
       "channelId": "UCXRX6aIBLf2ueZA5JiMnZQA",
@@ -572,6 +745,12 @@
           "views": 4,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -579,6 +758,7 @@
     },
     {
       "id": "bRX-KLybocQ",
+      "manualSubmission": false,
       "title": "Stay Until the Call to Morning — Mehmet Kustan | Arabic-English House",
       "channel": "Mehmet Kustan House",
       "channelId": "UC5Sti78B-KKnCAOLo6IlYfA",
@@ -595,6 +775,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -602,6 +788,7 @@
     },
     {
       "id": "nCx3Vvc8Jjg",
+      "manualSubmission": false,
       "title": "Phiwe Morris & SOTTO WHO? - Side Effects (Original Mix) - #afrohouse #thesacredtribe",
       "channel": "The Sacred Tribe",
       "channelId": "UCqrx9TyCXrykPcYcu8v9nWA",
@@ -618,6 +805,12 @@
           "views": 36,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 36,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -625,6 +818,7 @@
     },
     {
       "id": "L1NajC4h8ZU",
+      "manualSubmission": false,
       "title": "0h! Carol – Neil Sedaka (Afro House Remix) | 50s Classic Reimagined",
       "channel": "Amova",
       "channelId": "UC10C0tl8AcTPAS-wfruXIdw",
@@ -641,6 +835,12 @@
           "views": 223,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 229,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -648,6 +848,7 @@
     },
     {
       "id": "W0GW-YcErus",
+      "manualSubmission": false,
       "title": "UNDERGROUND TECH HOUSE 2026 🔥 Heavy Bass & Minimal Beats",
       "channel": "THYVQEN",
       "channelId": "UCq5-Ht3vWRg0AMIlIKPdh4w",
@@ -664,6 +865,12 @@
           "views": 16,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 16,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -671,6 +878,7 @@
     },
     {
       "id": "jNEDqF2Ih-E",
+      "manualSubmission": false,
       "title": "🌙 SAHARA NIGHTS 🔥 | Arabian Afro House 2026 | Deep Tribal Beats & Female Vocals | GLOBAL VIBE MUSIC",
       "channel": "GLOBAL VIBE MUSIC",
       "channelId": "UCDjvGKfJv-MYUTiVufQvx4g",
@@ -687,6 +895,12 @@
           "views": 7,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -694,6 +908,7 @@
     },
     {
       "id": "rC00bOJPVkY",
+      "manualSubmission": false,
       "title": "Djembe Session | 2026 Afro House Mix - Relaxing & Emotional Vibes 🌅✨",
       "channel": "Afro World Cup Beats",
       "channelId": "UCj1mvznsYSy7R7J8M08S8WA",
@@ -710,6 +925,12 @@
           "views": 46,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 46,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -717,6 +938,7 @@
     },
     {
       "id": "WRWtLAA_PSg",
+      "manualSubmission": false,
       "title": "GRAVENN-Roses  #melodictechno #technodance #electronicmusic",
       "channel": "GRAVENN",
       "channelId": "UCmhwdWsY6pUps10YQj6tZTA",
@@ -733,6 +955,12 @@
           "views": 30,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -740,6 +968,7 @@
     },
     {
       "id": "KR5SokVTl-4",
+      "manualSubmission": false,
       "title": "KSANYA 🔥 Loco Mía – Locomía (Disaia Edit) | Rave Tech-House #Shorts",
       "channel": "Ksanya",
       "channelId": "UC5jnGqXg4b0jQPrMVRtdFqQ",
@@ -756,6 +985,12 @@
           "views": 124,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 116,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -763,6 +998,7 @@
     },
     {
       "id": "CETIHq5ftjw",
+      "manualSubmission": false,
       "title": "DARK TECH HOUSE 🔥 Underground Grooves & Raw Basslines | Midnight Club Mix 2026",
       "channel": "NEXVORA-X_00",
       "channelId": "UC1MsfKmHOKPplDJgTG-4UMg",
@@ -779,6 +1015,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -786,6 +1028,7 @@
     },
     {
       "id": "0k95XU876OU",
+      "manualSubmission": false,
       "title": "Best Tech House 2026 🔥 Kitchen Session | KRAVZØN",
       "channel": "KRAVZØN",
       "channelId": "UCGg3eeIazRNqGrZHSQFDfsA",
@@ -802,6 +1045,12 @@
           "views": 22,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 22,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -809,6 +1058,7 @@
     },
     {
       "id": "HDLqsigw_Dg",
+      "manualSubmission": false,
       "title": "NIGHT PULSE | Underground Deep House & Tech House",
       "channel": "NØIRDEEP",
       "channelId": "UCLkQHYJxL_ZYco521RtGA1A",
@@ -825,6 +1075,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -832,6 +1088,7 @@
     },
     {
       "id": "lJcFZhL74DI",
+      "manualSubmission": false,
       "title": "Afro House / @flavorplusmusic, Beny Junior - Bailoteo (Radio Edit)",
       "channel": "Sunset Gathering ",
       "channelId": "UCItDWFg3zcQCC43qQejIzHA",
@@ -848,6 +1105,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -855,6 +1118,7 @@
     },
     {
       "id": "0W52KyE5BNQ",
+      "manualSubmission": false,
       "title": "Tech House Club Vibes MIX 2026 | MAINSTAGE HIGH FREQUENCY",
       "channel": "LUXORIA HOUSE",
       "channelId": "UC30K-W3owd-hCXLcox0IRMA",
@@ -871,6 +1135,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -878,6 +1148,7 @@
     },
     {
       "id": "nq97y12AW1k",
+      "manualSubmission": false,
       "title": "Flame - Davesoul, Mattia Vallenari | Club Diaspora Sound System #techhouse",
       "channel": "Club Diaspora",
       "channelId": "UC0_aNhBe2BAoslnABLTNO9A",
@@ -894,6 +1165,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -901,6 +1178,7 @@
     },
     {
       "id": "wGb_IiUR6Pw",
+      "manualSubmission": false,
       "title": "NOIR FREQUENCY – BLACK VELVET | Dark Afro House",
       "channel": "NOIR FREQUENCY",
       "channelId": "UCxiYIk2qIDCn0u1omlmIikA",
@@ -917,6 +1195,12 @@
           "views": 44,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 44,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -924,6 +1208,7 @@
     },
     {
       "id": "ek6WNevtOBU",
+      "manualSubmission": false,
       "title": "Who Is Tsuki?😱",
       "channel": "SUN SHI",
       "channelId": "UCAR7H8W0tski_N_oK6edCzw",
@@ -940,6 +1225,12 @@
           "views": 123,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 123,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -947,6 +1238,7 @@
     },
     {
       "id": "VDGo3XVLFGQ",
+      "manualSubmission": false,
       "title": "Tech House Mix 2026 | Heavy Bass & Afterhours Rush 🔥",
       "channel": "Low Note",
       "channelId": "UCaQ4SQ6kHgKGKLrd6Hl7Y8w",
@@ -963,6 +1255,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -970,6 +1268,7 @@
     },
     {
       "id": "9BIAX1TwRm4",
+      "manualSubmission": false,
       "title": "HYPNOTIC GROOVES ⚡ Dark Deep House & Tech House",
       "channel": "NIGHTVØID",
       "channelId": "UCRqdqXQ3MU77a_lMKvaEGtw",
@@ -986,6 +1285,12 @@
           "views": 50,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 68,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -993,6 +1298,7 @@
     },
     {
       "id": "3OaXmKPflFk",
+      "manualSubmission": false,
       "title": "Deep House Music for Late Night Coding 💻 Deep House Music Vibes",
       "channel": "Deep House Fire",
       "channelId": "UCYgOp84NEy3H3aSrCQQOPWA",
@@ -1009,6 +1315,12 @@
           "views": 308,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 319,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1016,6 +1328,7 @@
     },
     {
       "id": "SJUj4Fr1Ymo",
+      "manualSubmission": false,
       "title": "Ricky Martin – Livin' La Vida Loca 🔥 (Afro House Remix 2026) | Latin Party Vibes!",
       "channel": "AfroNova",
       "channelId": "UCQOnDgXkVceyWp0sqNygEJg",
@@ -1032,6 +1345,12 @@
           "views": 92,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 92,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1039,6 +1358,7 @@
     },
     {
       "id": "KjVYFnq6-70",
+      "manualSubmission": false,
       "title": "Midnight Vibe",
       "channel": "MrGagge",
       "channelId": "UClI-Q-mR3kjLi8RJj94d99A",
@@ -1055,6 +1375,12 @@
           "views": 44,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 89,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1062,6 +1388,7 @@
     },
     {
       "id": "jkn-H697-ZQ",
+      "manualSubmission": false,
       "title": "berko is not just playing 🔥She's controlling The Vibe |  #techno  #house #techhouse  #edit",
       "channel": "Music Astronaut ",
       "channelId": "UCvgkTWvJ01fU9yNerYNxNaA",
@@ -1078,6 +1405,12 @@
           "views": 342,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 359,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1085,6 +1418,7 @@
     },
     {
       "id": "cAzspSdSbo0",
+      "manualSubmission": false,
       "title": "\"Echoes of a Wild Paradise\" — Nomagandi (Original Mix) | Melodic Afro House",
       "channel": "Nomagandi",
       "channelId": "UC8r-owFjGQ7-yYEhPAz15tQ",
@@ -1102,6 +1436,12 @@
           "views": 1,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1109,6 +1449,7 @@
     },
     {
       "id": "kEZqoRz5Aps",
+      "manualSubmission": false,
       "title": "Isyaara Ka Jaadu 👽 | Afro Indian Tech House x Raga Beats | Late Night Party Mix",
       "channel": "ELARA RHYTHM",
       "channelId": "UCJyJ7wSakCTnvhEAWB_Q6Vg",
@@ -1125,6 +1466,12 @@
           "views": 1205,
           "likes": 12,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1266,
+          "likes": 12,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1132,6 +1479,7 @@
     },
     {
       "id": "dkyFSduWol8",
+      "manualSubmission": false,
       "title": "🚗 CAR MUSIC 2026 🔥 DEEP HOUSE MIX 💥 BASS BOOSTED 🔊 EDM 🎧 NIGHT DRIVE",
       "channel": "Bass Boostify",
       "channelId": "UCg65EqYturbCJw_9F-Ml_eg",
@@ -1148,6 +1496,12 @@
           "views": 4,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1155,6 +1509,7 @@
     },
     {
       "id": "e6HeH1NnUCM",
+      "manualSubmission": false,
       "title": "Best New Progressive House, Melodic House & Techno, Trance Mix 2026 | HFS Radio Show 98",
       "channel": "Hungry for Sounds",
       "channelId": "UCoj16n5VY5jPQ9q_iNVpoJA",
@@ -1172,6 +1527,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1179,6 +1540,7 @@
     },
     {
       "id": "qLEXPDDzrHI",
+      "manualSubmission": false,
       "title": "SALI-TA – THE DESERT NIGHT FLOWER | Afro House 2026 • Mystical African Soul",
       "channel": "Sali-Ta",
       "channelId": "UCuhshdVff7SPVEVzyfk6-AQ",
@@ -1195,6 +1557,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1202,6 +1570,7 @@
     },
     {
       "id": "dOhU7mK0924",
+      "manualSubmission": false,
       "title": "#DustOnFire 🔥 Two Souls, One Inferno | Deep Afro Tech House #TheFire #Shorts",
       "channel": "Maro El-Tony Music",
       "channelId": "UCuSedAPqPi6NWKJUzneef9A",
@@ -1218,6 +1587,12 @@
           "views": 2,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1225,6 +1600,7 @@
     },
     {
       "id": "xREDY_1Ht3s",
+      "manualSubmission": false,
       "title": "ZANDEO – SACRED RHYTHM & FIRE WITHIN | Hypnotic Afro House Extended Release 2026",
       "channel": "Z A N D E O",
       "channelId": "UCAsrc1-rBxlvvJEq-rummgw",
@@ -1241,6 +1617,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1248,6 +1630,7 @@
     },
     {
       "id": "2xsUtqI1Sw8",
+      "manualSubmission": false,
       "title": "Tech House Club Vibes MIX 2026 | HIGH FREQUENCY",
       "channel": "VEXORA",
       "channelId": "UCBqbM2C1If9OenBhqYbYAvA",
@@ -1264,6 +1647,12 @@
           "views": 64,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 62,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1271,6 +1660,7 @@
     },
     {
       "id": "KUh1x6vXIME",
+      "manualSubmission": false,
       "title": "Tech House Club Vibes 2026 | MINIMAL MIX",
       "channel": "ZORVEX",
       "channelId": "UCo8UVbAMBx4RDU8BPyZclwg",
@@ -1287,6 +1677,12 @@
           "views": 78,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 78,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1294,6 +1690,7 @@
     },
     {
       "id": "X-Ahs67uuKA",
+      "manualSubmission": false,
       "title": "Sharing is caring : Mau P People Talk People Sing  #techno #music #rave",
       "channel": "RELO4D",
       "channelId": "UCMhpA-Slss9Ff0lB6UcmVqQ",
@@ -1310,6 +1707,12 @@
           "views": 901,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 912,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -1317,6 +1720,7 @@
     },
     {
       "id": "Tof0JXGcY10",
+      "manualSubmission": false,
       "title": "HEIDEN – Where The Horizon Ends | Melodic Progressive House (Official Music Video)",
       "channel": "HEIDEN",
       "channelId": "UCft93A8dT7EML7gtMobGWig",
@@ -1334,6 +1738,12 @@
           "views": 14,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 14,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1341,6 +1751,7 @@
     },
     {
       "id": "fp8O16is0Yg",
+      "manualSubmission": false,
       "title": "playing along to track 17 from the bc-1 utility disc 💿+my layers #teenageengineering #bc1 #cdplayer",
       "channel": "samplik prost",
       "channelId": "UCTt8fwn4ZpHpoVd20xhlFqA",
@@ -1357,6 +1768,12 @@
           "views": 396,
           "likes": 19,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 396,
+          "likes": 19,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1364,6 +1781,7 @@
     },
     {
       "id": "-xNP3XAbiS8",
+      "manualSubmission": false,
       "title": "Afro Techno | Afro House, Tribal Techno, Underground DJ, Electronic Dance Music & New Techno 2026",
       "channel": "Night Pulse Music Official",
       "channelId": "UCZJwTVrbQjFdYE0azMOKzDQ",
@@ -1380,6 +1798,12 @@
           "views": 367,
           "likes": 14,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 378,
+          "likes": 14,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1387,6 +1811,7 @@
     },
     {
       "id": "Xmkqokcb6fU",
+      "manualSubmission": false,
       "title": "Midnight Heat 🔥 Tech House 2026 #techhouse #shorts",
       "channel": "Officina Groove",
       "channelId": "UCcfsbMfKD0H2cBId33jy6vw",
@@ -1403,6 +1828,12 @@
           "views": 33,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 36,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1410,6 +1841,7 @@
     },
     {
       "id": "s21v0sxm5mk",
+      "manualSubmission": false,
       "title": "Oh Bella - KASIMOFF #Shorts",
       "channel": "SoundERA",
       "channelId": "UCk8d3MYAwtxfCq4EJThFBwQ",
@@ -1426,6 +1858,12 @@
           "views": 67,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 67,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1433,6 +1871,7 @@
     },
     {
       "id": "_x0SXVFhjqk",
+      "manualSubmission": false,
       "title": "Melodic Progressive House | Chasing Neon Smiles | Progressive House",
       "channel": "DJ Siena Storm",
       "channelId": "UCCUpXq6ryDWH4KaH3cRjaKA",
@@ -1450,6 +1889,12 @@
           "views": 24,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 24,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1457,6 +1902,7 @@
     },
     {
       "id": "WAAf_lo6Bx4",
+      "manualSubmission": false,
       "title": "Deep House Mix 2026 | Moodymann, Mood II Swing & Glenn Underground | Late Night | Percy Thrills",
       "channel": "Percy Thrills",
       "channelId": "UCST0Z4cS4o-9aImTh7aN7pA",
@@ -1473,6 +1919,12 @@
           "views": 2032,
           "likes": 36,
           "comments": 8
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2054,
+          "likes": 36,
+          "comments": 8
         }
       ],
       "releaseDateVerified": false,
@@ -1480,6 +1932,7 @@
     },
     {
       "id": "jqvAKF_O_iA",
+      "manualSubmission": false,
       "title": "PIRES – DO JOB (Tech House) | Tech House 2025 🔥",
       "channel": "PIRES",
       "channelId": "UCakPcCb9kgYvKf1ltUvmdFg",
@@ -1496,6 +1949,12 @@
           "views": 33,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 33,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1503,6 +1962,7 @@
     },
     {
       "id": "Cxz_SMjkfdI",
+      "manualSubmission": false,
       "title": "SWING AFTER DARK – The New Of The Tower | Electro Swing × Melodic Techno",
       "channel": "The New Of The Tower",
       "channelId": "UC220nGnHhqUIJBAHK9dAURA",
@@ -1519,6 +1979,12 @@
           "views": 56,
           "likes": 5,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 56,
+          "likes": 5,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -1526,6 +1992,7 @@
     },
     {
       "id": "QYe-0q_0EJ0",
+      "manualSubmission": false,
       "title": "New Music Mix 2026 — House, Techno & Electronica (New Releases) · Today's Discoveries — 29 Nov",
       "channel": "Nikita Cano",
       "channelId": "UCjh0rFZtP4LOuVfwzYirfdw",
@@ -1543,6 +2010,12 @@
           "views": 37,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 37,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1550,6 +2023,7 @@
     },
     {
       "id": "Y1nFbfR7Jpg",
+      "manualSubmission": false,
       "title": "Melodic & Progressive House Mix 2026 | Essential Vibes #253 | ADICTICAL  [4K]",
       "channel": "Adictical",
       "channelId": "UCkz1mGTp-FtbhugU355pRTA",
@@ -1566,6 +2040,12 @@
           "views": 0,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1573,6 +2053,7 @@
     },
     {
       "id": "Pk0rb_Q-_w0",
+      "manualSubmission": false,
       "title": "💥TECH HOUSE 2026 🔥 VIRAL BEST MIX | Ultimate Club & Party Vibes | Tech House Playlist | Techno Vibes",
       "channel": "TECHNOVA music",
       "channelId": "UCi4aoH5VOMsv9kSZytcjhpw",
@@ -1589,6 +2070,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1596,6 +2083,7 @@
     },
     {
       "id": "o5R-KWkeLm8",
+      "manualSubmission": false,
       "title": "GROSSOMODDO B2B MOOJO | MTGD CLOSING PRE-PARTY AT CAFÉ MAMBO | THURSDAY, 24TH SEPTEMBER 2026",
       "channel": "Café Mambo",
       "channelId": "UCf-BWd4KI1LR2JV6Uy0wzYw",
@@ -1612,6 +2100,12 @@
           "views": 1094,
           "likes": 24,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1094,
+          "likes": 24,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1619,6 +2113,7 @@
     },
     {
       "id": "eRK_lXa6Ggg",
+      "manualSubmission": false,
       "title": "Dark Melodic Deep House 2026 🖤 CHROME DESIRE | Deep Bass & Midnight Energy | DJ NYXAVYRE",
       "channel": "DJ NYXAVYRE",
       "channelId": "UC0ddNjpqfufnG46g7dDpruA",
@@ -1635,6 +2130,12 @@
           "views": 130,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 130,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1642,6 +2143,7 @@
     },
     {
       "id": "6FRzTqyuevU",
+      "manualSubmission": false,
       "title": "ODF's new track is OUT NOW! #viral #viralmusic #viraltrack #deephouse #electronicmusic",
       "channel": "Dansu Discs ",
       "channelId": "UCMY-fKZY_vaVY8gvXiXO1cA",
@@ -1658,6 +2160,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1665,6 +2173,7 @@
     },
     {
       "id": "kJg3ghNSupg",
+      "manualSubmission": false,
       "title": "ready for release? #remix #techhouse #afrohouse #seanpaul",
       "channel": "LEEN BACC",
       "channelId": "UCW1q-xc-VeM44UxFi1fN9tQ",
@@ -1681,6 +2190,12 @@
           "views": 320,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 320,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1688,6 +2203,7 @@
     },
     {
       "id": "tFHvF_uC9hY",
+      "manualSubmission": false,
       "title": "GRAVENN- Falling through| Melodic Techno (Music Video)",
       "channel": "GRAVENN",
       "channelId": "UCmhwdWsY6pUps10YQj6tZTA",
@@ -1704,6 +2220,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1711,6 +2233,7 @@
     },
     {
       "id": "yviAl7dczE0",
+      "manualSubmission": false,
       "title": "NOT THAT DEEP - Bamba Nawe  #afrohouse #music #spotify #viralvideo #newrelease #vibes #summer",
       "channel": "ritovalentino.",
       "channelId": "UCr7y3OudBxl2W3AAlXGTt1Q",
@@ -1727,6 +2250,12 @@
           "views": 36,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 36,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1734,6 +2263,7 @@
     },
     {
       "id": "THCJTPQuPeA",
+      "manualSubmission": false,
       "title": "Perfect Match - Noisy Neighbor  Progressive House Remix By D- Eynx",
       "channel": "Enity Music",
       "channelId": "UCfqLgSeKgkns22lYsPozH6w",
@@ -1749,6 +2279,11 @@
           "measuredAt": "2026-11-30T13:10:36.200250+00:00",
           "views": 41,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 40,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1756,6 +2291,7 @@
     },
     {
       "id": "BLknQP9xztc",
+      "manualSubmission": false,
       "title": "DHB - Memories of the East (Melodic Deep House) #shorts #deephouse #music",
       "channel": "Deep Horizon Beats",
       "channelId": "UCZna7co_9BhzZ1t3mdB29Gw",
@@ -1771,6 +2307,11 @@
           "measuredAt": "2026-11-30T13:10:36.200250+00:00",
           "views": 1164,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1147,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1778,6 +2319,7 @@
     },
     {
       "id": "9tofSbPz9aU",
+      "manualSubmission": false,
       "title": "TECHNEOSIS – RAMPING UP THE MUSIC | UPCOMING ELECTRONIC MUSIC",
       "channel": "Tommy Hammarsten  Singer Songwriter",
       "channelId": "UCx8Cs7APZT3BBZkqaF1P9SQ",
@@ -1794,6 +2336,12 @@
           "views": 70,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 69,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1801,6 +2349,7 @@
     },
     {
       "id": "KEancTvNMvw",
+      "manualSubmission": false,
       "title": "TECHNEOSIS – RAMPING UP THE MUSIC | UPCOMING ELECTRONIC MUSIC",
       "channel": "Tommy Hammarsten  Singer Songwriter",
       "channelId": "UCx8Cs7APZT3BBZkqaF1P9SQ",
@@ -1817,6 +2366,12 @@
           "views": 161,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 160,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1824,6 +2379,7 @@
     },
     {
       "id": "lcmlsav2dV8",
+      "manualSubmission": false,
       "title": "TECHNEOSIS – RAMPING UP THE MUSIC | UPCOMING ELECTRONIC MUSIC",
       "channel": "Tommy Hammarsten  Singer Songwriter",
       "channelId": "UCx8Cs7APZT3BBZkqaF1P9SQ",
@@ -1840,6 +2396,12 @@
           "views": 495,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 495,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1847,6 +2409,7 @@
     },
     {
       "id": "Jtq9S0wJfF0",
+      "manualSubmission": false,
       "title": "NIGHT DRIVE TECHNO 🔥 THE NIGHT IS OURS | Dark Techno Mix | TECHNO WARRIORS",
       "channel": "TECHNO WARRIORS",
       "channelId": "UC9szodk52BKVrjeDOOM0LyQ",
@@ -1863,6 +2426,12 @@
           "views": 51,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 52,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1870,6 +2439,7 @@
     },
     {
       "id": "9aRg5uj7iWg",
+      "manualSubmission": false,
       "title": "Golden Beam | Melodic Progressive & Stutter House — Uplifting Electronic Music",
       "channel": "IRON CODE",
       "channelId": "UC4_p6dzAzwS3VRNuyCWqWRA",
@@ -1886,6 +2456,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1893,6 +2469,7 @@
     },
     {
       "id": "Enq7ndyK22M",
+      "manualSubmission": false,
       "title": "🌙 SAHARA MOON (قمر الصحراء) ❤️ | Arabic Deep House × Persian Vibes × Afro Deep House 2026",
       "channel": "Digital Melody",
       "channelId": "UCg-beTAy7G-8wdGHF-fvV_Q",
@@ -1909,6 +2486,12 @@
           "views": 101,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 101,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1916,6 +2499,7 @@
     },
     {
       "id": "3y1zRDPvgtQ",
+      "manualSubmission": false,
       "title": "Void - Let The Silence Speak (Afro House for Late Night Drives)",
       "channel": "Vоid",
       "channelId": "UCg51UuS2kneIB4PQKGETmDg",
@@ -1932,6 +2516,12 @@
           "views": 833,
           "likes": 15,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 833,
+          "likes": 15,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1939,6 +2529,7 @@
     },
     {
       "id": "GhZQOAKEtFg",
+      "manualSubmission": false,
       "title": "LESSISLESS - Still Calling (Extended Mix)",
       "channel": "Aphelion Music",
       "channelId": "UC-0tVXD8PHrPf4z4yokCkZg",
@@ -1955,6 +2546,12 @@
           "views": 291,
           "likes": 14,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 292,
+          "likes": 14,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1962,6 +2559,7 @@
     },
     {
       "id": "GUV7cOS-5pM",
+      "manualSubmission": false,
       "title": "Korolova & Clér Letiv – Paradise (Extended Mix) | Melodic House & Techno 2026",
       "channel": "NOXARA MUSIC LIFE",
       "channelId": "UCtJ4f3twF62zos3lNgdaZ6Q",
@@ -1978,6 +2576,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1985,6 +2589,7 @@
     },
     {
       "id": "RK2MwCAseWI",
+      "manualSubmission": false,
       "title": "MIDNIGHT OBSESSION 🌙 | Luxury Melodic EDM & Progressive House | NEON ELITE",
       "channel": "AzoTech Media",
       "channelId": "UCp8FEhdZ5DBpSFFCeQK1JcA",
@@ -2001,6 +2606,12 @@
           "views": 205,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 205,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2008,6 +2619,7 @@
     },
     {
       "id": "0TFs3lyopKw",
+      "manualSubmission": false,
       "title": "Rasputin – Boney M. | Afro House Remix",
       "channel": "Triangle Sound",
       "channelId": "UCpkWSbRgr3I2SIYziB46VZw",
@@ -2024,6 +2636,12 @@
           "views": 427,
           "likes": 11,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 426,
+          "likes": 11,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2031,6 +2649,7 @@
     },
     {
       "id": "iI63xyzHcjY",
+      "manualSubmission": false,
       "title": "Love is Blind (Feat. Jungkook of BTS) | Melodic Techno Remix | Fan-made Version ",
       "channel": "BBC Mussic",
       "channelId": "UC8tW31QtknM2n2zQy8Hu1XA",
@@ -2047,6 +2666,12 @@
           "views": 39977,
           "likes": 858,
           "comments": 6
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 40568,
+          "likes": 867,
+          "comments": 6
         }
       ],
       "releaseDateVerified": false,
@@ -2054,6 +2679,7 @@
     },
     {
       "id": "hw9MCHwbZsI",
+      "manualSubmission": false,
       "title": "Xristxan - Salt On The Floor (Deep Afro House) | Official Audio",
       "channel": "xristxan",
       "channelId": "UCjGmxGS9ckApWFambhPOPbA",
@@ -2070,6 +2696,12 @@
           "views": 339,
           "likes": 22,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 339,
+          "likes": 22,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -2077,6 +2709,7 @@
     },
     {
       "id": "1Fiw4EzBS3k",
+      "manualSubmission": false,
       "title": "Afro House 2026  Deep Melodic Set  Black Coffee Style Vol  3 ☕️",
       "channel": "MELOZA AFRO",
       "channelId": "UCJmTk6NBSs_aLvBYD8pdP4w",
@@ -2094,6 +2727,12 @@
           "views": 33,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 22,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2101,6 +2740,7 @@
     },
     {
       "id": "t2NNwsKaDOg",
+      "manualSubmission": false,
       "title": "Jenny Dune – Scorpio (I Read Your Soul) | Dark Melodic House",
       "channel": "Jenny Dune",
       "channelId": "UC6Gw7G1YIAzkyVB_-z6srFw",
@@ -2117,6 +2757,12 @@
           "views": 47,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 46,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2124,6 +2770,7 @@
     },
     {
       "id": "r7WHeoJKSM0",
+      "manualSubmission": false,
       "title": "Lost in the Snow | Winter Lights Progressive House",
       "channel": "Party Vibes",
       "channelId": "UCoqeku8SQQOW0sjrlIk_SvA",
@@ -2140,6 +2787,12 @@
           "views": 78,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 78,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2147,6 +2800,7 @@
     },
     {
       "id": "oh4ojbW6ahA",
+      "manualSubmission": false,
       "title": "POV: you play the song she never heard you write  #shorts #progressivetrance",
       "channel": "Akrus",
       "channelId": "UCOJWzxd5frtlaQIl6UbX4qQ",
@@ -2165,6 +2819,12 @@
           "views": 140,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 140,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2172,6 +2832,7 @@
     },
     {
       "id": "ZvPvzxrPvWc",
+      "manualSubmission": false,
       "title": "AFRICAN WINE 🍷🌍 — OUT NOW!  My new Afro House release is available now #Shorts",
       "channel": "Ghandy Hazzi",
       "channelId": "UCrwdDrFHUA4uWTKLfFbbFog",
@@ -2188,6 +2849,12 @@
           "views": 63,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 63,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2195,6 +2862,7 @@
     },
     {
       "id": "ykZhLNrADX0",
+      "manualSubmission": false,
       "title": "Latest Amapiano Mix vol.4 (Best Of Shameless Beats) Amapiano 2026 Songs",
       "channel": "Shameless Beats",
       "channelId": "UCwutfpS2VBUBmtbwD9dn1ow",
@@ -2211,6 +2879,12 @@
           "views": 5394,
           "likes": 50,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 5484,
+          "likes": 50,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -2218,6 +2892,7 @@
     },
     {
       "id": "aYtgzCrJ1hM",
+      "manualSubmission": false,
       "title": "Teri Khamoshi Mein | Naoman × Nauwab |  Hindi Afro House Music & Romantic Vocal House ",
       "channel": "Nauwab Music Official",
       "channelId": "UCU4nhCLA6MqFt_8waL6aJbA",
@@ -2234,6 +2909,12 @@
           "views": 120,
           "likes": 11,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 120,
+          "likes": 11,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -2241,6 +2922,7 @@
     },
     {
       "id": "TrepeFYy_Ac",
+      "manualSubmission": false,
       "title": "Passive Progressive - Something That I Need (Club Mix) [Fluentia Music] (Preview) #ProgressiveHouse",
       "channel": "Fluentia Music",
       "channelId": "UCEkLfiUiO6hwWHZRf7sHAXA",
@@ -2257,6 +2939,12 @@
           "views": 67,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 67,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2264,6 +2952,7 @@
     },
     {
       "id": "fTugW0wAbOE",
+      "manualSubmission": false,
       "title": "AURENDEEP– Let Me Hold You (Vocal Deep House & Chill Drive)",
       "channel": "Auren Deep",
       "channelId": "UCU4csWQeoxTei_38R11odIA",
@@ -2280,6 +2969,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2287,6 +2982,7 @@
     },
     {
       "id": "UqBFrpwdBWY",
+      "manualSubmission": false,
       "title": "DAYSZ | Melodic EDM / Progressive House | ORBITER SOUND LAB",
       "channel": "ORBITER SOUND LAB",
       "channelId": "UCGzCc8X8B3_jFsrgvv-L4TA",
@@ -2303,6 +2999,12 @@
           "views": 61,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 61,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2310,6 +3012,7 @@
     },
     {
       "id": "LWWap2TH3Oo",
+      "manualSubmission": false,
       "title": "DAINKY – MOO-FO | Afro House 2026 (Original Mix) AI ",
       "channel": "DAINKY",
       "channelId": "UCXCBc3RNq86-hIg9L2jnC5g",
@@ -2326,6 +3029,12 @@
           "views": 40,
           "likes": 0,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 40,
+          "likes": 0,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -2333,6 +3042,7 @@
     },
     {
       "id": "pf2mIOQqgt4",
+      "manualSubmission": false,
       "title": "Afro House 2026 🔥 Deep Melodic Horizon | Black Coffee Inspired Session Vol. 23",
       "channel": "Afro Horizon Valley",
       "channelId": "UCFvI_fbH_GVYKAF1yYLDE4A",
@@ -2349,6 +3059,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2356,6 +3072,7 @@
     },
     {
       "id": "iQ7R9V7zpGY",
+      "manualSubmission": false,
       "title": "Elvairo – Jingle Bells Afro 🎄 Christmas Afro House Party #afrodance ",
       "channel": "DJ KOBRA | Virtual Music Label",
       "channelId": "UCBZq1ir_kzlApSckgypAjxA",
@@ -2372,6 +3089,12 @@
           "views": 28,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2379,6 +3102,7 @@
     },
     {
       "id": "YI1AfBcKRRg",
+      "manualSubmission": false,
       "title": "DJ Scotoma – November Mix 2026 | Progressive House",
       "channel": "DJ Scotoma",
       "channelId": "UChp4jg-BEIt3cagSJ3ZZdDw",
@@ -2395,6 +3119,12 @@
           "views": 76,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 77,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2402,6 +3132,7 @@
     },
     {
       "id": "GKjIWNEKIHY",
+      "manualSubmission": false,
       "title": "Deep House Mix 2026 | Chill House, Melodic House 🎧 Chill / Night Vibes | #2",
       "channel": "RADI DEEP",
       "channelId": "UCXv7Hxnd3iPgUzhGIp1D1rA",
@@ -2418,6 +3149,12 @@
           "views": 100,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 100,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2425,6 +3162,7 @@
     },
     {
       "id": "wp6eMBmVsjk",
+      "manualSubmission": false,
       "title": "BALKARA – TOMA RICA | Premium Latin Afro House",
       "channel": "BALKARA Vibes",
       "channelId": "UCwE4ns4edRLAOBGcCcZFX9w",
@@ -2441,6 +3179,12 @@
           "views": 128,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 129,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2448,6 +3192,7 @@
     },
     {
       "id": "L-frMN--wV8",
+      "manualSubmission": false,
       "title": "Melodic Techno Mix | Quiet Release for a Tired Mind After a Long Day | Calm Deep Focus Sounds",
       "channel": "Phase Shift Sound",
       "channelId": "UC_WaJpwXDj1u6yxZ4Gweo7g",
@@ -2464,6 +3209,12 @@
           "views": 38,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 43,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2471,6 +3222,7 @@
     },
     {
       "id": "jCWvA6eBcFM",
+      "manualSubmission": false,
       "title": "A New Frequency Is Coming… 🔊 | Midnight Frequency #Shorts",
       "channel": "Aurk Beats",
       "channelId": "UCgNHATL6Ww3ELcMCmNUBXiQ",
@@ -2487,6 +3239,12 @@
           "views": 91,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 91,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2494,6 +3252,7 @@
     },
     {
       "id": "CIEV272s6Ac",
+      "manualSubmission": false,
       "title": "Smoke Mood - Just Relax | Deep House Mix 🚘 Night Drive Vol  49",
       "channel": "Night Bill",
       "channelId": "UCXRX6aIBLf2ueZA5JiMnZQA",
@@ -2510,6 +3269,12 @@
           "views": 177,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 183,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2517,6 +3282,7 @@
     },
     {
       "id": "3vCSnL7aHdg",
+      "manualSubmission": false,
       "title": "Sand Under Neon — Mehmet Kustan | Arabic-English House",
       "channel": "Mehmet Kustan House",
       "channelId": "UC5Sti78B-KKnCAOLo6IlYfA",
@@ -2533,6 +3299,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2540,6 +3312,7 @@
     },
     {
       "id": "_D_p4FHS20E",
+      "manualSubmission": false,
       "title": "Miami Nights 🌙 | Melodic Progressive House & Deep Female Vocals Mix 2026 | LUNAR FLOW",
       "channel": "Lunar Flow",
       "channelId": "UCcOskm_UQjejff3CMXNanZg",
@@ -2556,6 +3329,12 @@
           "views": 34,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 34,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2563,6 +3342,7 @@
     },
     {
       "id": "JW_deJ_0Hwc",
+      "manualSubmission": false,
       "title": "DJEMBE FIRE🏆 | SUMMER AFRO HOUSE 2026 🌴 Sunset Deep Afro Mix | Best Afro House DJ Mix",
       "channel": "Afro World Cup Beats",
       "channelId": "UCj1mvznsYSy7R7J8M08S8WA",
@@ -2579,6 +3359,12 @@
           "views": 76,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 76,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2586,6 +3372,7 @@
     },
     {
       "id": "ZsYNqlr2ixk",
+      "manualSubmission": false,
       "title": "Voiceless - Autobahn (Original Mix) #music #progressivehouse",
       "channel": "RockRiverRecords",
       "channelId": "UCjea0zI8QyA_vy8U9nMyriw",
@@ -2602,6 +3389,12 @@
           "views": 9,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 10,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2609,6 +3402,7 @@
     },
     {
       "id": "KYIaMPNiMmc",
+      "manualSubmission": false,
       "title": "Voiceless - Autobahn (RainBowYG Remix) #music #progressivehouse",
       "channel": "RockRiverRecords",
       "channelId": "UCjea0zI8QyA_vy8U9nMyriw",
@@ -2625,6 +3419,12 @@
           "views": 49,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 49,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2632,6 +3432,7 @@
     },
     {
       "id": "f6aBtUk83JE",
+      "manualSubmission": false,
       "title": "Sinceramente – Annalisa (Afro House Remix) | Italian Night Vibes",
       "channel": "Amova",
       "channelId": "UC10C0tl8AcTPAS-wfruXIdw",
@@ -2648,6 +3449,12 @@
           "views": 1234,
           "likes": 13,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1234,
+          "likes": 13,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2655,6 +3462,7 @@
     },
     {
       "id": "gdoCxvzBU3s",
+      "manualSubmission": false,
       "title": "Don't Disappear 🌙 Afro House Vibes #afrohouse #melodic #shorts  #africanrhythms",
       "channel": "Sali-Ta",
       "channelId": "UCuhshdVff7SPVEVzyfk6-AQ",
@@ -2671,6 +3479,12 @@
           "views": 106,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 106,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2678,6 +3492,7 @@
     },
     {
       "id": "UZQXjgcs4E0",
+      "manualSubmission": false,
       "title": "ZORO | Echoes Of You - Melodic Deep House & Melodic House 2026",
       "channel": "ZORO ",
       "channelId": "UCTbgP8Vj1SKIgdQybPFDfEA",
@@ -2694,6 +3509,12 @@
           "views": 78,
           "likes": 2,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 78,
+          "likes": 2,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -2701,6 +3522,7 @@
     },
     {
       "id": "MSkpY5h2j9U",
+      "manualSubmission": false,
       "title": "When the Earth Becomes Rhythm — Savanna Groove (Original Track) | Afro House",
       "channel": "Savanna Groove",
       "channelId": "UCBEyYlfU6Q7z7A1qzS9oq4g",
@@ -2717,6 +3539,12 @@
           "views": 126,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 126,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2724,6 +3552,7 @@
     },
     {
       "id": "AIqrxnNJ5sI",
+      "manualSubmission": false,
       "title": "Amara Pulsa — \"Zolamba Echo\" | Afro House Original",
       "channel": "Amara Pulsa",
       "channelId": "UCprPSEccBtHEDUza8_ptKqQ",
@@ -2740,6 +3569,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2747,6 +3582,7 @@
     },
     {
       "id": "IadjmoRDyo4",
+      "manualSubmission": false,
       "title": "The Ocean Between Us — Veylora | Vocal Deep House (Single Track)",
       "channel": "Veylora Sounds",
       "channelId": "UCpxrjSwDTsCbb07WXx5PYTA",
@@ -2763,6 +3599,12 @@
           "views": 7,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2770,6 +3612,7 @@
     },
     {
       "id": "kcb-BOxiB7Q",
+      "manualSubmission": false,
       "title": "Dragostea Din Tei - (2026 Progressive House Remix) | The 2000s Are Back!",
       "channel": "AFROWORLD MUSIC",
       "channelId": "UCtsOezzcQIpJ4KndZVyDG7g",
@@ -2787,6 +3630,12 @@
           "views": 520,
           "likes": 10,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 520,
+          "likes": 10,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -2794,6 +3643,7 @@
     },
     {
       "id": "9kOx5kszlno",
+      "manualSubmission": false,
       "title": "Rocco Granata – Marina 🇮🇹 (Afro House Remix 2026) | Italian Summer Vibes!",
       "channel": "AfroNova",
       "channelId": "UCQOnDgXkVceyWp0sqNygEJg",
@@ -2810,6 +3660,12 @@
           "views": 580,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 580,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2817,6 +3673,7 @@
     },
     {
       "id": "JlYG5scrNps",
+      "manualSubmission": false,
       "title": "Я дарю тебе простор живой воды 🔥 Afro House & Flamenco Fusion | Golden Epic | ",
       "channel": "GOLDEN EPIC | LABEL ",
       "channelId": "UC5AlY_AblcLmXg-TMEuLFiQ",
@@ -2833,6 +3690,12 @@
           "views": 77,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 77,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2840,6 +3703,7 @@
     },
     {
       "id": "miAvLEpgFJY",
+      "manualSubmission": false,
       "title": "\"Rhythm of the Forgotten Sky\" — Nomagandi (Original Mix) | Glamorous Melodic Afro House",
       "channel": "Nomagandi",
       "channelId": "UC8r-owFjGQ7-yYEhPAz15tQ",
@@ -2857,6 +3721,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2864,6 +3734,7 @@
     },
     {
       "id": "Bwih3CZrFVo",
+      "manualSubmission": false,
       "title": "Starlight Ritual | Deep Afro House After Dark",
       "channel": "Saffron Pulse House",
       "channelId": "UCJ25EKTE4xK2CnaMaX7fdlQ",
@@ -2880,6 +3751,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2887,6 +3764,7 @@
     },
     {
       "id": "N3wvlyW47N4",
+      "manualSubmission": false,
       "title": "Pack the Light – breathe in… now drop 🎧#melodichouse #afrohouse #housemusic #deephouse #auramelodic",
       "channel": "AuraMelodic",
       "channelId": "UC097wwVDea8au-90JCCO6Rw",
@@ -2904,6 +3782,12 @@
           "views": 144,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 159,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2911,6 +3795,7 @@
     },
     {
       "id": "OrZiwuw46Q0",
+      "manualSubmission": false,
       "title": "Kaoma - Lambada Reimagined as Afro House 🔥 | AFROMADE",
       "channel": "AFROMADE",
       "channelId": "UCc7a4F3dtpLnWQBX9H14eLg",
@@ -2927,6 +3812,12 @@
           "views": 181,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 181,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2934,6 +3825,7 @@
     },
     {
       "id": "w6RdW9rl2MU",
+      "manualSubmission": false,
       "title": "Yialli - Life Is #electronicmusic #trance  #melodictechno #djset",
       "channel": "Yialli",
       "channelId": "UCLQ-cGwYiq0RVjokTZVCqqA",
@@ -2950,6 +3842,12 @@
           "views": 12,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 12,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2957,6 +3855,7 @@
     },
     {
       "id": "MrVDUrbD4kY",
+      "manualSubmission": false,
       "title": "Working out to my NEW MELODIC TECHNO track! 🔥💪🏻",
       "channel": "dj_Gabi",
       "channelId": "UCVL2FjxbqVWjyV-xbiRUb5g",
@@ -2973,6 +3872,12 @@
           "views": 157855,
           "likes": 5180,
           "comments": 168
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 158264,
+          "likes": 5187,
+          "comments": 168
         }
       ],
       "releaseDateVerified": false,
@@ -2980,6 +3885,7 @@
     },
     {
       "id": "NJHgqicFK-4",
+      "manualSubmission": false,
       "title": "KONSTANTIN SIBOLD – NEW ID 🔥 Melodic Techno 2026",
       "channel": "Raf Fender",
       "channelId": "UCB_i7laXYFEaa1IqPbWAT_Q",
@@ -2996,6 +3902,12 @@
           "views": 1161,
           "likes": 22,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1167,
+          "likes": 23,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -3003,6 +3915,7 @@
     },
     {
       "id": "JIIC9_SKdb8",
+      "manualSubmission": false,
       "title": "KIZUNA ALBUM with 19 Melodic Techno Tracks (Polimnia Records) Out Dec 18th",
       "channel": "Polimnia Records ",
       "channelId": "UCKl7zYMy6ST2AljSs3bRHow",
@@ -3019,6 +3932,12 @@
           "views": 136,
           "likes": 20,
           "comments": 7
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 144,
+          "likes": 21,
+          "comments": 8
         }
       ],
       "releaseDateVerified": false,
@@ -3026,6 +3945,7 @@
     },
     {
       "id": "9aKb5C3HdfA",
+      "manualSubmission": false,
       "title": "BORIS BREJCHA MIX 2026 — Hypnotic Minimal Techno & Melodic High-Tech Grooves",
       "channel": "Speed Music",
       "channelId": "UCohfH79AutX5vrjg4vvfarw",
@@ -3042,6 +3962,12 @@
           "views": 247,
           "likes": 11,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 252,
+          "likes": 11,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3049,6 +3975,7 @@
     },
     {
       "id": "QeiORmX4JD8",
+      "manualSubmission": false,
       "title": "GALA - Freed from desire | AFRO HOUSE REMIX | Afro House Remix | AFROHYPE",
       "channel": "AFROHYPE",
       "channelId": "UCHRgj1mvOFNSa_EDAkzqLPg",
@@ -3065,6 +3992,12 @@
           "views": 316,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 316,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3072,6 +4005,7 @@
     },
     {
       "id": "kbP3vRakou8",
+      "manualSubmission": false,
       "title": "IBRABEK — MOONLIGHT (Extended Mix) | Melodic Deep House 2026",
       "channel": "IBRABEKPremium",
       "channelId": "UCWR9es2TRgy_LkeRQA1YE9w",
@@ -3088,6 +4022,12 @@
           "views": 8,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 8,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3095,6 +4035,7 @@
     },
     {
       "id": "2KBSDL0R7v0",
+      "manualSubmission": false,
       "title": "Midnight Mirage | Melodic Afro-House & Afro-Tech Club Anthem 2026",
       "channel": "Your Vibe Sound",
       "channelId": "UC8cBm6EqEjmAJtUW76Thopw",
@@ -3111,6 +4052,12 @@
           "views": 19,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 19,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3118,6 +4065,7 @@
     },
     {
       "id": "T_SlccyZTzE",
+      "manualSubmission": false,
       "title": "W WERSJI ROBOCZEJ 📱 | Nowy Polski Melodic Techno",
       "channel": "POZNAŃ BASS \"Bystroff Music\" ",
       "channelId": "UCAK9yiRPskS8eXfF-P97ArQ",
@@ -3133,6 +4081,11 @@
           "measuredAt": "2026-11-30T13:10:36.200250+00:00",
           "views": 82,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 81,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3140,6 +4093,7 @@
     },
     {
       "id": "fFbQdlykwYY",
+      "manualSubmission": false,
       "title": "Shakira – Waka Waka (Afro House Remix) | Afro Motion 2026",
       "channel": "Afro Motion",
       "channelId": "UC-ykQb4ZK3Ya2UdhZPjmgBA",
@@ -3156,6 +4110,12 @@
           "views": 565,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 565,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3163,6 +4123,7 @@
     },
     {
       "id": "HcHMC-kCMiY",
+      "manualSubmission": false,
       "title": "Koyla feat. Risk Agents – My Favorite Drug | OUT NOW",
       "channel": "Manual Music",
       "channelId": "UChWOFSK0frr-h6Ltx_P9PYA",
@@ -3179,6 +4140,12 @@
           "views": 121,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 122,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3186,6 +4153,7 @@
     },
     {
       "id": "r-ivcAUu7X0",
+      "manualSubmission": false,
       "title": "Mike Saint-Jules - Neclord (Extended Mix)",
       "channel": "Aphelion Music",
       "channelId": "UC-0tVXD8PHrPf4z4yokCkZg",
@@ -3202,6 +4170,12 @@
           "views": 333,
           "likes": 17,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 345,
+          "likes": 17,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3209,6 +4183,7 @@
     },
     {
       "id": "Un5ZTyW_S5Y",
+      "manualSubmission": false,
       "title": "Er&Man – Ambuscade       #music #deephousepodcast #progressivehouse",
       "channel": "MTR Records",
       "channelId": "UC24h1Qk_JQ06LKB6m4DfCIA",
@@ -3225,6 +4200,12 @@
           "views": 109,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 109,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3232,6 +4213,7 @@
     },
     {
       "id": "HNG8Y-oSHmM",
+      "manualSubmission": false,
       "title": "MR_B_HYPE – WURUNASI | Primal Afro-House Dance & Amapiano 2026 (Official Music Video)",
       "channel": "Mr_B_Hype",
       "channelId": "UCaTiPRzDINodTpjbi2WofBg",
@@ -3248,6 +4230,12 @@
           "views": 974,
           "likes": 23,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 976,
+          "likes": 23,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -3255,6 +4243,7 @@
     },
     {
       "id": "tmUlxRPKKxY",
+      "manualSubmission": false,
       "title": "ZARLS LEVIN – THE LIGHT (Original Mix | Melodic House)",
       "channel": "Zarls Levin",
       "channelId": "UCLh_RgI9cvZ0LYpdPRp0m-g",
@@ -3271,6 +4260,12 @@
           "views": 17,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 17,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -3278,6 +4273,7 @@
     },
     {
       "id": "gRtvhPzVz5M",
+      "manualSubmission": false,
       "title": "Different Life - Out now on all platforms",
       "channel": "Carbon B",
       "channelId": "UCnb0ee84hAoAwDs3kvwq1Qg",
@@ -3294,6 +4290,12 @@
           "views": 32,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 32,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3301,6 +4303,7 @@
     },
     {
       "id": "6cCAlGLwwDY",
+      "manualSubmission": false,
       "title": "🍹 Paradise Beach Club | Luxury Amapiano & Tropical Afro House ✨",
       "channel": "Afro Luxury Vibes",
       "channelId": "UCKSA-vVbVAMyGXo8Lm1YeuQ",
@@ -3317,6 +4320,12 @@
           "views": 114,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 114,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3324,6 +4333,7 @@
     },
     {
       "id": "ElUwNMYzHqs",
+      "manualSubmission": false,
       "title": "One More Sunset🌙 POV: walking home under a paper moon #melodichouse #house #deephouse #auramelodic",
       "channel": "AuraMelodic",
       "channelId": "UC097wwVDea8au-90JCCO6Rw",
@@ -3341,6 +4351,12 @@
           "views": 47,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 47,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3348,6 +4364,7 @@
     },
     {
       "id": "p1Ns5r7wrcU",
+      "manualSubmission": false,
       "title": "Zarls Levin - The Light (Original Mix | Melodic House)",
       "channel": "Zarls Levin",
       "channelId": "UCLh_RgI9cvZ0LYpdPRp0m-g",
@@ -3365,6 +4382,12 @@
           "views": 18,
           "likes": 4,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 18,
+          "likes": 4,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -3372,6 +4395,7 @@
     },
     {
       "id": "V-H4Gy6ovgI",
+      "manualSubmission": false,
       "title": "East Blue | Tech House & Deep House DJ set at Panda Tattoo",
       "channel": "Random Map",
       "channelId": "UCwXsrKBioe8hsbc0QMsT-0Q",
@@ -3388,6 +4412,12 @@
           "views": 383,
           "likes": 15,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 383,
+          "likes": 15,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -3395,6 +4425,7 @@
     },
     {
       "id": "rrqC-oorHq8",
+      "manualSubmission": false,
       "title": "Making melodic techno on a minimal setup. Day 173 making new music every day",
       "channel": "DJ Soulfeggio",
       "channelId": "UCGWimclV-PKiLYowfhQLqgA",
@@ -3411,6 +4442,12 @@
           "views": 530,
           "likes": 11,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 526,
+          "likes": 11,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3418,6 +4455,7 @@
     },
     {
       "id": "g6Ur0yfXQp0",
+      "manualSubmission": false,
       "title": "Kryder - Interstellar (Cornfield Chase) [Extended Mix]",
       "channel": "Aphelion Music",
       "channelId": "UC-0tVXD8PHrPf4z4yokCkZg",
@@ -3434,6 +4472,12 @@
           "views": 579,
           "likes": 30,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 579,
+          "likes": 30,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -3441,6 +4485,7 @@
     },
     {
       "id": "PG4HS-sup8I",
+      "manualSubmission": false,
       "title": "DJ Encore ft. Engelina - I SEE RIGHT THROUGH TO YOU (JEM MERCER 2026 REMIX) #melodicprogressivehouse",
       "channel": "BOREALIS Music",
       "channelId": "UCar9v2Xx-xDxxGsFk7WbO0w",
@@ -3457,6 +4502,12 @@
           "views": 1314,
           "likes": 35,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1319,
+          "likes": 35,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -3464,6 +4515,7 @@
     },
     {
       "id": "F1B8Sxg4HWM",
+      "manualSubmission": false,
       "title": "Afrodisiak - MIAU (Visualizer)",
       "channel": "Pink Elephant",
       "channelId": "UCgzwxcqIEiSbVgu1Q6NrfVg",
@@ -3480,6 +4532,12 @@
           "views": 48,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 48,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3487,6 +4545,7 @@
     },
     {
       "id": "fIHxY7b77K0",
+      "manualSubmission": false,
       "title": "Chico, Ven Conmigo (Official Music Video) | Afro House | Clock It Studios",
       "channel": "CLOCK IT STUDIOS",
       "channelId": "UC_g6757OCVflPSWSMFb742Q",
@@ -3502,6 +4561,11 @@
           "measuredAt": "2026-11-30T13:10:36.200250+00:00",
           "views": 519,
           "comments": 19
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 519,
+          "comments": 19
         }
       ],
       "releaseDateVerified": false,
@@ -3509,6 +4573,7 @@
     },
     {
       "id": "iuRs7x6Wy1g",
+      "manualSubmission": false,
       "title": "Halilux - Vertigo (Dark Melodic Techno & Melodic House)",
       "channel": "Halilux",
       "channelId": "UCSLaKstIkcq6rdbx0eWTCPA",
@@ -3525,6 +4590,12 @@
           "views": 128,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 128,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3532,6 +4603,7 @@
     },
     {
       "id": "BrO61PQWhMY",
+      "manualSubmission": false,
       "title": "Melodic Techno & Progressive House Mix 2026 | Emotional Afterhours Journey",
       "channel": "AUREVIA",
       "channelId": "UCKnPc030vujjkvFxfFXbLZw",
@@ -3548,6 +4620,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3555,6 +4633,7 @@
     },
     {
       "id": "gHAK4sha4CM",
+      "manualSubmission": false,
       "title": "I Throw My Joy To The Sky | Melodic Progressive & Uplifting Pop - tequilla11 ft. Aurelyn",
       "channel": "tequilla11",
       "channelId": "UCLxCS2lEEsN03d6CmazyOzg",
@@ -3571,6 +4650,12 @@
           "views": 24,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 24,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3578,6 +4663,7 @@
     },
     {
       "id": "v3EDi7ArPU8",
+      "manualSubmission": false,
       "title": "You're Not Alone | Emotional Deep House [Original Mix]",
       "channel": "DeepKreez",
       "channelId": "UCX-oWVcb1hCy9bN09JshVhA",
@@ -3594,6 +4680,12 @@
           "views": 189,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 185,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3601,6 +4693,7 @@
     },
     {
       "id": "hSTIXKWXa28",
+      "manualSubmission": false,
       "title": "Love Is Blind (Feat. Jungkook Of BTS) | Afro House Remix | Fan-made Version",
       "channel": "BBC Mussic",
       "channelId": "UC8tW31QtknM2n2zQy8Hu1XA",
@@ -3617,6 +4710,12 @@
           "views": 16815,
           "likes": 524,
           "comments": 22
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 16860,
+          "likes": 525,
+          "comments": 22
         }
       ],
       "releaseDateVerified": false,
@@ -3624,6 +4723,7 @@
     },
     {
       "id": "-pheqD69V6s",
+      "manualSubmission": false,
       "title": "Deep House Mix 2026 | Neon Release – Vocal House, Nu Disco & Progressive House",
       "channel": "Deep Ember Latitude",
       "channelId": "UCJ9fdRvw65oH-HezXESo5zw",
@@ -3640,6 +4740,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3647,6 +4753,7 @@
     },
     {
       "id": "6jTL425zZXI",
+      "manualSubmission": false,
       "title": "When a night falls (Afro House 2026)",
       "channel": "Mc Norman",
       "channelId": "UC7tvVU52U7DiqkFiReG_o0w",
@@ -3663,6 +4770,12 @@
           "views": 26,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 26,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3670,6 +4783,7 @@
     },
     {
       "id": "gvgyUzkrHgg",
+      "manualSubmission": false,
       "title": "Afro house is a feeling",
       "channel": "Release - Topic",
       "channelId": "UCaSOzm9jN3A-Uk7CZqGdcYQ",
@@ -3686,6 +4800,12 @@
           "views": 69,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 69,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3693,6 +4813,7 @@
     },
     {
       "id": "7F7nYnoGbXU",
+      "manualSubmission": false,
       "title": "Afro House 2026  Deep Melodic Set  Black Coffee Style Vol  2 ☕️",
       "channel": "MELOZA AFRO",
       "channelId": "UCJmTk6NBSs_aLvBYD8pdP4w",
@@ -3710,6 +4831,12 @@
           "views": 54,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 54,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3717,6 +4844,7 @@
     },
     {
       "id": "S08-kDskGHc",
+      "manualSubmission": false,
       "title": "New York After Dark | Melodic Techno & Progressive House | Lara Vanden",
       "channel": "Lara Vanden",
       "channelId": "UCNYhiLFeRrnjbMqM3dNfXpw",
@@ -3733,6 +4861,12 @@
           "views": 411,
           "likes": 13,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 410,
+          "likes": 13,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -3740,6 +4874,7 @@
     },
     {
       "id": "K2nOt1raXcs",
+      "manualSubmission": false,
       "title": "Emrah Balkan - Submissive [Underground Roof Records]  #melodictechno #progressivehouse #edm #dance",
       "channel": "Underground Roof Records",
       "channelId": "UCiwIY6Ec_CxUJFpjB5WEysQ",
@@ -3756,6 +4891,12 @@
           "views": 59,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 58,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3763,6 +4904,7 @@
     },
     {
       "id": "8gRt_YxicKw",
+      "manualSubmission": false,
       "title": "🚀 NEW RELEASE EDM TECHNO 2026 | Progressive House & Tech House Mix | DJ NOVA OFFICIAL",
       "channel": "DJ NOVA OFFICIAL",
       "channelId": "UCbkVYEWxqI7o5sOESwC4jTQ",
@@ -3780,6 +4922,12 @@
           "views": 30,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3787,6 +4935,7 @@
     },
     {
       "id": "LIHLXQ2HVEU",
+      "manualSubmission": false,
       "title": "🔥 RISEN UP 🌅 #AfroHouse #DjManu #Trending #Shorts #Viral #NewMusic #DanceMusic #HouseMusic #EDM",
       "channel": "DJ Manu",
       "channelId": "UCXlG-GBEkV_8AhoArE46WRA",
@@ -3804,6 +4953,12 @@
           "views": 39,
           "likes": 5,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 39,
+          "likes": 5,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -3811,6 +4966,7 @@
     },
     {
       "id": "X53mzOVsIrU",
+      "manualSubmission": false,
       "title": "WE ARE THE THUNDER! New release from Reyshi",
       "channel": "REYSHI",
       "channelId": "UCVu7aUQvcqJeukMyAuC5mfw",
@@ -3827,6 +4983,12 @@
           "views": 669,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 669,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3834,6 +4996,7 @@
     },
     {
       "id": "fqBuLhdt3hg",
+      "manualSubmission": false,
       "title": "AURENDEEP – Don't Hide From Me (Vocal Deep House & Chill Drive)",
       "channel": "Auren Deep",
       "channelId": "UCU4csWQeoxTei_38R11odIA",
@@ -3850,6 +5013,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3857,6 +5026,7 @@
     },
     {
       "id": "c1thpZYcCOI",
+      "manualSubmission": false,
       "title": "Ryn Kalos - Deeper (Doug Crawford Remix)[Affiliate] #progressivehouse #undergroundsounds #techno",
       "channel": "Affiliate Label",
       "channelId": "UCsnszQwnkCWijtja4daJfhA",
@@ -3873,6 +5043,12 @@
           "views": 20,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 20,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3880,6 +5056,7 @@
     },
     {
       "id": "8OIiQkB16cQ",
+      "manualSubmission": false,
       "title": "NEVER ENOUGH 💔 | Emotional EDM • Sad Female Vocal • Melodic Progressive House 2026",
       "channel": "Nightwave EDM ",
       "channelId": "UCWvBDcC7D0y4kOQgxPC0YZg",
@@ -3896,6 +5073,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3903,6 +5086,7 @@
     },
     {
       "id": "vJeq5eiRNeQ",
+      "manualSubmission": false,
       "title": "Deep House Mix 2026 | Chill House, Melodic House 🎧 Chill / Night Vibes | #1",
       "channel": "RADI DEEP",
       "channelId": "UCXv7Hxnd3iPgUzhGIp1D1rA",
@@ -3919,6 +5103,12 @@
           "views": 137,
           "likes": 7,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 137,
+          "likes": 7,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -3926,6 +5116,7 @@
     },
     {
       "id": "wKM7iKaQRws",
+      "manualSubmission": false,
       "title": "Spooky - Land Of Oz (Poppyfield Mix) (Classic 90's Progressive House)",
       "channel": "The Dancefloor Archive",
       "channelId": "UC5NMT1qxam5BL0dinaMxouA",
@@ -3942,6 +5133,12 @@
           "views": 58,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 58,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3949,6 +5146,7 @@
     },
     {
       "id": "h9AxQVm9owI",
+      "manualSubmission": false,
       "title": "Frequency of Dust | Melodic Techno (Official Visualizer)",
       "channel": "Voltap Music",
       "channelId": "UCzqRO7G7CU7uI-1ddB6m6Pw",
@@ -3965,6 +5163,12 @@
           "views": 6,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3972,6 +5176,7 @@
     },
     {
       "id": "LvVPWE1OhQw",
+      "manualSubmission": false,
       "title": "Bailando 🔥 Afro House Remix | Deep Bass & Tropical Festival Vibes",
       "channel": "LinggarHouse",
       "channelId": "UCVEZfCsc_WUZ9HR6MUT_KQg",
@@ -3988,6 +5193,12 @@
           "views": 73,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 73,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3995,6 +5206,7 @@
     },
     {
       "id": "YUUC1QOiVzs",
+      "manualSubmission": false,
       "title": "Smoke Mood - Just Relax | Deep House Mix 🚘 Night Drive Vol  48",
       "channel": "Night Bill",
       "channelId": "UCXRX6aIBLf2ueZA5JiMnZQA",
@@ -4011,6 +5223,12 @@
           "views": 79,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 79,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4018,6 +5236,7 @@
     },
     {
       "id": "_uJD7ZKDedg",
+      "manualSubmission": false,
       "title": "Djembe Session | 2026 Afro House Mix - Relaxing & Emotional Vibes 🌅✨",
       "channel": "Afro World Cup Beats",
       "channelId": "UCj1mvznsYSy7R7J8M08S8WA",
@@ -4034,6 +5253,12 @@
           "views": 88,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 88,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4041,6 +5266,7 @@
     },
     {
       "id": "mEOTcTsMCIY",
+      "manualSubmission": false,
       "title": "A Thousand Suns Within — Savanna Groove (Original Track) | Deep Afro House",
       "channel": "Savanna Groove",
       "channelId": "UCBEyYlfU6Q7z7A1qzS9oq4g",
@@ -4057,6 +5283,12 @@
           "views": 114,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 114,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4064,6 +5296,7 @@
     },
     {
       "id": "-aomR2Vx8Ms",
+      "manualSubmission": false,
       "title": "Static Vibe",
       "channel": "MrGagge",
       "channelId": "UClI-Q-mR3kjLi8RJj94d99A",
@@ -4080,6 +5313,12 @@
           "views": 182,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 182,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4087,6 +5326,7 @@
     },
     {
       "id": "aVl5hdUWvtA",
+      "manualSubmission": false,
       "title": "B L V C K O R A – RITE OF THE DEEP | Dark Melodic Techno & Mystical Vocals",
       "channel": "B L V C K O R A",
       "channelId": "UC2Vp5yaGVt34ufT2qixqc0g",
@@ -4103,6 +5343,12 @@
           "views": 16,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4110,6 +5356,7 @@
     },
     {
       "id": "8N_fyq6JRag",
+      "manualSubmission": false,
       "title": "Paul STR - The More I Do (Extended Mix) #miami #music #afrohouse #melodichouse",
       "channel": "nativemusik",
       "channelId": "UC7gKqubtqVJEZM7WZvJUrtQ",
@@ -4126,6 +5373,12 @@
           "views": 29,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4133,6 +5386,7 @@
     },
     {
       "id": "rYwQTyAmRC8",
+      "manualSubmission": false,
       "title": "Paul STR - The More I Do (Original Mix) #afrohouse #melodichouse #melodictechno",
       "channel": "nativemusik",
       "channelId": "UC7gKqubtqVJEZM7WZvJUrtQ",
@@ -4149,6 +5403,12 @@
           "views": 21,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 21,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4156,6 +5416,7 @@
     },
     {
       "id": "FlASfqMxWB0",
+      "manualSubmission": false,
       "title": "🚀 Infinite Motion | Deep House & Progressive House 2026 ✨",
       "channel": "Pulse Horizon",
       "channelId": "UCXS4Ym8ZZ7eSrBqWRLKmH0w",
@@ -4172,6 +5433,12 @@
           "views": 307,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 307,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4179,6 +5446,7 @@
     },
     {
       "id": "EyOzwkLgBWI",
+      "manualSubmission": false,
       "title": "Bob X - Lights In | Melodic House | JMS Release",
       "channel": "JMS Records",
       "channelId": "UCOG7-_uzG0EYr3XiFD49-XQ",
@@ -4195,6 +5463,12 @@
           "views": 459,
           "likes": 23,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 460,
+          "likes": 23,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -4202,6 +5476,7 @@
     },
     {
       "id": "OGsfxXPZrYw",
+      "manualSubmission": false,
       "title": "Stereo Love – Deep Melodic House | DUSKONIC",
       "channel": "DUSKONIC",
       "channelId": "UC3k6TGRCFnIlKHyBvKPXv3w",
@@ -4218,6 +5493,12 @@
           "views": 459,
           "likes": 10,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 462,
+          "likes": 10,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4225,6 +5506,7 @@
     },
     {
       "id": "5Eh8EN1vWsA",
+      "manualSubmission": false,
       "title": "Infinity Of Love - Melodic Deep House",
       "channel": "CHDACA",
       "channelId": "UCUNySq_8piWmPaL4u_pmVAQ",
@@ -4241,6 +5523,12 @@
           "views": 114,
           "likes": 6,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 114,
+          "likes": 6,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -4248,6 +5536,7 @@
     },
     {
       "id": "_fLDS7gLN5A",
+      "manualSubmission": false,
       "title": "SCORPION SOUND - Sunset Arpeggios(DEEP PROGESSIVE HOUSE)",
       "channel": "Scorpion Sound",
       "channelId": "UChJhB7SNVBiulg96t7gDnhQ",
@@ -4264,6 +5553,12 @@
           "views": 88,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 88,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4271,6 +5566,7 @@
     },
     {
       "id": "Dds98PBAzvM",
+      "manualSubmission": false,
       "title": "Tony Grym – One Life 〰️ | Melodic Electro House & Dance Music",
       "channel": "Tony Grym",
       "channelId": "UC9ENetRfajrLHf6r4cf8tiA",
@@ -4287,6 +5583,12 @@
           "views": 127,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 125,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4294,6 +5596,7 @@
     },
     {
       "id": "sBFoO--Dfc4",
+      "manualSubmission": false,
       "title": "SCORPION SOUND - Sunset Arpeggios(DEEP PROGESSIVE HOUSE)",
       "channel": "Scorpion Sound",
       "channelId": "UChJhB7SNVBiulg96t7gDnhQ",
@@ -4310,6 +5613,12 @@
           "views": 121,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 121,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4317,6 +5626,7 @@
     },
     {
       "id": "vA4GK5YeJOY",
+      "manualSubmission": false,
       "title": "MELODIC TECH HOUSE 🔶 SLOW 55 | Emotional Build • Hypnotic Groove • Sunrise Energy",
       "channel": "Diplomacy Record ",
       "channelId": "UCiEzbLT7vBgSNZZoCiaf-iw",
@@ -4333,6 +5643,12 @@
           "views": 26,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 26,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4340,6 +5656,7 @@
     },
     {
       "id": "BXXi2GQDZ2k",
+      "manualSubmission": false,
       "title": "Sigooma - Pororoca (Melodic Progressive | Elliptical Sun Melodies)",
       "channel": "Elliptical Sun Music",
       "channelId": "UCqs6-itsaTOJkGXXRb_0pbA",
@@ -4356,6 +5673,12 @@
           "views": 159,
           "likes": 10,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 159,
+          "likes": 10,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -4363,6 +5686,7 @@
     },
     {
       "id": "r53ZhFaZgPQ",
+      "manualSubmission": false,
       "title": "Melodic ConnectFM Episode 91: New Promo Melodic House & Techno, Organic House & Progressive Cuts",
       "channel": "dubiks music",
       "channelId": "UCbN3nU9wmbC6L2Dz5Wvq2EQ",
@@ -4379,6 +5703,12 @@
           "views": 49,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 48,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -4386,6 +5716,7 @@
     },
     {
       "id": "3Upr2yjghQo",
+      "manualSubmission": false,
       "title": "OUT NOW! | Beatport Exclusive #ricebowlrecordings #techno #trippytechno #music #technodance",
       "channel": "Rice Bowl Recordings",
       "channelId": "UCHQWyKjsvdBcO2CpE2911pw",
@@ -4402,6 +5733,12 @@
           "views": 42,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 42,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4409,6 +5746,7 @@
     },
     {
       "id": "gfJ4jrjQ6Rg",
+      "manualSubmission": false,
       "title": "Lyra Wave - Speechless Remix #2",
       "channel": "Lyra Wave Official",
       "channelId": "UC1J5WZMFFFPDViuo0wkk5eA",
@@ -4425,6 +5763,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4432,6 +5776,7 @@
     },
     {
       "id": "j8FhnRYFCW4",
+      "manualSubmission": false,
       "title": "Jupiter Pulse estrena \"Are You Real?\", la versión en inglés de su último lanzamiento",
       "channel": "ElFiesta_es",
       "channelId": "UC0TFrZcCx9cKYApws5Trh-Q",
@@ -4448,6 +5793,12 @@
           "views": 5,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4455,6 +5806,7 @@
     },
     {
       "id": "9hAf1xBcRBU",
+      "manualSubmission": false,
       "title": "Endless Night (Original Mix) | Dreamy Romantic Melodic House & Deep Electronic",
       "channel": "AXYBIT XX",
       "channelId": "UC8rrm1NpLv9lljmE25dAlUQ",
@@ -4470,6 +5822,11 @@
           "measuredAt": "2026-11-30T13:10:36.200250+00:00",
           "views": 32,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 32,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4477,6 +5834,7 @@
     },
     {
       "id": "bDPLeMf9fhM",
+      "manualSubmission": false,
       "title": "Escape the Noise | Night Drive Music & Melodic Techno for Deep Focus | Escape from Lies",
       "channel": "Hidden Echo",
       "channelId": "UCCG2ITS84LMz0OoOgkoTGHQ",
@@ -4493,6 +5851,12 @@
           "views": 183,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 182,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4500,6 +5864,7 @@
     },
     {
       "id": "ruCysbtYfRs",
+      "manualSubmission": false,
       "title": "132 BPM hold the light El-em - Gold Parade #MelodicTechno #Shorts #Techno #EDM #ElectronicMusic",
       "channel": "El-em Music",
       "channelId": "UC19j_Y86NYDjsu7oGMLaVQw",
@@ -4516,6 +5881,12 @@
           "views": 16,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4523,6 +5894,7 @@
     },
     {
       "id": "XVqjilQbMJo",
+      "manualSubmission": false,
       "title": "OUT NOW! | beatport Exclusive #ricebowlrecordings #techno #trippytechno #music #technodance",
       "channel": "Rice Bowl Recordings",
       "channelId": "UCHQWyKjsvdBcO2CpE2911pw",
@@ -4539,6 +5911,12 @@
           "views": 47,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 47,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4546,6 +5924,7 @@
     },
     {
       "id": "12bd4uKvTBI",
+      "manualSubmission": false,
       "title": "Russian Deep House 2026 | ❤️ Музыка для души | Совершенная любовь | Melodic Deep House & Night Drive",
       "channel": "Russian Deep House",
       "channelId": "UCCmbcL6fL-Ho8F28Em2TuuA",
@@ -4562,6 +5941,12 @@
           "views": 72,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 72,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4569,6 +5954,7 @@
     },
     {
       "id": "wbbiExBynkA",
+      "manualSubmission": false,
       "title": "New Music Mix 2026 — House, Techno & Electronica (New Releases) · Today's Discoveries — 27 Nov",
       "channel": "Nikita Cano",
       "channelId": "UCjh0rFZtP4LOuVfwzYirfdw",
@@ -4586,6 +5972,12 @@
           "views": 34,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 33,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4593,6 +5985,7 @@
     },
     {
       "id": "kajh2eMYlwE",
+      "manualSubmission": false,
       "title": "The Horizon Line - Melodic House & Dance Pop Track | Clean High-Definition Audio",
       "channel": "@InfinovaMusicOfficial",
       "channelId": "UC2ECKY5BB0rsZfkqcqXLR9g",
@@ -4609,6 +6002,12 @@
           "views": 21,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 21,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4616,6 +6015,7 @@
     },
     {
       "id": "mwpTE8MEYAs",
+      "manualSubmission": false,
       "title": "Cristoph - One Foot In The Rave (Extended Mix)",
       "channel": "Aphelion Music",
       "channelId": "UC-0tVXD8PHrPf4z4yokCkZg",
@@ -4632,6 +6032,12 @@
           "views": 565,
           "likes": 25,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 565,
+          "likes": 25,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4639,6 +6045,7 @@
     },
     {
       "id": "QH4hbHH5F9I",
+      "manualSubmission": false,
       "title": "The Horizon Line - Melodic House & Dance Pop Track | Clean High-Definition Audio",
       "channel": "@InfinovaMusicOfficial",
       "channelId": "UC2ECKY5BB0rsZfkqcqXLR9g",
@@ -4655,6 +6062,12 @@
           "views": 10,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4662,6 +6075,7 @@
     },
     {
       "id": "v9g8ly0DIbg",
+      "manualSubmission": false,
       "title": "XHOUSE | Where The River Meets The Sea | Melodic House",
       "channel": "XHOUSE",
       "channelId": "UCunda9pskNYgzRIaGgGWA2g",
@@ -4678,6 +6092,12 @@
           "views": 128,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 128,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4685,6 +6105,7 @@
     },
     {
       "id": "bDsQji2LSMw",
+      "manualSubmission": false,
       "title": "Afro House 2026  Deep Melodic Set  Black Coffee Style Vol  1 ☕️",
       "channel": "MELOZA AFRO",
       "channelId": "UCJmTk6NBSs_aLvBYD8pdP4w",
@@ -4701,6 +6122,12 @@
           "views": 24,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 24,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4708,6 +6135,7 @@
     },
     {
       "id": "4SSn6ZzuhLs",
+      "manualSubmission": false,
       "title": "dunes mix to free your soul | melodic house & techno | TAY X Live @ Big Dune",
       "channel": "TAY X",
       "channelId": "UCSd5Vha3-qIP4bHU5GY2eag",
@@ -4724,6 +6152,12 @@
           "views": 848,
           "likes": 32,
           "comments": 15
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 848,
+          "likes": 32,
+          "comments": 15
         }
       ],
       "releaseDateVerified": false,
@@ -4731,6 +6165,7 @@
     },
     {
       "id": "FK1Wm8Y4r1I",
+      "manualSubmission": false,
       "title": "Varsente - Colourful (Progressive Trance | Ellitical Sun Recordings)",
       "channel": "Elliptical Sun Music",
       "channelId": "UCqs6-itsaTOJkGXXRb_0pbA",
@@ -4747,6 +6182,12 @@
           "views": 163,
           "likes": 7,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 163,
+          "likes": 7,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4754,6 +6195,7 @@
     },
     {
       "id": "V6akbSuAfmI",
+      "manualSubmission": false,
       "title": "OUT NOW! | Worldwide Release #ricebowlrecordings #techno #trippytechno #music #technodance",
       "channel": "Rice Bowl Recordings",
       "channelId": "UCHQWyKjsvdBcO2CpE2911pw",
@@ -4771,6 +6213,12 @@
           "views": 66,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 66,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4778,6 +6226,7 @@
     },
     {
       "id": "N2YGMguhq48",
+      "manualSubmission": false,
       "title": "Magillian Night Ride Progressive House Track Out on Musica Gourmet",
       "channel": "Musica Gourmet",
       "channelId": "UC6wUXbIsTsnpnz4pHjpq_qA",
@@ -4794,6 +6243,12 @@
           "views": 197,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 197,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4801,6 +6256,7 @@
     },
     {
       "id": "aF_g_ePdJtI",
+      "manualSubmission": false,
       "title": "OUT NOW! | Worldwide Release #ricebowlrecordings #techno #trippytechno #music #technodance",
       "channel": "Rice Bowl Recordings",
       "channelId": "UCHQWyKjsvdBcO2CpE2911pw",
@@ -4817,6 +6273,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4824,6 +6286,7 @@
     },
     {
       "id": "N5ToFS1FHuU",
+      "manualSubmission": false,
       "title": "El-em - Open Iris | Melodic House #MelodicHouse #HouseMusic #EDM #ElectronicMusic #DanceMusic",
       "channel": "El-em Music",
       "channelId": "UC19j_Y86NYDjsu7oGMLaVQw",
@@ -4840,6 +6303,12 @@
           "views": 12,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 12,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4847,6 +6316,7 @@
     },
     {
       "id": "FUPIRC9Nrk8",
+      "manualSubmission": false,
       "title": "Backeer & Elline Bringing the heat to the club with “I Like Girls”",
       "channel": "QulaqAs",
       "channelId": "UCcJ6hq0fRW2FZPF6YUND37Q",
@@ -4863,6 +6333,12 @@
           "views": 420,
           "likes": 17,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 420,
+          "likes": 17,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4870,6 +6346,7 @@
     },
     {
       "id": "K241d2b2AzM",
+      "manualSubmission": false,
       "title": "El-em - Quiet Twin | Melodic Techno #MelodicTechno #Techno #EDM #ElectronicMusic #DanceMusic",
       "channel": "El-em Music",
       "channelId": "UC19j_Y86NYDjsu7oGMLaVQw",
@@ -4886,6 +6363,12 @@
           "views": 20,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 20,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4893,6 +6376,7 @@
     },
     {
       "id": "jTj4oA7vDf8",
+      "manualSubmission": false,
       "title": "Melodic Progressive House 🔥 \"Catch the Fire\" — Out Now",
       "channel": "MikSiela",
       "channelId": "UCVotemUeSutFskgZSpbQ6jw",
@@ -4909,6 +6393,12 @@
           "views": 165,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 165,
+          "likes": 8,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4916,6 +6406,7 @@
     },
     {
       "id": "u0CHuvJ-8LA",
+      "manualSubmission": false,
       "title": "El-em - Cold Chamber | Melodic Techno #MelodicTechno #Techno #EDM #ElectronicMusic #DanceMusic",
       "channel": "El-em Music",
       "channelId": "UC19j_Y86NYDjsu7oGMLaVQw",
@@ -4932,6 +6423,12 @@
           "views": 21,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 21,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4939,6 +6436,7 @@
     },
     {
       "id": "t130Wgua3YY",
+      "manualSubmission": false,
       "title": "Armin van Buuren, Ace of Base, Sean Paul & more... Melodic Techno & Progressive House Mix 2026",
       "channel": "Jebbeli Tarik",
       "channelId": "UCdRUS_5HD36vHmkUxuO0wqg",
@@ -4955,6 +6453,12 @@
           "views": 75,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 75,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4962,6 +6466,7 @@
     },
     {
       "id": "rJq9eWHdv6c",
+      "manualSubmission": false,
       "title": "Ragnarök On Earth – OUT NOW! | Melodic Techno – Zener Música #Shorts",
       "channel": "ZENER MÚSICA",
       "channelId": "UCjPjRrFFLflyMLTHFvPjyXw",
@@ -4978,6 +6483,12 @@
           "views": 630,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 630,
+          "likes": 8,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4985,6 +6496,7 @@
     },
     {
       "id": "6w2mNg-TBaU",
+      "manualSubmission": false,
       "title": "Daniel Tonik, Azxure - Breathe (Mynos Remix) (Organic House / Progressive Deep) [Visualizer]",
       "channel": "Hamsa Records",
       "channelId": "UCzC3P8BEMjm82QxwPBsP6hg",
@@ -5001,6 +6513,12 @@
           "views": 7,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5008,6 +6526,7 @@
     },
     {
       "id": "iyCnm4RD8Js",
+      "manualSubmission": false,
       "title": "WOH GUZRE LAMHE ❤️ | Dark Romantic Love Song 2026 | Cinematic Progressive House | MYSTUDIO PRESENTS",
       "channel": "𝕄𝕐 𝕊𝕋𝕌𝔻𝕀𝕆",
       "channelId": "UCB0uG3ZB3P_5nJS7X-QrTBA",
@@ -5023,6 +6542,11 @@
           "measuredAt": "2026-11-30T13:10:36.200250+00:00",
           "views": 2049,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2049,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5030,6 +6554,7 @@
     },
     {
       "id": "xgYms0p-xLE",
+      "manualSubmission": false,
       "title": "Echoes of You 2 (Radio Edit)",
       "channel": "MM2BE ",
       "channelId": "UCic2lT61CE_4b8m6RUuYCcQ",
@@ -5046,6 +6571,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5053,6 +6584,7 @@
     },
     {
       "id": "RqfXDFpCFtg",
+      "manualSubmission": false,
       "title": "Dark Moon (Radio Edit)",
       "channel": "MM2BE ",
       "channelId": "UCic2lT61CE_4b8m6RUuYCcQ",
@@ -5069,6 +6601,12 @@
           "views": 0,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5076,6 +6614,7 @@
     },
     {
       "id": "UgvNwg7rjK4",
+      "manualSubmission": false,
       "title": "K 596 (Radio Edit)",
       "channel": "MM2BE ",
       "channelId": "UCic2lT61CE_4b8m6RUuYCcQ",
@@ -5092,6 +6631,12 @@
           "views": 0,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5099,6 +6644,7 @@
     },
     {
       "id": "BGFc12gYH1s",
+      "manualSubmission": false,
       "title": "Nick Newman – MASTERMIND | The New Album Out now🧠",
       "channel": "Manual Music",
       "channelId": "UChWOFSK0frr-h6Ltx_P9PYA",
@@ -5115,6 +6661,12 @@
           "views": 92,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 92,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5122,6 +6674,7 @@
     },
     {
       "id": "RkhJS3dmjyA",
+      "manualSubmission": false,
       "title": "Melodic Techno Mix 2026 — Deep Atmospheric Vibes  Focus & Relaxation",
       "channel": "Techno Vibe Music",
       "channelId": "UCsAxUwUdmDWDvJHb6mei78g",
@@ -5138,6 +6691,12 @@
           "views": 122,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 123,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5145,6 +6704,7 @@
     },
     {
       "id": "SlUAT5IY33g",
+      "manualSubmission": false,
       "title": "New Melodic Techno Track 2026 | Odyssey (Out Nov 30)",
       "channel": "Dmitriy Tkachenko",
       "channelId": "UCEB4vMZblXhd2htA8dr9k7A",
@@ -5161,6 +6721,12 @@
           "views": 149,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 149,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5168,6 +6734,7 @@
     },
     {
       "id": "UAJsnP2Aki4",
+      "manualSubmission": false,
       "title": "Onos - Hefestus (Melodic Techno)",
       "channel": "segment music",
       "channelId": "UC9jmAAwVSEYr-TvHO-j_uxA",
@@ -5184,6 +6751,12 @@
           "views": 60,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 61,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5191,6 +6764,7 @@
     },
     {
       "id": "MmgjMSpXQFA",
+      "manualSubmission": false,
       "title": "Melodic Techno 2026  Dark, Progressive & Hypnotic  Late Night Playlist",
       "channel": "Techno Vibe Music",
       "channelId": "UCsAxUwUdmDWDvJHb6mei78g",
@@ -5207,6 +6781,12 @@
           "views": 451,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 451,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5214,6 +6794,7 @@
     },
     {
       "id": "kzdnBRuNJms",
+      "manualSubmission": false,
       "title": "New Music Mix 2026 — House, Techno & Electronica (New Releases) · Today's Discoveries — 26 Nov",
       "channel": "Nikita Cano",
       "channelId": "UCjh0rFZtP4LOuVfwzYirfdw",
@@ -5230,6 +6811,12 @@
           "views": 66,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 66,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5237,6 +6824,7 @@
     },
     {
       "id": "WQXhNlnl8QE",
+      "manualSubmission": false,
       "title": "LOCATION SENT! 📍🔥 | Hard Melodic Techno • 133 BPM | Official Music Video | Sudeium",
       "channel": "aixon",
       "channelId": "UCFnBp4rVUNuM8O6w9PpIWCg",
@@ -5253,6 +6841,12 @@
           "views": 320,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 318,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5260,6 +6854,7 @@
     },
     {
       "id": "58KwPm0pNrE",
+      "manualSubmission": false,
       "title": "November Mix 2026 by NineFX (Melodic Techno, Progressive, Indie Tech)",
       "channel": "NineFX",
       "channelId": "UCRdEYQ2SZDpg3ZH5y97YASg",
@@ -5276,6 +6871,12 @@
           "views": 95,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 95,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5283,6 +6884,7 @@
     },
     {
       "id": "xTjYZjkLgIQ",
+      "manualSubmission": false,
       "title": "El-em - Silver Thread | Melodic Techno #MelodicTechno #Techno #EDM #ElectronicMusic #DanceMusic",
       "channel": "El-em Music",
       "channelId": "UC19j_Y86NYDjsu7oGMLaVQw",
@@ -5299,6 +6901,12 @@
           "views": 55,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 55,
+          "likes": 2,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5306,6 +6914,7 @@
     },
     {
       "id": "Rmhe3f5xpsM",
+      "manualSubmission": false,
       "title": "Dykstra, Baseli - Missing Control [IbogaTech] Techno (Peak Time / Driving)",
       "channel": "Noxxta",
       "channelId": "UCfa3joBlqx7uQkajjGP_bGA",
@@ -5322,6 +6931,12 @@
           "views": 357,
           "likes": 18,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 357,
+          "likes": 18,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5329,6 +6944,7 @@
     },
     {
       "id": "SJyk73vUPkI",
+      "manualSubmission": false,
       "title": "Will You Answer Me — Melodic Techno Deep House Night Drive | LATE EXIT",
       "channel": "LATE EXIT",
       "channelId": "UCA24za7DjZycSkTsFfogyVQ",
@@ -5345,6 +6961,34 @@
           "views": 97,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 97,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "VlyXVW-4ATE",
+      "manualSubmission": true,
+      "title": "The Notorious B.I.G. feat. Bone Thugs-N-Harmony - Notorious Thugs (Solomun Remix)",
+      "channel": "Solomun (Official)",
+      "channelId": "UCN8v8tNOCmaZaN-t4ynDdEA",
+      "publishedAt": "2026-11-13T12:36:34Z",
+      "url": "https://www.youtube.com/watch?v=VlyXVW-4ATE",
+      "duration": "PT3M57S",
+      "embeddable": true,
+      "searchQueries": [],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 119348,
+          "likes": 2727,
+          "comments": 102
         }
       ],
       "releaseDateVerified": false,
