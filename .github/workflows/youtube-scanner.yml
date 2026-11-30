@@ -51,12 +51,12 @@ jobs:
                       continue
                   previous=records.get(vid,{})
                   history=previous.get('metricsHistory',[])
-                  sample={'measuredAt':now.isoformat(),'views':int(stats.get('viewCount',0))}
+                  sample={'measuredAt':now.isoformat(),'views':int(stats['viewCount']) if 'viewCount' in stats else None}
                   for src,dst in [('likeCount','likes'),('commentCount','comments')]:
                       if src in stats: sample[dst]=int(stats[src])
                   history=[h for h in history if h['measuredAt']>=cutoff.isoformat()]
                   history.append(sample)
-                  records[vid]={'id':vid,'title':s['title'],'channel':s['channelTitle'],'channelId':s['channelId'],'publishedAt':s['publishedAt'],'url':'https://www.youtube.com/watch?v='+vid,'duration':item['contentDetails']['duration'],'embeddable':item.get('status',{}).get('embeddable',False),'searchQueries':sorted(set(previous.get('searchQueries',[]))|found.get(vid,set())),'metricsHistory':history,'releaseDateVerified':False,'fullPlaybackVerified':False}
+                  records[vid]={'id':vid,'title':s['title'],'channel':s['channelTitle'],'channelId':s['channelId'],'publishedAt':s['publishedAt'],'url':'https://www.youtube.com/watch?v='+vid,'duration':item.get('contentDetails',{}).get('duration'),'embeddable':item.get('status',{}).get('embeddable',False),'searchQueries':sorted(set(previous.get('searchQueries',[]))|found.get(vid,set())),'metricsHistory':history,'releaseDateVerified':False,'fullPlaybackVerified':False}
           path.parent.mkdir(exist_ok=True)
           path.write_text(json.dumps({'updatedAt':now.isoformat(),'note':'Discovery candidates; upload date is not verified release date. Search queries are not verified genres.','videos':sorted(records.values(),key=lambda v:v['publishedAt'],reverse=True)},ensure_ascii=False,indent=2)+'\n')
           print('Candidates stored:',len(records))
