@@ -1,11 +1,384 @@
 {
-  "updatedAt": "2026-11-30T13:23:01.488763+00:00",
+  "updatedAt": "2026-11-30T16:24:16.002129+00:00",
   "manualVideoIds": [
-    "VlyXVW-4ATE"
+    "VlyXVW-4ATE",
+    "mXzNtTOlFdA"
   ],
   "unavailableManualIds": [],
   "note": "Discovery candidates; upload date is not verified release date. Search queries are not verified genres.",
   "videos": [
+    {
+      "id": "ZAS5T9uMc9M",
+      "manualSubmission": false,
+      "title": "SCHRANZ 160 BPM 🔥 Dark Rave Vibes – Maximaler Druck & brutale Techno-Kicks!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T15:47:09Z",
+      "url": "https://www.youtube.com/watch?v=ZAS5T9uMc9M",
+      "duration": "PT3H4S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 8,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "HdEPlyuVDAg",
+      "manualSubmission": false,
+      "title": "HARD TECHNO RAVE 2026 ⚡ Raw German Schranz & Dark Female Vocals",
+      "channel": "Techno Afterdark 909",
+      "channelId": "UCD1N3IazDP4xTp3X6QoUvPA",
+      "publishedAt": "2026-11-30T15:45:11Z",
+      "url": "https://www.youtube.com/watch?v=HdEPlyuVDAg",
+      "duration": "PT1H7M50S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "GUV7cOS-5pM",
+      "manualSubmission": false,
+      "title": "Korolova & Clér Letiv – Paradise (Extended Mix) | Melodic House & Techno 2026",
+      "channel": "NOXARA MUSIC LIFE",
+      "channelId": "UCtJ4f3twF62zos3lNgdaZ6Q",
+      "publishedAt": "2026-11-30T15:30:10Z",
+      "url": "https://www.youtube.com/watch?v=GUV7cOS-5pM",
+      "duration": "PT5M10S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T13:10:36.200250+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "OO5hbmDHsk4",
+      "manualSubmission": false,
+      "title": "EFCNT 035 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T15:06:05Z",
+      "url": "https://www.youtube.com/watch?v=OO5hbmDHsk4",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "G8-ViRUKuK0",
+      "manualSubmission": false,
+      "title": "Your speakers are not ready! | Industrial Techno Schranz | Teaser 2 #industrialtechno",
+      "channel": "RAWPOW",
+      "channelId": "UChcDK6XnLqUW5phguBk6LiA",
+      "publishedAt": "2026-11-30T14:42:23Z",
+      "url": "https://www.youtube.com/watch?v=G8-ViRUKuK0",
+      "duration": "PT16S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "0ec8jRI55oc",
+      "manualSubmission": false,
+      "title": "SCHRANZ 160 BPM 🔥 Hard Techno direkt aus der dunklen Nacht!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T14:41:53Z",
+      "url": "https://www.youtube.com/watch?v=0ec8jRI55oc",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 10,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "nsfnvwm6OdE",
+      "manualSubmission": false,
+      "title": "KUKO – SCHNEE ENGEL ft. panicbaby | Hard Techno Live Preview 2026",
+      "channel": "Vibes",
+      "channelId": "UCz8bBAnzrbfMI5V4LY4XUIQ",
+      "publishedAt": "2026-11-30T14:31:48Z",
+      "url": "https://www.youtube.com/watch?v=nsfnvwm6OdE",
+      "duration": "PT27S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 7,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "CAEVSgJvTuY",
+      "manualSubmission": false,
+      "title": "NIKA - Where My Heart Finds You | Vocal Trance",
+      "channel": "NIKA",
+      "channelId": "UC7SXR05OVqu1IkBfUqX5B-w",
+      "publishedAt": "2026-11-30T14:02:38Z",
+      "url": "https://www.youtube.com/watch?v=CAEVSgJvTuY",
+      "duration": "PT30S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 51,
+          "likes": 4,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "8bgSywCH0fg",
+      "manualSubmission": false,
+      "title": "🔥 HARD TECHNO RAMPAGE | 158 BPM Brutal Industrial Techno & Modern Schranz Rave Mix",
+      "channel": "Zoo Sound",
+      "channelId": "UCFSLTBKmH3ZjYIxYQk46jJQ",
+      "publishedAt": "2026-11-30T14:01:29Z",
+      "url": "https://www.youtube.com/watch?v=8bgSywCH0fg",
+      "duration": "PT36M8S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "qwmOse1PQ1M",
+      "manualSubmission": false,
+      "title": "Morris Tellez - Bigols now available on all major platforms! #outnow #newrelease #languagesmusic",
+      "channel": "#languages music",
+      "channelId": "UCSDf9Rj-40iI_OQ1UzO5e2w",
+      "publishedAt": "2026-11-30T14:00:07Z",
+      "url": "https://www.youtube.com/watch?v=qwmOse1PQ1M",
+      "duration": "PT41S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "Bp0UsbFsO3k",
+      "manualSubmission": false,
+      "title": "SCHRANZ MIX 🔥 Endlose Techno-Nächte – Harte Beats & kompromissloser Bass!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T13:58:58Z",
+      "url": "https://www.youtube.com/watch?v=Bp0UsbFsO3k",
+      "duration": "PT3H7S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 11,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "yidv238miYE",
+      "manualSubmission": false,
+      "title": "🎧 // 𝘽𝙍𝙀𝙂𝘼 𝘿𝙊 𝙇𝙊𝙑𝙀 - 𝙉𝙭𝙭𝙠𝙯 | #nxxkz #bregadolove #bassedit",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-30T13:56:13Z",
+      "url": "https://www.youtube.com/watch?v=yidv238miYE",
+      "duration": "PT51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 130,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "4EUg8VH7cnU",
+      "manualSubmission": false,
+      "title": "Julia Solara - Between Worlds | Emotional Female Vocal Trance",
+      "channel": "Julia Solara",
+      "channelId": "UCIeBUMXBJtgUs-PCs8fCM4Q",
+      "publishedAt": "2026-11-30T13:42:48Z",
+      "url": "https://www.youtube.com/watch?v=4EUg8VH7cnU",
+      "duration": "PT4M26S",
+      "embeddable": false,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 12,
+          "likes": 3,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "pvH8xKf-k-g",
+      "manualSubmission": false,
+      "title": "SCHRANZ MIX 🔥 Keine Pause, nur Hard Techno! | Brutaler Underground Rave 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T13:35:31Z",
+      "url": "https://www.youtube.com/watch?v=pvH8xKf-k-g",
+      "duration": "PT3H4S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 12,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "w5YJnSfjQ9k",
+      "manualSubmission": false,
+      "title": "EFCNT 037 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T13:04:26Z",
+      "url": "https://www.youtube.com/watch?v=w5YJnSfjQ9k",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
     {
       "id": "S9Fy-UbMvBI",
       "manualSubmission": false,
@@ -28,6 +401,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -61,6 +440,60 @@
           "views": 0,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 19,
+          "likes": 4,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "vKAlQiHKchY",
+      "manualSubmission": false,
+      "title": "[New Release] Engine of Destruction - Boa1982 (Polar X)",
+      "channel": "Polar Impact Records",
+      "channelId": "UCWgJdLnBw8p5xIJT3xBpYkQ",
+      "publishedAt": "2026-11-30T12:03:17Z",
+      "url": "https://www.youtube.com/watch?v=vKAlQiHKchY",
+      "duration": "PT8M35S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 6,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "J_2xzlZJz2g",
+      "manualSubmission": false,
+      "title": "DO LEAD THEE (186 BPM Club Master) // Whiplash Drop // Len P. van der Hof #hardtechno #shorts",
+      "channel": "Len P. van der Hof",
+      "channelId": "UCTG20buKqYYbitqqf7l3zJA",
+      "publishedAt": "2026-11-30T12:00:28Z",
+      "url": "https://www.youtube.com/watch?v=J_2xzlZJz2g",
+      "duration": "PT12S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 43,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -91,6 +524,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "eajvsWIRRY4",
+      "manualSubmission": false,
+      "title": "HONEY – INTO THE HIVE | Episode 006 | Schranz & Hard Techno DJ Mix",
+      "channel": "honey",
+      "channelId": "UCAP1VqzaltD4vGA9dRzne1g",
+      "publishedAt": "2026-11-30T12:00:10Z",
+      "url": "https://www.youtube.com/watch?v=eajvsWIRRY4",
+      "duration": "PT57M54S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 9,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -118,6 +581,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -151,6 +620,36 @@
           "views": 2,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 16,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "wH93tbAYCeE",
+      "manualSubmission": false,
+      "title": "Looking for fresh trance? New anthems every week #shorts",
+      "channel": "Quantum Scout",
+      "channelId": "UC03itWzsm_iNqLJTUq3S0JA",
+      "publishedAt": "2026-11-30T11:50:32Z",
+      "url": "https://www.youtube.com/watch?v=wH93tbAYCeE",
+      "duration": "PT30S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 20,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -181,6 +680,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 4,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -209,6 +714,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 10,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 29,
           "likes": 3,
           "comments": 1
         }
@@ -241,6 +752,60 @@
           "views": 4,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 80,
+          "likes": 5,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "v2BCn7G7TzU",
+      "manualSubmission": false,
+      "title": "SCHRANZ NONSTOP 🔥 Die härtesten Beats des Undergrounds! | Brutaler Hard Techno Rave Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T11:22:21Z",
+      "url": "https://www.youtube.com/watch?v=v2BCn7G7TzU",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 8,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "VhtXvVc8XsI",
+      "manualSubmission": false,
+      "title": "EFCNT 035 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T11:04:14Z",
+      "url": "https://www.youtube.com/watch?v=VhtXvVc8XsI",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 12,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -269,6 +834,36 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "HYYgjSOKgz8",
+      "manualSubmission": false,
+      "title": "101 – F.U.K. THE BASS (Official Audio) | Hard Techno",
+      "channel": "EINS:NULL:EINS",
+      "channelId": "UCIRlszvLhH12jvlBkmP4JRg",
+      "publishedAt": "2026-11-30T11:00:25Z",
+      "url": "https://www.youtube.com/watch?v=HYYgjSOKgz8",
+      "duration": "PT3M42S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
           "likes": 0,
           "comments": 0
         }
@@ -301,6 +896,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -317,7 +918,8 @@
       "duration": "PT3M31S",
       "embeddable": true,
       "searchQueries": [
-        "tech house deep house new music"
+        "tech house deep house new music",
+        "underground electronic music remix edit"
       ],
       "metricsHistory": [
         {
@@ -330,6 +932,12 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 64,
           "likes": 5,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 145,
+          "likes": 7,
           "comments": 1
         }
       ],
@@ -361,6 +969,36 @@
           "views": 4,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 5,
+          "likes": 3,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "IExEWxQg8Js",
+      "manualSubmission": false,
+      "title": "SCHRANZ NONSTOP 🔥 160 BPM – Endlose Kicks & dunkle Beats! | Hard Techno Rave Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T10:45:44Z",
+      "url": "https://www.youtube.com/watch?v=IExEWxQg8Js",
+      "duration": "PT3H7S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 13,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -389,6 +1027,108 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "2IfiZ-LJeUE",
+      "manualSubmission": false,
+      "title": "Leil | Arab Desert Techno House | Hypnotic Underground Mix 2026 for Deep Focus | Club Edit",
+      "channel": "Sahara Bass Club",
+      "channelId": "UCrVMCExL4hemkqiOg2xbU7w",
+      "publishedAt": "2026-11-30T10:30:07Z",
+      "url": "https://www.youtube.com/watch?v=2IfiZ-LJeUE",
+      "duration": "PT1H5M29S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "-JmZZkyM0Ts",
+      "manualSubmission": false,
+      "title": "⚠️ SWEEP DOWN | HARD TECHNO / SCHRANZ",
+      "channel": "Factorythm",
+      "channelId": "UCZlQaMmLO2Zn-Vxde7WHhlw",
+      "publishedAt": "2026-11-30T10:14:42Z",
+      "url": "https://www.youtube.com/watch?v=-JmZZkyM0Ts",
+      "duration": "PT8S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 224,
+          "likes": 5,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "rAN5ejPGNd0",
+      "manualSubmission": false,
+      "title": "DON'T CRY – Welcome To The Rave ⛓️ #hardtechno #shorts",
+      "channel": "DON'T CRY | Hard Techno DJ",
+      "channelId": "UCWLS76AgDlLmV-ne7E9uVIw",
+      "publishedAt": "2026-11-30T10:02:44Z",
+      "url": "https://www.youtube.com/watch?v=rAN5ejPGNd0",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 55,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "N5lrqx9T4tE",
+      "manualSubmission": false,
+      "title": "SCHRANZ 160 BPM 🔥 Rave Energy ohne eine Sekunde Pause! | Hard Techno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T09:46:50Z",
+      "url": "https://www.youtube.com/watch?v=N5lrqx9T4tE",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 8,
           "likes": 0,
           "comments": 0
         }
@@ -421,6 +1161,12 @@
           "views": 24,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 36,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -449,6 +1195,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 32,
           "likes": 0,
           "comments": 0
         }
@@ -481,6 +1233,60 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "TCEXf9SItn0",
+      "manualSubmission": false,
+      "title": "EFCNT 035 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T09:07:05Z",
+      "url": "https://www.youtube.com/watch?v=TCEXf9SItn0",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 16,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "aHJkA552gbs",
+      "manualSubmission": false,
+      "title": "HARD SCHRANZ 🔥 Der Bass kennt keine Grenzen | Brutaler Hardtechno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T09:05:27Z",
+      "url": "https://www.youtube.com/watch?v=aHJkA552gbs",
+      "duration": "PT3H7S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 25,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -511,6 +1317,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "xrTf5Ji3JPI",
+      "manualSubmission": false,
+      "title": "SCHRANZ | WELCOME TO THE SYSTOLIC UNDERGROUND 🩸",
+      "channel": "SYSTOLIC | SCHRANZ & HARD TECHNO",
+      "channelId": "UC485_Oyls4lyWYhf3S7RBEA",
+      "publishedAt": "2026-11-30T09:00:28Z",
+      "url": "https://www.youtube.com/watch?v=xrTf5Ji3JPI",
+      "duration": "PT16S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 179,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -538,6 +1374,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -571,6 +1413,108 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 57,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "sq0BOdyiahI",
+      "manualSubmission": false,
+      "title": "SCHRANZ MIX 2026 ⚡ Hard Techno für die ganze Nacht | Harter Bass & Eskalation",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:59:17Z",
+      "url": "https://www.youtube.com/watch?v=sq0BOdyiahI",
+      "duration": "P0D",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "8Dx3_clsrgE",
+      "manualSubmission": false,
+      "title": "SCHRANZ 160 BPM 🔥 Der Bass übernimmt die Nacht! | Hard Techno Nonstop",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:50:44Z",
+      "url": "https://www.youtube.com/watch?v=8Dx3_clsrgE",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 9,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ZDOQXK2DTtA",
+      "manualSubmission": false,
+      "title": "SCHRANZ ⚡ Pure Energie aus dem Berliner Underground | Hard Techno DJ Set",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:44:42Z",
+      "url": "https://www.youtube.com/watch?v=ZDOQXK2DTtA",
+      "duration": "PT3H8S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 9,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "dOZ68tSW-GE",
+      "manualSubmission": false,
+      "title": "SCHRANZ 🔥 DER RAVE BEGINNT MIT DEM ERSTEN KICK! | Brutaler Hard Techno",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:33:40Z",
+      "url": "https://www.youtube.com/watch?v=dOZ68tSW-GE",
+      "duration": "P0D",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -601,6 +1545,84 @@
           "views": 724,
           "likes": 4,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 995,
+          "likes": 9,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "33fhbcWtgJg",
+      "manualSubmission": false,
+      "title": "SCHRANZ 🔥 DARK INDUSTRIAL TECHNO | NONSTOP HARD RAVE – Der Underground eskaliert!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:28:37Z",
+      "url": "https://www.youtube.com/watch?v=33fhbcWtgJg",
+      "duration": "P0D",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "qfs93N71pH8",
+      "manualSubmission": false,
+      "title": "SCHRANZ 155 BPM 🔥 DER SOUND DER NACHT | Harter Techno für echte Rave-Eskalation",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:21:57Z",
+      "url": "https://www.youtube.com/watch?v=qfs93N71pH8",
+      "duration": "P0D",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ajIvDH7WEnU",
+      "manualSubmission": false,
+      "title": "SCHRANZ Berlin Underground ⚡ Maximaler Druck – Brutaler Sound für echte Rave-Fans",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T07:16:50Z",
+      "url": "https://www.youtube.com/watch?v=ajIvDH7WEnU",
+      "duration": "P0D",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -630,6 +1652,36 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 0,
           "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "FrS_mMTDTxc",
+      "manualSubmission": false,
+      "title": "EFCNT 037 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T07:02:41Z",
+      "url": "https://www.youtube.com/watch?v=FrS_mMTDTxc",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 45,
+          "likes": 4,
           "comments": 0
         }
       ],
@@ -661,6 +1713,12 @@
           "views": 7,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 90,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -688,6 +1746,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -721,6 +1785,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -751,6 +1821,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 83,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -779,6 +1855,60 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "Dri6FmtrgEc",
+      "manualSubmission": false,
+      "title": "Schranz Hard Techno 🔥 Der kompromisslose Sound der Underground-Rave-Szene!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T06:22:42Z",
+      "url": "https://www.youtube.com/watch?v=Dri6FmtrgEc",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "zUBqBY-DB8s",
+      "manualSubmission": false,
+      "title": "Schranz Vollgas 🔥 Maximale Hard-Techno-Energie für deinen nächsten Rave!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T06:07:55Z",
+      "url": "https://www.youtube.com/watch?v=zUBqBY-DB8s",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 13,
           "likes": 0,
           "comments": 0
         }
@@ -811,6 +1941,36 @@
           "views": 36,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 54,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "2z9AJlIXlCk",
+      "manualSubmission": false,
+      "title": "Die Nacht voller Beats 2026 🔥 Der ultimative Hard Techno & Rave Mix!",
+      "channel": "Noir R&B Hits",
+      "channelId": "UCY-tdARd6LWf-R8RQA2XP9w",
+      "publishedAt": "2026-11-30T05:38:58Z",
+      "url": "https://www.youtube.com/watch?v=2z9AJlIXlCk",
+      "duration": "PT3H11S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -841,6 +2001,36 @@
           "views": 229,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 378,
+          "likes": 8,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "FmRYUVumtyw",
+      "manualSubmission": false,
+      "title": "EFCNT 038 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T05:02:05Z",
+      "url": "https://www.youtube.com/watch?v=FmRYUVumtyw",
+      "duration": "PT22S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 37,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -869,6 +2059,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 16,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 29,
           "likes": 0,
           "comments": 0
         }
@@ -901,6 +2097,12 @@
           "views": 7,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 88,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -931,6 +2133,12 @@
           "views": 46,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 78,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -958,6 +2166,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 30,
           "likes": 0,
           "comments": 0
@@ -991,6 +2205,12 @@
           "views": 116,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 125,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1018,6 +2238,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -1051,6 +2277,60 @@
           "views": 22,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 37,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ArB_QPeYn1Q",
+      "manualSubmission": false,
+      "title": "SCHRANZ 2026 🔥 160 BPM – Brutaler Night Drive Techno Mix | Nonstop Hard Techno für wilde Nächte",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T04:11:17Z",
+      "url": "https://www.youtube.com/watch?v=ArB_QPeYn1Q",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "L9DetJsU3s4",
+      "manualSubmission": false,
+      "title": "🎧 // 𝙋𝙇𝘼𝙉𝙆𝙏𝙊𝙉 𝙁𝙐𝙉𝙆 - 𝙒𝙐𝙔𝙎 | #planktonfunk #wuys #bassboosted",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-30T04:04:13Z",
+      "url": "https://www.youtube.com/watch?v=L9DetJsU3s4",
+      "duration": "PT51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 658,
+          "likes": 10,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1081,6 +2361,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1108,6 +2394,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -1141,6 +2433,156 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "RaVMVZWmuRM",
+      "manualSubmission": false,
+      "title": "SCHRANZ 155 BPM 🔥 Dunkler Techno mit brutaler Rave-Energie | Berlin Underground",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T03:11:41Z",
+      "url": "https://www.youtube.com/watch?v=RaVMVZWmuRM",
+      "duration": "PT3H13S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "4Qj2SoNUYgY",
+      "manualSubmission": false,
+      "title": "SCHRANZ 🔥 Berlin Underground Sound Nonstop | Brutaler Hard Techno für deine Nacht",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T03:09:14Z",
+      "url": "https://www.youtube.com/watch?v=4Qj2SoNUYgY",
+      "duration": "PT3H13S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "QmISu8NDhko",
+      "manualSubmission": false,
+      "title": "SCHRANZ NONSTOP 24/7 🔥 Hard Techno & Underground Rave aus Berlin",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T03:07:00Z",
+      "url": "https://www.youtube.com/watch?v=QmISu8NDhko",
+      "duration": "PT3H9S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "qGLRUyDVhAM",
+      "manualSubmission": false,
+      "title": "Schranz Hardtechno 2026 | Raw Industrial Beats for Underground Raves, Night Drive & Workout",
+      "channel": "Schranz Sturmwerk",
+      "channelId": "UCOuePlMLnhug2JUBjw9QjKA",
+      "publishedAt": "2026-11-30T03:02:22Z",
+      "url": "https://www.youtube.com/watch?v=qGLRUyDVhAM",
+      "duration": "PT1H41M36S",
+      "embeddable": false,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "LRGpWyiExS0",
+      "manualSubmission": false,
+      "title": "EFCNT 035 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T03:02:10Z",
+      "url": "https://www.youtube.com/watch?v=LRGpWyiExS0",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 18,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "gsJzk8onIQ0",
+      "manualSubmission": false,
+      "title": "SCHRANZ 150 BPM 🔥 Voller Druck und Energie | Hard Techno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T03:01:35Z",
+      "url": "https://www.youtube.com/watch?v=gsJzk8onIQ0",
+      "duration": "PT3H13S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1169,6 +2611,36 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "c5qMg01iQds",
+      "manualSubmission": false,
+      "title": "SCHRANZ 2026 🔥 155–160 BPM Hard Techno – Der Sound für endlose Rave-Nächte!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T02:54:10Z",
+      "url": "https://www.youtube.com/watch?v=c5qMg01iQds",
+      "duration": "PT3H11S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
           "likes": 0,
           "comments": 0
         }
@@ -1201,6 +2673,84 @@
           "views": 44,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 44,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "vNAWKpBviW4",
+      "manualSubmission": false,
+      "title": "SCHRANZ INDUSTRIAL SOUND 🔥 Maximale Eskalation für echte Hard-Techno-Fans!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T02:48:31Z",
+      "url": "https://www.youtube.com/watch?v=vNAWKpBviW4",
+      "duration": "PT3H11S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "wNH5u_H6xB0",
+      "manualSubmission": false,
+      "title": "SCHRANZ NONSTOP 🔥 Harte Beats für echte Techno-Fans | Schranz & Hard Techno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T02:27:44Z",
+      "url": "https://www.youtube.com/watch?v=wNH5u_H6xB0",
+      "duration": "PT3H10S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "EvVGa0ur3B0",
+      "manualSubmission": false,
+      "title": "SCHRANZ 2026 🔥 160 BPM – Pure Techno-Energie | Brutaler Hard Techno Rave Mix",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T02:14:21Z",
+      "url": "https://www.youtube.com/watch?v=EvVGa0ur3B0",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 14,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1229,6 +2779,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 123,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 127,
           "likes": 1,
           "comments": 0
         }
@@ -1261,6 +2817,60 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "nf9-4E3NzE8",
+      "manualSubmission": false,
+      "title": "Schranz Hardtechno 2026 | Pounding Kicks & Rumble Bass for Warehouse Raves, Workout & Peak Energy",
+      "channel": "Schranz Sturmwerk",
+      "channelId": "UCOuePlMLnhug2JUBjw9QjKA",
+      "publishedAt": "2026-11-30T01:41:21Z",
+      "url": "https://www.youtube.com/watch?v=nf9-4E3NzE8",
+      "duration": "PT1H52M7S",
+      "embeddable": false,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "P9xSCGjZYeQ",
+      "manualSubmission": false,
+      "title": "EFCNT 037 - Hard Techno DJ Set",
+      "channel": "EFCNT",
+      "channelId": "UCxpKcuXOUC1pM1gEdPGAjEA",
+      "publishedAt": "2026-11-30T01:03:00Z",
+      "url": "https://www.youtube.com/watch?v=P9xSCGjZYeQ",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 110,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1291,6 +2901,60 @@
           "views": 68,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 72,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "W8_Mwgc2rCY",
+      "manualSubmission": false,
+      "title": "SCHRANZ 🔥 Wenn der Bass die Kontrolle übernimmt! | Brutaler Hard Techno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T00:57:52Z",
+      "url": "https://www.youtube.com/watch?v=W8_Mwgc2rCY",
+      "duration": "PT3H6S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "cu73OEKTYhk",
+      "manualSubmission": false,
+      "title": "Total Underground (Radio Edit)",
+      "channel": "Arsanit - Topic",
+      "channelId": "UCmqS1GjGOXvACsX6Ofg8_PA",
+      "publishedAt": "2026-11-30T00:01:57Z",
+      "url": "https://www.youtube.com/watch?v=cu73OEKTYhk",
+      "duration": "PT2M34S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 19,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1319,6 +2983,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 319,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 333,
           "likes": 1,
           "comments": 0
         }
@@ -1351,6 +3021,12 @@
           "views": 92,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 126,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1378,6 +3054,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 89,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 89,
           "likes": 1,
           "comments": 0
@@ -1411,6 +3093,36 @@
           "views": 359,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 508,
+          "likes": 10,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "Stauf4jlDtY",
+      "manualSubmission": false,
+      "title": "SCHRANZ PARTY 🔥 Mach die Nacht unvergesslich! | Brutaler Hard Techno Rave Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-29T23:53:32Z",
+      "url": "https://www.youtube.com/watch?v=Stauf4jlDtY",
+      "duration": "PT3H7S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1440,6 +3152,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 0,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
           "likes": 0,
           "comments": 1
         }
@@ -1472,6 +3190,12 @@
           "views": 1266,
           "likes": 12,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1338,
+          "likes": 13,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1499,6 +3223,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 4,
           "likes": 0,
           "comments": 0
@@ -1533,6 +3263,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1563,6 +3299,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "nvYXEJImtCs",
+      "manualSubmission": false,
+      "title": "SCHRANZ 160 BPM 🔥 Industrial Rave Sound für die dunkle Nacht | Hard Techno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-29T23:10:01Z",
+      "url": "https://www.youtube.com/watch?v=nvYXEJImtCs",
+      "duration": "PT3H7S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1590,6 +3356,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 2,
           "likes": 1,
           "comments": 0
@@ -1623,6 +3395,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1653,6 +3431,12 @@
           "views": 62,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 69,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1680,6 +3464,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 78,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 78,
           "likes": 1,
           "comments": 0
@@ -1713,6 +3503,12 @@
           "views": 912,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 926,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -1744,6 +3540,36 @@
           "views": 14,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 14,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "esHlupQi4Ws",
+      "manualSubmission": false,
+      "title": "Sublitrance - A Tears For You (Extended Mix)[CRTN Trance]",
+      "channel": "DESIRE TRANCE",
+      "channelId": "UC_atsvGvhRqHU9B0H0B-3Ag",
+      "publishedAt": "2026-11-29T22:32:19Z",
+      "url": "https://www.youtube.com/watch?v=esHlupQi4Ws",
+      "duration": "PT6M36S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 39,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1773,6 +3599,12 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 396,
           "likes": 19,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 496,
+          "likes": 25,
           "comments": 1
         }
       ],
@@ -1804,6 +3636,36 @@
           "views": 378,
           "likes": 14,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 423,
+          "likes": 14,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "j-NylNsbgDw",
+      "manualSubmission": false,
+      "title": "Cyber Rabbeat - Golden Days (iLL 4 The KiLL Remix) #remix #electronicmusic #newrelease",
+      "channel": "Rabbeat Recordings",
+      "channelId": "UCP8yTLsKYGJ9HSRyPZDow_A",
+      "publishedAt": "2026-11-29T21:23:03Z",
+      "url": "https://www.youtube.com/watch?v=j-NylNsbgDw",
+      "duration": "PT22S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 9,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1834,6 +3696,36 @@
           "views": 36,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 37,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "btrwZkOF6aU",
+      "manualSubmission": false,
+      "title": "Juan Almiñana Obando - Fun Day (Extended Mix)[CRTN Trance]",
+      "channel": "DESIRE TRANCE",
+      "channelId": "UC_atsvGvhRqHU9B0H0B-3Ag",
+      "publishedAt": "2026-11-29T21:17:21Z",
+      "url": "https://www.youtube.com/watch?v=btrwZkOF6aU",
+      "duration": "PT6M14S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 29,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1861,6 +3753,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 67,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 67,
           "likes": 1,
           "comments": 0
@@ -1895,6 +3793,12 @@
           "views": 24,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 25,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1924,6 +3828,12 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 2054,
           "likes": 36,
+          "comments": 8
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2498,
+          "likes": 37,
           "comments": 8
         }
       ],
@@ -1955,6 +3865,12 @@
           "views": 33,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 33,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1982,6 +3898,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 56,
+          "likes": 5,
+          "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 56,
           "likes": 5,
           "comments": 4
@@ -2016,6 +3938,12 @@
           "views": 37,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 41,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2046,6 +3974,12 @@
           "views": 0,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2073,6 +4007,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -2106,6 +4046,12 @@
           "views": 1094,
           "likes": 24,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1157,
+          "likes": 25,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2136,6 +4082,12 @@
           "views": 130,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 134,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2163,6 +4115,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -2196,6 +4154,12 @@
           "views": 320,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 309,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2226,6 +4190,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "Z2-9bUPrlLg",
+      "manualSubmission": false,
+      "title": "3GenreGems Week 48 #aelwai #3GenreGems #newrelease #trackoftheweek #electronicmusic #techno",
+      "channel": "AELWAI",
+      "channelId": "UCcBR8FJjZ9-1jCue9pNp8lg",
+      "publishedAt": "2026-11-29T18:00:21Z",
+      "url": "https://www.youtube.com/watch?v=Z2-9bUPrlLg",
+      "duration": "PT1M1S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1186,
+          "likes": 14,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2253,6 +4247,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 36,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 36,
           "likes": 0,
           "comments": 0
@@ -2284,6 +4284,59 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 40,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 41,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "tiI9GZpjpEg",
+      "manualSubmission": false,
+      "title": "🎧 F Boson – “Beyond The Signal”",
+      "channel": "Geomagnetic Label Group",
+      "channelId": "UCnW-jL1n4nGHi3I5UW9WlyA",
+      "publishedAt": "2026-11-29T16:21:47Z",
+      "url": "https://www.youtube.com/watch?v=tiI9GZpjpEg",
+      "duration": "PT13S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 42,
+          "likes": 2,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "OLyf3QV3N7g",
+      "manualSubmission": false,
+      "title": "🎧 F Boson – “Beyond The Signal”",
+      "channel": "Geomagnetic Records",
+      "channelId": "UCnPVKztL-IYw1d5VLpSrqgQ",
+      "publishedAt": "2026-11-29T16:21:40Z",
+      "url": "https://www.youtube.com/watch?v=OLyf3QV3N7g",
+      "duration": "PT13S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 42,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2311,6 +4364,11 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 1147,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1228,
           "comments": 1
         }
       ],
@@ -2340,6 +4398,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 69,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 74,
           "likes": 0,
           "comments": 0
         }
@@ -2372,6 +4436,12 @@
           "views": 160,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 175,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2400,6 +4470,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 495,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 538,
           "likes": 5,
           "comments": 0
         }
@@ -2432,6 +4508,12 @@
           "views": 52,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 58,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2459,6 +4541,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -2492,6 +4580,12 @@
           "views": 101,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 102,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2522,6 +4616,12 @@
           "views": 833,
           "likes": 15,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 913,
+          "likes": 17,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -2552,34 +4652,34 @@
           "views": 292,
           "likes": 14,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 318,
+          "likes": 14,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
       "fullPlaybackVerified": false
     },
     {
-      "id": "GUV7cOS-5pM",
+      "id": "Dv7iVCWrFf0",
       "manualSubmission": false,
-      "title": "Korolova & Clér Letiv – Paradise (Extended Mix) | Melodic House & Techno 2026",
-      "channel": "NOXARA MUSIC LIFE",
-      "channelId": "UCtJ4f3twF62zos3lNgdaZ6Q",
-      "publishedAt": "2026-11-29T15:19:28Z",
-      "url": "https://www.youtube.com/watch?v=GUV7cOS-5pM",
-      "duration": null,
+      "title": "Uplifting Vocal Trance 2026 | AMC - Lost You Twice | 140 BPM Trance Anthem",
+      "channel": "EML Recordings",
+      "channelId": "UC7_Q-ciJY7q0q1NykMIhnWg",
+      "publishedAt": "2026-11-29T15:14:21Z",
+      "url": "https://www.youtube.com/watch?v=Dv7iVCWrFf0",
+      "duration": "PT59S",
       "embeddable": true,
       "searchQueries": [
-        "melodic house new release"
+        "trance new release"
       ],
       "metricsHistory": [
         {
-          "measuredAt": "2026-11-30T13:10:36.200250+00:00",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-11-30T13:23:01.488763+00:00",
-          "views": 0,
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 89,
           "likes": 0,
           "comments": 0
         }
@@ -2612,6 +4712,12 @@
           "views": 205,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 245,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2640,6 +4746,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 426,
+          "likes": 11,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 452,
           "likes": 11,
           "comments": 0
         }
@@ -2672,6 +4784,12 @@
           "views": 40568,
           "likes": 867,
           "comments": 6
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 49065,
+          "likes": 1130,
+          "comments": 16
         }
       ],
       "releaseDateVerified": false,
@@ -2700,6 +4818,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 339,
+          "likes": 22,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 357,
           "likes": 22,
           "comments": 2
         }
@@ -2733,6 +4857,36 @@
           "views": 22,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 33,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "jIXXoSWeMeQ",
+      "manualSubmission": false,
+      "title": "Uplifting Trance 2026 | JARR Head - Café Del Mar (Extended Mix) | 140 BPM Ibiza Trance",
+      "channel": "EML Recordings",
+      "channelId": "UC7_Q-ciJY7q0q1NykMIhnWg",
+      "publishedAt": "2026-11-29T13:15:04Z",
+      "url": "https://www.youtube.com/watch?v=jIXXoSWeMeQ",
+      "duration": "PT1M32S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 98,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2761,6 +4915,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 46,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 47,
           "likes": 3,
           "comments": 1
         }
@@ -2793,6 +4953,12 @@
           "views": 78,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 78,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2811,7 +4977,8 @@
       "searchQueries": [
         "melodic house new release",
         "melodic techno new release",
-        "progressive house new release"
+        "progressive house new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -2823,6 +4990,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 140,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 141,
           "likes": 2,
           "comments": 0
         }
@@ -2855,6 +5028,36 @@
           "views": 63,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 71,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "J1V926xjMUs",
+      "manualSubmission": false,
+      "title": "LATE NIGHT TECH HOUSE 2026 | Hypnotic Underground Grooves | CLUB FREQUENCY",
+      "channel": "CLUB FREQUENCY",
+      "channelId": "UCQJXpRVf_Qde9RSMIlntgdw",
+      "publishedAt": "2026-11-29T12:00:14Z",
+      "url": "https://www.youtube.com/watch?v=J1V926xjMUs",
+      "duration": "PT1H31M9S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 76,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2884,6 +5087,12 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 5484,
           "likes": 50,
+          "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 6087,
+          "likes": 54,
           "comments": 4
         }
       ],
@@ -2915,6 +5124,12 @@
           "views": 120,
           "likes": 11,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 123,
+          "likes": 11,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -2942,6 +5157,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 67,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 67,
           "likes": 3,
           "comments": 0
@@ -2975,6 +5196,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "0bB9CqLEsHs",
+      "manualSubmission": false,
+      "title": "Deep Minimal 2026 🟣 Infinite Dimensions | Hypnotic Underground Groove Mix",
+      "channel": "Silent Deep Minimal",
+      "channelId": "UC8R4HQVKy4nTgEoWjG5jjWw",
+      "publishedAt": "2026-11-29T10:45:00Z",
+      "url": "https://www.youtube.com/watch?v=0bB9CqLEsHs",
+      "duration": "PT1H9M23S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 90,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3005,6 +5256,34 @@
           "views": 61,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 61,
+          "likes": 0,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "r1KsbPk6sIA",
+      "manualSubmission": false,
+      "title": "Black Plague - Teas Tavern ",
+      "channel": "Teas Tavern",
+      "channelId": "UCWUCuHNCkGL-SIpBHBXMVyg",
+      "publishedAt": "2026-11-29T10:26:25Z",
+      "url": "https://www.youtube.com/watch?v=r1KsbPk6sIA",
+      "duration": "PT1M53S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1189
         }
       ],
       "releaseDateVerified": false,
@@ -3035,6 +5314,36 @@
           "views": 40,
           "likes": 0,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 40,
+          "likes": 0,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "K3vY3xhYtvo",
+      "manualSubmission": false,
+      "title": "Deep Minimal Techno 2026 🔮 Broken Wings | Dark Hypnotic Underground Basslines Mix",
+      "channel": "Minimal Hypnosis",
+      "channelId": "UCA9LJh9dMyLnBAa8RB2jSJw",
+      "publishedAt": "2026-11-29T10:02:52Z",
+      "url": "https://www.youtube.com/watch?v=K3vY3xhYtvo",
+      "duration": "PT1H9M32S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 81,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3062,6 +5371,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 3,
           "likes": 0,
           "comments": 0
@@ -3095,6 +5410,12 @@
           "views": 30,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 30,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3125,6 +5446,36 @@
           "views": 77,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 79,
+          "likes": 4,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "-zOHJ1JaxrE",
+      "manualSubmission": false,
+      "title": "Andrii Belanenko - Girls Like Stars (Official Original Track) | Uplifting Emotional Melodic Trance",
+      "channel": "Andrii Belanenko | Emotional Trance",
+      "channelId": "UCdTrPCFAqheolM2SeQ4aVzQ",
+      "publishedAt": "2026-11-29T09:35:27Z",
+      "url": "https://www.youtube.com/watch?v=-zOHJ1JaxrE",
+      "duration": "PT5M23S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 65,
+          "likes": 5,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3153,6 +5504,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 100,
+          "likes": 8,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 104,
           "likes": 8,
           "comments": 0
         }
@@ -3185,6 +5542,12 @@
           "views": 129,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 131,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3215,6 +5578,36 @@
           "views": 43,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 47,
+          "likes": 4,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "u0vf2JuQio4",
+      "manualSubmission": false,
+      "title": "Trance Zebra - Fairy Circles (Official Audio) | Dreaming About Pi",
+      "channel": "Zebra Panda Records",
+      "channelId": "UCNWa2JktJ6jDFyvXtjyMlCQ",
+      "publishedAt": "2026-11-29T09:00:00Z",
+      "url": "https://www.youtube.com/watch?v=u0vf2JuQio4",
+      "duration": "PT3M15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3231,7 +5624,8 @@
       "duration": "PT21S",
       "embeddable": true,
       "searchQueries": [
-        "progressive house new release"
+        "progressive house new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -3244,6 +5638,36 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 91,
           "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 96,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "dgH2Y_FnjDw",
+      "manualSubmission": false,
+      "title": "Cloudline Drift | Vocal Trance (Official Visualizer)",
+      "channel": "Voltap Music",
+      "channelId": "UCzqRO7G7CU7uI-1ddB6m6Pw",
+      "publishedAt": "2026-11-29T08:00:33Z",
+      "url": "https://www.youtube.com/watch?v=dgH2Y_FnjDw",
+      "duration": "PT3M12S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 5,
+          "likes": 0,
           "comments": 0
         }
       ],
@@ -3273,6 +5697,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 183,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 193,
           "likes": 1,
           "comments": 0
         }
@@ -3305,6 +5735,60 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "AX_i_LS4h10",
+      "manualSubmission": false,
+      "title": "[Toco's New - Release] Polished - Nothing To Prove",
+      "channel": "ToComusictv",
+      "channelId": "UCVA5uYDPjkQXcnzLQXGrlyg",
+      "publishedAt": "2026-11-29T05:26:09Z",
+      "url": "https://www.youtube.com/watch?v=AX_i_LS4h10",
+      "duration": "PT24S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 72,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "c4UWvzZrhdE",
+      "manualSubmission": false,
+      "title": "Afro House Underground Mix | Raw Percussion & Deep Electronic Grooves",
+      "channel": "Kaino Afro House",
+      "channelId": "UCA-5hcZqjFpSHXKGs265MvQ",
+      "publishedAt": "2026-11-29T05:18:19Z",
+      "url": "https://www.youtube.com/watch?v=c4UWvzZrhdE",
+      "duration": "PT2H14M48S",
+      "embeddable": false,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 70,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3332,6 +5816,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 34,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 34,
           "likes": 0,
           "comments": 0
@@ -3365,6 +5855,36 @@
           "views": 76,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 77,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "zYqY9SFyTAI",
+      "manualSubmission": false,
+      "title": "🎧 // 𝗠𝗢𝗡𝗧𝗔𝗚𝗘𝗠 𝗡𝗢𝗥𝗨 | #montagemnoru #honjor #bassedit",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-29T04:41:07Z",
+      "url": "https://www.youtube.com/watch?v=zYqY9SFyTAI",
+      "duration": "PT30S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1059,
+          "likes": 22,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3392,6 +5912,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 10,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 10,
           "likes": 1,
           "comments": 1
@@ -3425,6 +5951,12 @@
           "views": 49,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 51,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3455,6 +5987,36 @@
           "views": 1234,
           "likes": 13,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1239,
+          "likes": 13,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "3UcZ6Gz4U9k",
+      "manualSubmission": false,
+      "title": "my new track \"horizon\" has release on nov 30th 🥰",
+      "channel": "Animalhunterz",
+      "channelId": "UCA2kaQQwi0BJ4X39iagcHYA",
+      "publishedAt": "2026-11-29T02:38:46Z",
+      "url": "https://www.youtube.com/watch?v=3UcZ6Gz4U9k",
+      "duration": "PT55S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 30,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3482,6 +6044,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 106,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 106,
           "likes": 3,
           "comments": 0
@@ -3515,6 +6083,12 @@
           "views": 78,
           "likes": 2,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 78,
+          "likes": 2,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -3542,6 +6116,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 126,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 126,
           "likes": 0,
           "comments": 1
@@ -3575,6 +6155,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3603,6 +6189,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 7,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 8,
           "likes": 0,
           "comments": 1
         }
@@ -3636,6 +6228,36 @@
           "views": 520,
           "likes": 10,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 521,
+          "likes": 10,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "TCWxzxk479c",
+      "manualSubmission": false,
+      "title": "DJ Iggy Underground - Under Overground House Power Mix",
+      "channel": "DJ Igor Stanovnik",
+      "channelId": "UCwG1JBWIiYliNG0GzjGR5Og",
+      "publishedAt": "2026-11-29T00:31:26Z",
+      "url": "https://www.youtube.com/watch?v=TCWxzxk479c",
+      "duration": "PT1H20M9S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 33,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3666,6 +6288,12 @@
           "views": 580,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 588,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3693,6 +6321,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 77,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 77,
           "likes": 1,
           "comments": 1
@@ -3727,6 +6361,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3754,6 +6394,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -3788,6 +6434,12 @@
           "views": 159,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 233,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3816,6 +6468,36 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 181,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 183,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "bL7UFKt1eiI",
+      "manualSubmission": false,
+      "title": "new release #n0t #newrelease #release #hyperpop #distorted",
+      "channel": "n0t",
+      "channelId": "UCO-8dkkVCkGlGVz2i_azKKQ",
+      "publishedAt": "2026-11-28T21:56:44Z",
+      "url": "https://www.youtube.com/watch?v=bL7UFKt1eiI",
+      "duration": "PT15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 61,
           "likes": 2,
           "comments": 0
         }
@@ -3848,6 +6530,36 @@
           "views": 12,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 14,
+          "likes": 1,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "g40S3dgxrY4",
+      "manualSubmission": false,
+      "title": "Tech House Club Vibes 2026 by GROOVEXX | UNDERGROUND MIX",
+      "channel": "GROOVEXX",
+      "channelId": "UCJntCyHfURSguO2kxEXbdiQ",
+      "publishedAt": "2026-11-28T21:15:08Z",
+      "url": "https://www.youtube.com/watch?v=g40S3dgxrY4",
+      "duration": "PT1H9M7S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 169,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3878,6 +6590,12 @@
           "views": 158264,
           "likes": 5187,
           "comments": 168
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 161075,
+          "likes": 5287,
+          "comments": 169
         }
       ],
       "releaseDateVerified": false,
@@ -3908,6 +6626,12 @@
           "views": 1167,
           "likes": 23,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1188,
+          "likes": 26,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -3936,6 +6660,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 144,
+          "likes": 21,
+          "comments": 8
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 148,
           "likes": 21,
           "comments": 8
         }
@@ -3968,6 +6698,12 @@
           "views": 252,
           "likes": 11,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 254,
+          "likes": 11,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3998,6 +6734,12 @@
           "views": 316,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 325,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4025,6 +6767,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 8,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 8,
           "likes": 1,
           "comments": 0
@@ -4058,6 +6806,12 @@
           "views": 19,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 19,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4085,6 +6839,11 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 81,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 84,
           "comments": 0
         }
       ],
@@ -4114,6 +6873,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 565,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 588,
           "likes": 5,
           "comments": 0
         }
@@ -4146,6 +6911,36 @@
           "views": 122,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 129,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "j9b363WOfL4",
+      "manualSubmission": false,
+      "title": "Twój soundtrack na idealny weekend! 🎶  #djkrystarion, #oceantrance, #clubmusic, #trancemusic,",
+      "channel": "DJ Krystarion",
+      "channelId": "UCaXxd3MY5te4zcV0T5SdUXg",
+      "publishedAt": "2026-11-28T18:00:09Z",
+      "url": "https://www.youtube.com/watch?v=j9b363WOfL4",
+      "duration": "PT41S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 115,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4176,6 +6971,12 @@
           "views": 345,
           "likes": 17,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 356,
+          "likes": 17,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4203,6 +7004,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 109,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 109,
           "likes": 2,
           "comments": 0
@@ -4236,6 +7043,12 @@
           "views": 976,
           "likes": 23,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 996,
+          "likes": 23,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -4263,6 +7076,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 17,
+          "likes": 3,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 17,
           "likes": 3,
           "comments": 2
@@ -4296,6 +7115,12 @@
           "views": 32,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 32,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4324,6 +7149,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 114,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 129,
           "likes": 0,
           "comments": 0
         }
@@ -4357,6 +7188,12 @@
           "views": 47,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 63,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4386,6 +7223,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 18,
+          "likes": 4,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 19,
           "likes": 4,
           "comments": 3
         }
@@ -4418,6 +7261,12 @@
           "views": 383,
           "likes": 15,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 385,
+          "likes": 15,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -4446,6 +7295,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 526,
+          "likes": 11,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 545,
           "likes": 11,
           "comments": 0
         }
@@ -4478,6 +7333,12 @@
           "views": 579,
           "likes": 30,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 594,
+          "likes": 30,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -4507,6 +7368,12 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 1319,
           "likes": 35,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1326,
+          "likes": 36,
           "comments": 3
         }
       ],
@@ -4538,6 +7405,12 @@
           "views": 48,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 52,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4566,6 +7439,11 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 519,
           "comments": 19
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 544,
+          "comments": 20
         }
       ],
       "releaseDateVerified": false,
@@ -4596,6 +7474,12 @@
           "views": 128,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 132,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4623,6 +7507,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4656,6 +7546,12 @@
           "views": 24,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 24,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4684,6 +7580,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 185,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 191,
           "likes": 3,
           "comments": 0
         }
@@ -4716,6 +7618,12 @@
           "views": 16860,
           "likes": 525,
           "comments": 22
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 17363,
+          "likes": 540,
+          "comments": 25
         }
       ],
       "releaseDateVerified": false,
@@ -4746,6 +7654,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4773,6 +7687,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 26,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 26,
           "likes": 1,
           "comments": 0
@@ -4806,6 +7726,36 @@
           "views": 69,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 71,
+          "likes": 4,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "shoGdfXBr6o",
+      "manualSubmission": false,
+      "title": "HARD TECHNO | Discotronic - Tricky Disco (Fyloh Harder Remix)",
+      "channel": "LOST IN RAVE - Channel",
+      "channelId": "UCvAFVC4OFke7-FcVILk5ryQ",
+      "publishedAt": "2026-11-28T14:00:28Z",
+      "url": "https://www.youtube.com/watch?v=shoGdfXBr6o",
+      "duration": "PT2M47S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1810,
+          "likes": 49,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4835,6 +7785,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 54,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 55,
           "likes": 0,
           "comments": 0
         }
@@ -4867,6 +7823,12 @@
           "views": 410,
           "likes": 13,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 429,
+          "likes": 13,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -4897,6 +7859,12 @@
           "views": 58,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 59,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4925,6 +7893,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 30,
           "likes": 0,
           "comments": 0
@@ -4959,6 +7933,12 @@
           "views": 39,
           "likes": 5,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 39,
+          "likes": 5,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -4975,7 +7955,8 @@
       "duration": "PT26S",
       "embeddable": true,
       "searchQueries": [
-        "melodic techno new release"
+        "melodic techno new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -4987,6 +7968,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 669,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 670,
           "likes": 5,
           "comments": 0
         }
@@ -5019,6 +8006,60 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ZRrp7ZDGXrw",
+      "manualSubmission": false,
+      "title": "🔥 Underground Heat Tech House Club Vibes MIX 2027 by TRØNEX HIGH FREQUENCY 140 BPM",
+      "channel": "TRØNEX",
+      "channelId": "UCsu2naQisuLivPlnCNratRw",
+      "publishedAt": "2026-11-28T11:00:20Z",
+      "url": "https://www.youtube.com/watch?v=ZRrp7ZDGXrw",
+      "duration": "PT1H36M14S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "tZOtLXyq1io",
+      "manualSubmission": false,
+      "title": "Modern Talking - Cheri Cheri Lady (Nicky van Dien Remix) - Club Edit",
+      "channel": "Nicky van Dien",
+      "channelId": "UCgcOA4dEfF2wYvAtGdNWgmw",
+      "publishedAt": "2026-11-28T10:52:25Z",
+      "url": "https://www.youtube.com/watch?v=tZOtLXyq1io",
+      "duration": "PT3M50S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 505,
+          "likes": 10,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5046,6 +8087,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 20,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 20,
           "likes": 0,
           "comments": 0
@@ -5079,6 +8126,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5106,6 +8159,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 137,
+          "likes": 7,
+          "comments": 4
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 137,
           "likes": 7,
           "comments": 4
@@ -5139,6 +8198,12 @@
           "views": 58,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 61,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5166,6 +8231,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 6,
           "likes": 0,
           "comments": 0
@@ -5199,6 +8270,12 @@
           "views": 73,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 74,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5228,6 +8305,60 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 79,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 79,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "xPtxbv8c1UY",
+      "manualSubmission": false,
+      "title": "🔥 Underground Heat | Tech House Club Vibes MIX 2027 by SNØT — HIGH FREQUENCY 140 BPM 🔥",
+      "channel": "SNØT",
+      "channelId": "UCu9v51OX3pDtad3I_Kymlcg",
+      "publishedAt": "2026-11-28T06:30:07Z",
+      "url": "https://www.youtube.com/watch?v=xPtxbv8c1UY",
+      "duration": "PT1H42M31S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "hguS4Wm4m7o",
+      "manualSubmission": false,
+      "title": "🎧 // 𝙏𝘼𝙄 𝙇𝙊𝘾 𝙁𝙐𝙉𝙆 | #tailocfunk #trongkien #bassboosted",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-28T05:43:01Z",
+      "url": "https://www.youtube.com/watch?v=hguS4Wm4m7o",
+      "duration": "PT51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1070,
+          "likes": 19,
           "comments": 0
         }
       ],
@@ -5259,6 +8390,36 @@
           "views": 88,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 88,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "3D2UERDbBto",
+      "manualSubmission": false,
+      "title": "We Still Have Tonight ❤️ | AFTERGLOW – New Christmas Trance #music #newmusic #asot #afterglowmusic",
+      "channel": "Afterglow Music",
+      "channelId": "UC1jprcngvcoD0pK_YqexuMA",
+      "publishedAt": "2026-11-28T03:46:41Z",
+      "url": "https://www.youtube.com/watch?v=3D2UERDbBto",
+      "duration": "PT15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 978,
+          "likes": 13,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5286,6 +8447,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 114,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 114,
           "likes": 3,
           "comments": 1
@@ -5319,6 +8486,12 @@
           "views": 182,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 182,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5349,6 +8522,36 @@
           "views": 16,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "F3xv4FPfS5U",
+      "manualSubmission": false,
+      "title": "Adam Taylor & Aisling Jarvis - Feel The Love  (Trance Mix)[Flaunt]",
+      "channel": "DESIRE TRANCE",
+      "channelId": "UC_atsvGvhRqHU9B0H0B-3Ag",
+      "publishedAt": "2026-11-27T22:35:22Z",
+      "url": "https://www.youtube.com/watch?v=F3xv4FPfS5U",
+      "duration": "PT7M13S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 242,
+          "likes": 15,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5376,6 +8579,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 30,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 30,
           "likes": 5,
           "comments": 0
@@ -5409,6 +8618,12 @@
           "views": 21,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 21,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5436,6 +8651,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 307,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 307,
           "likes": 4,
           "comments": 0
@@ -5469,6 +8690,12 @@
           "views": 460,
           "likes": 23,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 464,
+          "likes": 23,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -5496,6 +8723,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 462,
+          "likes": 10,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 462,
           "likes": 10,
           "comments": 1
@@ -5529,6 +8762,12 @@
           "views": 114,
           "likes": 6,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 115,
+          "likes": 6,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -5556,6 +8795,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 88,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 88,
           "likes": 0,
           "comments": 0
@@ -5589,6 +8834,12 @@
           "views": 125,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 127,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5619,6 +8870,108 @@
           "views": 121,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 121,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "VXQkFZoKCDQ",
+      "manualSubmission": false,
+      "title": "Doja Cat - Been Like This (ALIQUE Remix)",
+      "channel": "NebulaMusic",
+      "channelId": "UCSe5DmVPvxQ0In7YO4oZfoQ",
+      "publishedAt": "2026-11-27T20:00:27Z",
+      "url": "https://www.youtube.com/watch?v=VXQkFZoKCDQ",
+      "duration": "PT2M16S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 870,
+          "likes": 35,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "WFW1Vd2DCeI",
+      "manualSubmission": false,
+      "title": "New Beginnings | Weekly Vocal Trance Mix #Shorts",
+      "channel": "Khalid Kasker",
+      "channelId": "UCSyhOuHgaDD-y6PpL1HAD4g",
+      "publishedAt": "2026-11-27T19:00:09Z",
+      "url": "https://www.youtube.com/watch?v=WFW1Vd2DCeI",
+      "duration": "PT28S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 95,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "bbupp0jCTRQ",
+      "manualSubmission": false,
+      "title": "Euphoria of the Trance — OUT NOW | TORVALAN STORM",
+      "channel": "Torvalan Storm",
+      "channelId": "UCcxwDbXgIs3ckJ7eVxs4Fjg",
+      "publishedAt": "2026-11-27T18:16:30Z",
+      "url": "https://www.youtube.com/watch?v=bbupp0jCTRQ",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 343,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "z9phDsvWz5E",
+      "manualSubmission": false,
+      "title": "Find Your Energy 217 (Uplifting & Vocal Trance) | Steve Dekay, YORK, Heatbeat",
+      "channel": "Trance Station",
+      "channelId": "UCKYYsZOyg4tYDG7tPRa0GVQ",
+      "publishedAt": "2026-11-27T18:00:10Z",
+      "url": "https://www.youtube.com/watch?v=z9phDsvWz5E",
+      "duration": "PT1H1M10S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 533,
+          "likes": 30,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -5646,6 +8999,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 26,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 26,
           "likes": 1,
           "comments": 0
@@ -5679,6 +9038,12 @@
           "views": 159,
           "likes": 10,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 160,
+          "likes": 10,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -5707,6 +9072,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 48,
+          "likes": 3,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 49,
           "likes": 3,
           "comments": 2
         }
@@ -5739,6 +9110,36 @@
           "views": 42,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 42,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "rmy0KIW19wA",
+      "manualSubmission": false,
+      "title": "Oasis Guitar | Saharan Techno House | Hypnotic Underground Mix 2026 for After Hours | Club Edit",
+      "channel": "Desert Guitar Club",
+      "channelId": "UCk0oN_Vt-xM3QMeAi_Qf1aw",
+      "publishedAt": "2026-11-27T16:45:29Z",
+      "url": "https://www.youtube.com/watch?v=rmy0KIW19wA",
+      "duration": "PT1H13M58S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5766,6 +9167,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -5799,6 +9206,12 @@
           "views": 5,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5825,6 +9238,11 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 32,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 32,
           "comments": 0
         }
@@ -5857,6 +9275,12 @@
           "views": 182,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 184,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5884,6 +9308,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 16,
           "likes": 1,
           "comments": 0
@@ -5917,6 +9347,12 @@
           "views": 47,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 47,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5944,6 +9380,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 72,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 72,
           "likes": 1,
           "comments": 0
@@ -5978,6 +9420,12 @@
           "views": 33,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 36,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6005,6 +9453,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 21,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 21,
           "likes": 0,
           "comments": 0
@@ -6038,6 +9492,12 @@
           "views": 565,
           "likes": 25,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 567,
+          "likes": 25,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6065,6 +9525,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 10,
           "likes": 0,
           "comments": 0
@@ -6098,6 +9564,12 @@
           "views": 128,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 128,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6125,6 +9597,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 24,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 24,
           "likes": 0,
           "comments": 0
@@ -6158,6 +9636,12 @@
           "views": 848,
           "likes": 32,
           "comments": 15
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 860,
+          "likes": 32,
+          "comments": 15
         }
       ],
       "releaseDateVerified": false,
@@ -6188,6 +9672,36 @@
           "views": 163,
           "likes": 7,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 164,
+          "likes": 7,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "AdNM-mHD3_k",
+      "manualSubmission": false,
+      "title": "HYPNOTIC ELECTRO SWING MIX | 1920s Cabaret | Nonstop Night Drive Mix | Underground | Club Edit",
+      "channel": "Cabaret Noir Club",
+      "channelId": "UCp8SOjGvzIh0ueYggDp41qw",
+      "publishedAt": "2026-11-27T15:00:01Z",
+      "url": "https://www.youtube.com/watch?v=AdNM-mHD3_k",
+      "duration": "PT1H8M16S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 31,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6205,7 +9719,8 @@
       "embeddable": true,
       "searchQueries": [
         "melodic techno new release",
-        "progressive house new release"
+        "progressive house new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -6216,6 +9731,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 66,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 66,
           "likes": 0,
           "comments": 0
@@ -6249,6 +9770,12 @@
           "views": 197,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 197,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6265,7 +9792,8 @@
       "duration": "PT31S",
       "embeddable": true,
       "searchQueries": [
-        "progressive house new release"
+        "progressive house new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -6276,6 +9804,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -6309,6 +9843,12 @@
           "views": 12,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 12,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6337,6 +9877,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 420,
+          "likes": 17,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 428,
           "likes": 17,
           "comments": 0
         }
@@ -6369,6 +9915,36 @@
           "views": 20,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 20,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "5pSDGF4Q0qE",
+      "manualSubmission": false,
+      "title": "Julia Solara - Unbreakable | Emotional Female Vocal Trance",
+      "channel": "Julia Solara",
+      "channelId": "UCIeBUMXBJtgUs-PCs8fCM4Q",
+      "publishedAt": "2026-11-27T13:53:21Z",
+      "url": "https://www.youtube.com/watch?v=5pSDGF4Q0qE",
+      "duration": "PT4M26S",
+      "embeddable": false,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 573,
+          "likes": 23,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -6399,6 +9975,12 @@
           "views": 165,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 169,
+          "likes": 8,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6426,6 +10008,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 21,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 21,
           "likes": 2,
           "comments": 0
@@ -6459,6 +10047,35 @@
           "views": 75,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 80,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "AmWBfLMaI0c",
+      "manualSubmission": false,
+      "title": "Andy Sedge – A Touch of House (Tech Edit) | Underground Tech House",
+      "channel": "Andy Sedge",
+      "channelId": "UCdUP41TEESQm5ph5hew5c5Q",
+      "publishedAt": "2026-11-27T12:28:59Z",
+      "url": "https://www.youtube.com/watch?v=AmWBfLMaI0c",
+      "duration": "PT4M20S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 11,
+          "likes": 2
         }
       ],
       "releaseDateVerified": false,
@@ -6489,6 +10106,84 @@
           "views": 630,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 630,
+          "likes": 8,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "RyCiYygioKU",
+      "manualSubmission": false,
+      "title": "Spanish Techno House | Palmas | Hypnotic Dark Bass Mix for Studying | Underground | Club Edit",
+      "channel": "Andalusia Bass Club",
+      "channelId": "UC8cmNKC_ofOszYkCdSf5SNg",
+      "publishedAt": "2026-11-27T11:30:39Z",
+      "url": "https://www.youtube.com/watch?v=RyCiYygioKU",
+      "duration": "PT1H17M21S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 77,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "kXnsOZZFpj0",
+      "manualSubmission": false,
+      "title": "13 NEW PSYCHEDELIC TRACKS • 20.11 - 27.11",
+      "channel": "Artz Magazine",
+      "channelId": "UCJaGxSuZEwCtnynfYnxNC3g",
+      "publishedAt": "2026-11-27T11:28:43Z",
+      "url": "https://www.youtube.com/watch?v=kXnsOZZFpj0",
+      "duration": "PT2M6S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 115,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "Ji9swvcbYQs",
+      "manualSubmission": false,
+      "title": "NEW JUMPSTYLE BANGER OUT NOW! 💥",
+      "channel": "Babaorum Records ",
+      "channelId": "UCFA_n93ZeL43ned1lThhe4A",
+      "publishedAt": "2026-11-27T11:00:11Z",
+      "url": "https://www.youtube.com/watch?v=Ji9swvcbYQs",
+      "duration": "PT34S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 446,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6516,6 +10211,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 7,
           "likes": 0,
           "comments": 0
@@ -6547,6 +10248,57 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 2049,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2089,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "9_jV5FxLc5s",
+      "manualSubmission": false,
+      "title": "War Without A Winner - Teas Tavern ",
+      "channel": "Teas Tavern",
+      "channelId": "UCWUCuHNCkGL-SIpBHBXMVyg",
+      "publishedAt": "2026-11-27T10:36:45Z",
+      "url": "https://www.youtube.com/watch?v=9_jV5FxLc5s",
+      "duration": "PT3M59S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2551
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "alUjNp1eX3o",
+      "manualSubmission": false,
+      "title": "Deep Minimal 2026 🌑 Deep Minimal Grooves | Hypnotic Techno Underground Mix",
+      "channel": "Minimal Hypnosis",
+      "channelId": "UCA9LJh9dMyLnBAa8RB2jSJw",
+      "publishedAt": "2026-11-27T10:25:45Z",
+      "url": "https://www.youtube.com/watch?v=alUjNp1eX3o",
+      "duration": "PT1H7M3S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 105,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6574,6 +10326,12 @@
         },
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -6607,6 +10365,12 @@
           "views": 0,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6637,6 +10401,12 @@
           "views": 0,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6653,7 +10423,8 @@
       "duration": "PT20S",
       "embeddable": true,
       "searchQueries": [
-        "progressive house new release"
+        "progressive house new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -6667,6 +10438,108 @@
           "views": 92,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 92,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "kqOxav3DTUU",
+      "manualSubmission": false,
+      "title": "Trance Zebra - Sandman Dimension (Official Audio) | Dreaming About Pi",
+      "channel": "Zebra Panda Records",
+      "channelId": "UCNWa2JktJ6jDFyvXtjyMlCQ",
+      "publishedAt": "2026-11-27T09:00:37Z",
+      "url": "https://www.youtube.com/watch?v=kqOxav3DTUU",
+      "duration": "PT3M15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "8ygliZQ1l9k",
+      "manualSubmission": false,
+      "title": "Ethereal is out now!",
+      "channel": "Matt Rodgers",
+      "channelId": "UCOCj74uvDORx1XAXlCZY72A",
+      "publishedAt": "2026-11-27T08:33:02Z",
+      "url": "https://www.youtube.com/watch?v=8ygliZQ1l9k",
+      "duration": "PT36S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 13,
+          "likes": 0,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "_p42RQyPscQ",
+      "manualSubmission": false,
+      "title": "NO LIMITS – DJ TUTTO SHOOTS | New Eurodance | EDM | Vocal Trance 2026",
+      "channel": "DJ TUTTO SHOOTS ",
+      "channelId": "UC2GOKsJQSNobr6aj4iPXG5A",
+      "publishedAt": "2026-11-27T08:03:40Z",
+      "url": "https://www.youtube.com/watch?v=_p42RQyPscQ",
+      "duration": "PT3M30S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 112,
+          "likes": 8,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "5I3vz2j4Uu0",
+      "manualSubmission": false,
+      "title": "Bumble Beats | Finding Her | Trance x Afro Deep House",
+      "channel": "Bumble Beats",
+      "channelId": "UCORv4L4EtfSknl_A4W2wL5w",
+      "publishedAt": "2026-11-27T07:37:23Z",
+      "url": "https://www.youtube.com/watch?v=5I3vz2j4Uu0",
+      "duration": "PT5M46S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 373,
+          "likes": 9,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6695,6 +10568,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 123,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 125,
           "likes": 1,
           "comments": 0
         }
@@ -6727,6 +10606,36 @@
           "views": 149,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 149,
+          "likes": 0,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "1ZUG8RwhCl0",
+      "manualSubmission": false,
+      "title": "BassDriver – Christmas in the Stars Official Music Video | Uplifting Vocal Trance 2026",
+      "channel": "BassDriver",
+      "channelId": "UCsP0JjXsh0Wvci-KxfzhrKA",
+      "publishedAt": "2026-11-26T23:21:19Z",
+      "url": "https://www.youtube.com/watch?v=1ZUG8RwhCl0",
+      "duration": "PT4M15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 67,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6757,6 +10666,108 @@
           "views": 61,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 61,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "W9aUDU7qaKY",
+      "manualSubmission": false,
+      "title": "Rollerbabe - I Will Rise Again (Extended Mix)[Lifted Trance Music]",
+      "channel": "DESIRE TRANCE",
+      "channelId": "UC_atsvGvhRqHU9B0H0B-3Ag",
+      "publishedAt": "2026-11-26T22:12:17Z",
+      "url": "https://www.youtube.com/watch?v=W9aUDU7qaKY",
+      "duration": "PT5M31S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 128,
+          "likes": 6,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "pyLHrSUAGKs",
+      "manualSubmission": false,
+      "title": "Uplifting Trance 2026 | Next Generation Selection | Flight of Emotions #249",
+      "channel": "Dimassive",
+      "channelId": "UCDttwXU2CxF_OvtdhaM8fbA",
+      "publishedAt": "2026-11-26T21:30:45Z",
+      "url": "https://www.youtube.com/watch?v=pyLHrSUAGKs",
+      "duration": "PT59M52S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 189,
+          "likes": 12,
+          "comments": 8
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "meGUpAzJAxI",
+      "manualSubmission": false,
+      "title": "Patient's Full Spectrum Live Stream - 164 (26 11 2026)",
+      "channel": "Patient",
+      "channelId": "UCRJJhMsTxZu_hKPW-1Lxgcg",
+      "publishedAt": "2026-11-26T21:18:53Z",
+      "url": "https://www.youtube.com/watch?v=meGUpAzJAxI",
+      "duration": "PT3H6M19S",
+      "embeddable": true,
+      "searchQueries": [
+        "drum and bass neurofunk jump up liquid dancefloor"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 115,
+          "likes": 5,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "_q5BKoy5QOs",
+      "manualSubmission": false,
+      "title": "Dimitri Vegas & Like Mike vs Ummet Ozcan - The Hum (SLICK & ToMilez REMIX)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-26T20:00:10Z",
+      "url": "https://www.youtube.com/watch?v=_q5BKoy5QOs",
+      "duration": "PT3M16S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 782,
+          "likes": 17,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6787,6 +10798,12 @@
           "views": 451,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 451,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6803,7 +10820,8 @@
       "duration": "PT1H8M29S",
       "embeddable": true,
       "searchQueries": [
-        "melodic techno new release"
+        "melodic techno new release",
+        "trance new release"
       ],
       "metricsHistory": [
         {
@@ -6817,6 +10835,36 @@
           "views": 66,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 68,
+          "likes": 1,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "z8bOsTt5FZA",
+      "manualSubmission": false,
+      "title": "Banger  #afrohouse #music #viral #spotify #housemusic #newrelease #vacation #party #fyp",
+      "channel": "ritovalentino.",
+      "channelId": "UCr7y3OudBxl2W3AAlXGTt1Q",
+      "publishedAt": "2026-11-26T18:00:30Z",
+      "url": "https://www.youtube.com/watch?v=z8bOsTt5FZA",
+      "duration": "PT22S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 173,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6847,6 +10895,60 @@
           "views": 318,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 322,
+          "likes": 6,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "_UGvDKk_6RA",
+      "manualSubmission": false,
+      "title": "Doja Cat - Been Like This (ALIQUE Remix)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-26T17:00:35Z",
+      "url": "https://www.youtube.com/watch?v=_UGvDKk_6RA",
+      "duration": "PT2M16S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 784,
+          "likes": 16,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "e3RrtIDjSQI",
+      "manualSubmission": false,
+      "title": "Chamillionaire - Ridin' Dirty (SPLATA REMIX)",
+      "channel": "NebulaMusic",
+      "channelId": "UCSe5DmVPvxQ0In7YO4oZfoQ",
+      "publishedAt": "2026-11-26T15:00:21Z",
+      "url": "https://www.youtube.com/watch?v=e3RrtIDjSQI",
+      "duration": "PT2M48S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1048,
+          "likes": 29,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6876,6 +10978,36 @@
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 95,
           "likes": 7,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 103,
+          "likes": 7,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "HudOHHwZyb8",
+      "manualSubmission": false,
+      "title": "1 Hour Organic House | Rainforest | Dark Hypnotic Techno House Mix | Underground | Club Edit",
+      "channel": "Moss Ritual Sound",
+      "channelId": "UCahxtY_0MR-2d7QCQLfFhEA",
+      "publishedAt": "2026-11-26T14:15:29Z",
+      "url": "https://www.youtube.com/watch?v=HudOHHwZyb8",
+      "duration": "PT1H34M21S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
           "comments": 0
         }
       ],
@@ -6907,6 +11039,275 @@
           "views": 55,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 55,
+          "likes": 2,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "LVJcxjFVRiw",
+      "manualSubmission": false,
+      "title": "!!NEW SONG!! #psy  #psytrance  #trance  #selfmade  #musik  #dj  #release",
+      "channel": "Imperiox ",
+      "channelId": "UCDhD1Ee4m7lnhPwl3Uxq2Ow",
+      "publishedAt": "2026-11-26T13:00:37Z",
+      "url": "https://www.youtube.com/watch?v=LVJcxjFVRiw",
+      "duration": "PT33S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 39,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ibaLeoi6btQ",
+      "manualSubmission": false,
+      "title": "Krewella - Alive (Z3LLA Flip)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-26T13:00:12Z",
+      "url": "https://www.youtube.com/watch?v=ibaLeoi6btQ",
+      "duration": "PT2M28S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1056,
+          "likes": 25,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "Zd_vPC5sdpI",
+      "manualSubmission": false,
+      "title": "Boris Brejcha | Dark Hypnotic Minimal Techno Mix 2026",
+      "channel": "Loft House",
+      "channelId": "UCEEGjVpoS2F9FI7X_nJ7TLg",
+      "publishedAt": "2026-11-26T13:00:09Z",
+      "url": "https://www.youtube.com/watch?v=Zd_vPC5sdpI",
+      "duration": "PT49M10S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 8154,
+          "likes": 143,
+          "comments": 11
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "eTUD8PxumhU",
+      "manualSubmission": false,
+      "title": "Brand-new release from REYSHI – SOMEWHERE BEYOND",
+      "channel": "REYSHI",
+      "channelId": "UCVu7aUQvcqJeukMyAuC5mfw",
+      "publishedAt": "2026-11-26T11:42:39Z",
+      "url": "https://www.youtube.com/watch?v=eTUD8PxumhU",
+      "duration": "PT26S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 464,
+          "likes": 4,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "hHEHi3-gtFo",
+      "manualSubmission": false,
+      "title": "should I release this #fypシ #trending #viral #explore #music #new #tiktok #trendingshorts",
+      "channel": "DJ DESIRE",
+      "channelId": "UCkXOT4fmfZBwba2eq3ZjpAQ",
+      "publishedAt": "2026-11-26T11:36:16Z",
+      "url": "https://www.youtube.com/watch?v=hHEHi3-gtFo",
+      "duration": "PT20S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 841,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "THoJQcpmoz0",
+      "manualSubmission": false,
+      "title": "Alkomix vol. 235% Trance & Progressive LIVE DJ SET | New Music 2026",
+      "channel": "Alkomix (SZELEST)",
+      "channelId": "UCjZbSOapn24bIYIwUyHOKOQ",
+      "publishedAt": "2026-11-26T11:06:05Z",
+      "url": "https://www.youtube.com/watch?v=THoJQcpmoz0",
+      "duration": "PT2H14M40S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 635,
+          "likes": 23,
+          "comments": 8
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "EUCrm5lYE1A",
+      "manualSubmission": false,
+      "title": "Ciara - 1, 2 Step (WHALES REMIX)",
+      "channel": "NebulaMusic",
+      "channelId": "UCSe5DmVPvxQ0In7YO4oZfoQ",
+      "publishedAt": "2026-11-26T11:00:26Z",
+      "url": "https://www.youtube.com/watch?v=EUCrm5lYE1A",
+      "duration": "PT2M18S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 838,
+          "likes": 34,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "mXQg8QYHzp0",
+      "manualSubmission": false,
+      "title": "Neurofunk, Dancefloor & Jump Up DnB live set | HIME ISNOTDEAD",
+      "channel": "INDEKS MEDIA",
+      "channelId": "UC7XZhc81CuIFogOYh162ToQ",
+      "publishedAt": "2026-11-26T11:00:07Z",
+      "url": "https://www.youtube.com/watch?v=mXQg8QYHzp0",
+      "duration": "PT44M55S",
+      "embeddable": true,
+      "searchQueries": [
+        "drum and bass neurofunk jump up liquid dancefloor"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 7905,
+          "likes": 275,
+          "comments": 42
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "pc2bIrgwR8Y",
+      "manualSubmission": false,
+      "title": "Deep Minimal Techno 2026 🌑 Dead Signal | Dark Hypnotic Underground Basslines Mix",
+      "channel": "Minimal Hypnosis",
+      "channelId": "UCA9LJh9dMyLnBAa8RB2jSJw",
+      "publishedAt": "2026-11-26T10:03:46Z",
+      "url": "https://www.youtube.com/watch?v=pc2bIrgwR8Y",
+      "duration": "PT1H2M9S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 138,
+          "likes": 6,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "8u74SZj9Hcs",
+      "manualSubmission": false,
+      "title": "Trance Zebra - Morpheus Orbit (Official Audio) | Dreaming About Pi",
+      "channel": "Zebra Panda Records",
+      "channelId": "UCNWa2JktJ6jDFyvXtjyMlCQ",
+      "publishedAt": "2026-11-26T09:00:09Z",
+      "url": "https://www.youtube.com/watch?v=8u74SZj9Hcs",
+      "duration": "PT3M15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 6,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "CvT5VckQUxg",
+      "manualSubmission": false,
+      "title": "Skyhood — Beyond the Last Exhale | Out Now · Vengeance Records #Shorts",
+      "channel": "Skyhood",
+      "channelId": "UCMxzxRhz1eR1MSSoKxhxVFw",
+      "publishedAt": "2026-11-26T07:00:24Z",
+      "url": "https://www.youtube.com/watch?v=CvT5VckQUxg",
+      "duration": "PT21S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 44,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -6935,6 +11336,12 @@
         {
           "measuredAt": "2026-11-30T13:23:01.488763+00:00",
           "views": 357,
+          "likes": 18,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 362,
           "likes": 18,
           "comments": 1
         }
@@ -6967,6 +11374,469 @@
           "views": 97,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 104,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "q1nYW9FWVoc",
+      "manualSubmission": false,
+      "title": "25 Years of Pyramind, A New Creative Chapter | CODE369 – Beyond Disbelief #Shorts",
+      "channel": "Pyramind",
+      "channelId": "UCIJ0x4nL4uojXpMuM0fYs0Q",
+      "publishedAt": "2026-11-26T01:29:15Z",
+      "url": "https://www.youtube.com/watch?v=q1nYW9FWVoc",
+      "duration": "PT2M15S",
+      "embeddable": true,
+      "searchQueries": [
+        "trance new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 63,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "wtW8NgV-iGY",
+      "manualSubmission": false,
+      "title": "[Playlist] Heavy Neurofunk & Dancefloor DnB Workout Playlist | 심박수 극대화·쇠질·스프린트 각성 음악 30곡",
+      "channel": "쇠질선곡소",
+      "channelId": "UCJjw4nzu74tLeL55RDaIBdg",
+      "publishedAt": "2026-11-25T23:00:34Z",
+      "url": "https://www.youtube.com/watch?v=wtW8NgV-iGY",
+      "duration": "PT1H47M26S",
+      "embeddable": true,
+      "searchQueries": [
+        "drum and bass neurofunk jump up liquid dancefloor"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 80,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "iQWvbJ5Cli0",
+      "manualSubmission": false,
+      "title": "Dimitri Vegas, Martin Garrix, Like Mike - Tremor (2026 Techno Edit)",
+      "channel": "Niksun Milushev",
+      "channelId": "UCZokIbCyAMtNOtKazaGXJBA",
+      "publishedAt": "2026-11-25T19:47:10Z",
+      "url": "https://www.youtube.com/watch?v=iQWvbJ5Cli0",
+      "duration": "PT1M43S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 248,
+          "likes": 6,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "MohGJJTmX28",
+      "manualSubmission": false,
+      "title": "Bennett – Vois sur ton chemin (Techno Mix) (Sped Up & bass Boosted) [DAVID2006DJ Edit]",
+      "channel": "DAVID2006DJ",
+      "channelId": "UC_f0XzmBWn7dJDPMRqIRrFg",
+      "publishedAt": "2026-11-25T19:31:32Z",
+      "url": "https://www.youtube.com/watch?v=MohGJJTmX28",
+      "duration": "PT2M51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 872,
+          "likes": 7,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "swr0D-qa0g4",
+      "manualSubmission": false,
+      "title": "Lady Gaga – Paparazzi (Dubstep Slowed) 🖤 Dark Remix Slowed + Reverb#shorts#viral#paparazzi#edit",
+      "channel": " TG MUSIC HUNGARY MUSIC WORLD",
+      "channelId": "UC81ygmx6V_BLl_GhFxCoPnw",
+      "publishedAt": "2026-11-25T16:22:42Z",
+      "url": "https://www.youtube.com/watch?v=swr0D-qa0g4",
+      "duration": "PT21S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 143,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "oa9En_xCSbw",
+      "manualSubmission": false,
+      "title": "Childish Gambino - REDBONE (Jawnsin & UrBoiN8 Flip)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-25T15:00:25Z",
+      "url": "https://www.youtube.com/watch?v=oa9En_xCSbw",
+      "duration": "PT3M23S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 3855,
+          "likes": 77,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "19EC33uuNJQ",
+      "manualSubmission": false,
+      "title": "Chamillionaire - Ridin' Dirty (SPLATA REMIX)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-25T13:00:05Z",
+      "url": "https://www.youtube.com/watch?v=19EC33uuNJQ",
+      "duration": "PT2M48S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2380,
+          "likes": 53,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "lnX45P1iyXs",
+      "manualSubmission": false,
+      "title": "Tchaikovsky Techno Mix | If Tchaikovsky Created Minimal & Melodic Techno #8",
+      "channel": "Classical Techno Mix",
+      "channelId": "UCAy2zKmOKar2naTQ8N4Upjw",
+      "publishedAt": "2026-11-25T11:00:06Z",
+      "url": "https://www.youtube.com/watch?v=lnX45P1iyXs",
+      "duration": "PT1H35M2S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1312,
+          "likes": 38,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "KZIWTbxFRUw",
+      "manualSubmission": false,
+      "title": "🎧 // 𝙈𝙓𝙕𝙄 - 𝙈𝙊𝙉𝙏𝘼𝙂𝙀𝙈 𝙆𝙊𝘽𝙍𝘼𝙉𝘼𝘿𝘼 | #montagem #mxzi #kobranada",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-25T07:32:56Z",
+      "url": "https://www.youtube.com/watch?v=KZIWTbxFRUw",
+      "duration": "PT51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 134,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "uGe9KFajJ7M",
+      "manualSubmission": false,
+      "title": "NOT A TOY - DOOMSDAY HOLIDAY (Bardo Remix)",
+      "channel": "NebulaMusic",
+      "channelId": "UCSe5DmVPvxQ0In7YO4oZfoQ",
+      "publishedAt": "2026-11-24T20:00:29Z",
+      "url": "https://www.youtube.com/watch?v=uGe9KFajJ7M",
+      "duration": "PT2M47S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2718,
+          "likes": 63,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "yKgNzKPZsM4",
+      "manualSubmission": false,
+      "title": "LSDREAM - PEACE LOVE & WUBZ (OSSIEN Flip)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-24T17:00:02Z",
+      "url": "https://www.youtube.com/watch?v=yKgNzKPZsM4",
+      "duration": "PT2M11S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 407,
+          "likes": 14,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "JZsjG9T3l_4",
+      "manualSubmission": false,
+      "title": "Roziii - Bad Ass B*tch (just john flip)",
+      "channel": "NebulaMusic",
+      "channelId": "UCSe5DmVPvxQ0In7YO4oZfoQ",
+      "publishedAt": "2026-11-24T15:00:13Z",
+      "url": "https://www.youtube.com/watch?v=JZsjG9T3l_4",
+      "duration": "PT2M2S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 4442,
+          "likes": 129,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ZNX7H3wYY-E",
+      "manualSubmission": false,
+      "title": "🎧 // 𝙈𝙊𝙉𝙏𝘼𝙂𝙀𝙈 𝙋𝙀𝙎𝘼𝘿𝙀𝙇𝙊 | #montagem #pesadelo #bass",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-24T14:16:37Z",
+      "url": "https://www.youtube.com/watch?v=ZNX7H3wYY-E",
+      "duration": "PT51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1018,
+          "likes": 18,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "9vFodKK7QPI",
+      "manualSubmission": false,
+      "title": "🎧 // 𝙈𝙊𝙉𝙏𝘼𝙂𝙀𝙈 𝙋𝙍𝙄𝙉𝘾𝙀𝙎𝙎𝘼 ☠️🚀 | #montagem #fku #bass",
+      "channel": "DJ TAZ8",
+      "channelId": "UCkaxX6NQQfxiregtfIVhDuA",
+      "publishedAt": "2026-11-24T13:32:02Z",
+      "url": "https://www.youtube.com/watch?v=9vFodKK7QPI",
+      "duration": "PT51S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1140,
+          "likes": 21,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "gyYNwITc4xA",
+      "manualSubmission": false,
+      "title": "EPTIC x TYLER THE CREATOR - HARD KNOCK x YONKERS (GUNPOINT RELOAD)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-24T13:00:17Z",
+      "url": "https://www.youtube.com/watch?v=gyYNwITc4xA",
+      "duration": "PT2M12S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 470,
+          "likes": 21,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "KL6VjK6YaD4",
+      "manualSubmission": false,
+      "title": "twenty one pilots - Heathens (BAGG Remix) | Neurofunk | NCS - Fanmade",
+      "channel": "luunar!",
+      "channelId": "UCfIZO4l-ezcsfw0YF0jZFJA",
+      "publishedAt": "2026-11-24T11:46:24Z",
+      "url": "https://www.youtube.com/watch?v=KL6VjK6YaD4",
+      "duration": "PT3M16S",
+      "embeddable": true,
+      "searchQueries": [
+        "drum and bass neurofunk jump up liquid dancefloor",
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 141,
+          "likes": 7,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "8eRfeJlXLX4",
+      "manualSubmission": false,
+      "title": "Deep Minimal 2026 🌑 Hypnotic Techno Grooves | Deep Underground Mix | Deep Current",
+      "channel": "Silent Deep Minimal",
+      "channelId": "UC8R4HQVKy4nTgEoWjG5jjWw",
+      "publishedAt": "2026-11-24T10:42:11Z",
+      "url": "https://www.youtube.com/watch?v=8eRfeJlXLX4",
+      "duration": "PT1H1M24S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 269,
+          "likes": 5,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "JxeG-6M2AfU",
+      "manualSubmission": false,
+      "title": "Naadam Nights | Steppe Techno House | Hypnotic Underground Mix 2026 for Deep Focus | Club Edit",
+      "channel": "Nomad Hooves",
+      "channelId": "UCLPV21VNTV2-pS0pXCpLvZA",
+      "publishedAt": "2026-11-23T21:30:20Z",
+      "url": "https://www.youtube.com/watch?v=JxeG-6M2AfU",
+      "duration": "PT1H4M50S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "88NCHzX1iZo",
+      "manualSubmission": false,
+      "title": "NOT A TOY - DOOMSDAY HOLIDAY (Bardo Remix)",
+      "channel": "Flip Nation",
+      "channelId": "UC9ODnYookXTa8_YDKOjKNAg",
+      "publishedAt": "2026-11-23T20:00:26Z",
+      "url": "https://www.youtube.com/watch?v=88NCHzX1iZo",
+      "duration": "PT2M47S",
+      "embeddable": true,
+      "searchQueries": [
+        "underground electronic music remix edit"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 845,
+          "likes": 15,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -6989,6 +11859,34 @@
           "views": 119348,
           "likes": 2727,
           "comments": 102
+        },
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 119630,
+          "likes": 2730,
+          "comments": 102
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "mXzNtTOlFdA",
+      "manualSubmission": true,
+      "title": "MORTEN - Gimme Dat (Lyric Video)",
+      "channel": "MORTEN",
+      "channelId": "UC9Ck5PhnqY4-jsn9W2KvTuw",
+      "publishedAt": "2026-10-30T15:00:20Z",
+      "url": "https://www.youtube.com/watch?v=mXzNtTOlFdA",
+      "duration": "PT3M16S",
+      "embeddable": true,
+      "searchQueries": [],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 519925,
+          "likes": 8245,
+          "comments": 176
         }
       ],
       "releaseDateVerified": false,
