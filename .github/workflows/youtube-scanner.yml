@@ -1,0 +1,73 @@
+name: MMMusic YouTube Scanner
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: mmmusic-youtube-scanner
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Discover releases and collect statistics
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+          key = os.environ['YOUTUBE_API_KEY']
+          now = datetime.now(timezone.utc)
+          cutoff = now - timedelta(days=7)
+          def api(endpoint, **params):
+              url = 'https://www.googleapis.com/youtube/v3/' + endpoint + '?' + urllib.parse.urlencode(params)
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers={'X-Goog-Api-Key':key}), timeout=30) as r:
+                      return json.load(r)['items']
+              except Exception as e:
+                  raise SystemExit('YouTube request failed: ' + type(e).__name__ + ' ' + str(getattr(e,'code',''))) from None
+          queries = ['progressive house new release','melodic house new release','melodic techno new release','tech house deep house new music','afro house new release','techno peak time hardgroove','drum and bass neurofunk jump up liquid dancefloor','hard techno schranz industrial techno','trance new release','underground electronic music remix edit']
+          # Rotate five queries per run: 40 search calls per day at eight runs.
+          offset = (now.hour // 3 % 2) * 5
+          path = Path('data/youtube-scanner.json')
+          old = json.loads(path.read_text()) if path.exists() else {}
+          records = {v['id']:v for v in old.get('videos',[]) if v.get('publishedAt','') >= cutoff.isoformat().replace('+00:00','Z')}
+          found = {}
+          for q in queries[offset:offset+5]:
+              for item in api('search',part='snippet',type='video',videoCategoryId='10',order='date',maxResults=50,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),q=q):
+                  found.setdefault(item['id']['videoId'],set()).add(q)
+          ids = sorted(set(records)|set(found))
+          for i in range(0,len(ids),50):
+              for item in api('videos',part='snippet,statistics,contentDetails,status',id=','.join(ids[i:i+50])):
+                  vid=item['id']; s=item['snippet']; stats=item.get('statistics',{})
+                  if item.get('status',{}).get('privacyStatus')!='public': 
+                      records.pop(vid,None)
+                      continue
+                  previous=records.get(vid,{})
+                  history=previous.get('metricsHistory',[])
+                  sample={'measuredAt':now.isoformat(),'views':int(stats.get('viewCount',0))}
+                  for src,dst in [('likeCount','likes'),('commentCount','comments')]:
+                      if src in stats: sample[dst]=int(stats[src])
+                  history=[h for h in history if h['measuredAt']>=cutoff.isoformat()]
+                  history.append(sample)
+                  records[vid]={'id':vid,'title':s['title'],'channel':s['channelTitle'],'channelId':s['channelId'],'publishedAt':s['publishedAt'],'url':'https://www.youtube.com/watch?v='+vid,'duration':item['contentDetails']['duration'],'embeddable':item.get('status',{}).get('embeddable',False),'searchQueries':sorted(set(previous.get('searchQueries',[]))|found.get(vid,set())),'metricsHistory':history,'releaseDateVerified':False,'fullPlaybackVerified':False}
+          path.parent.mkdir(exist_ok=True)
+          path.write_text(json.dumps({'updatedAt':now.isoformat(),'note':'Discovery candidates; upload date is not verified release date. Search queries are not verified genres.','videos':sorted(records.values(),key=lambda v:v['publishedAt'],reverse=True)},ensure_ascii=False,indent=2)+'\n')
+          print('Candidates stored:',len(records))
+          PY
+      - name: Save scanner results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/youtube-scanner.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update YouTube scanner candidates"
+            git pull --rebase
+            git push
+          fi
