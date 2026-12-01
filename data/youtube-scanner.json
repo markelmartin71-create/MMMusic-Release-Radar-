@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:24:16.001119+00:00",
+  "updatedAt": "2026-12-01T02:18:14.647863+00:00",
   "manualVideoIds": [
     "VlyXVW-4ATE",
     "mXzNtTOlFdA"
@@ -7,6 +7,438 @@
   "unavailableManualIds": [],
   "note": "Discovery candidates; upload date is not verified release date. Search queries are not verified genres.",
   "videos": [
+    {
+      "id": "c5qMg01iQds",
+      "manualSubmission": false,
+      "title": "SCHRANZ 2026 🔥 155–160 BPM Hard Techno – Der Sound für endlose Rave-Nächte!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-12-01T02:09:55Z",
+      "url": "https://www.youtube.com/watch?v=c5qMg01iQds",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "2Q6VoV2AxMc",
+      "manualSubmission": false,
+      "title": "Tech House Mix | Dark & Melodic Tech House | Deep Groove & Club Vibes",
+      "channel": "Low Note",
+      "channelId": "UCaQ4SQ6kHgKGKLrd6Hl7Y8w",
+      "publishedAt": "2026-12-01T02:00:34Z",
+      "url": "https://www.youtube.com/watch?v=2Q6VoV2AxMc",
+      "duration": "PT36M40S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "gsJzk8onIQ0",
+      "manualSubmission": false,
+      "title": "SCHRANZ 150 BPM 🔥 Voller Druck und Energie | Hard Techno Mix 2026",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-12-01T01:50:33Z",
+      "url": "https://www.youtube.com/watch?v=gsJzk8onIQ0",
+      "duration": "PT3H5S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "2z9AJlIXlCk",
+      "manualSubmission": false,
+      "title": "Die Nacht voller Beats 2026 🔥 Der ultimative Hard Techno & Rave Mix!",
+      "channel": "Noir R&B Hits",
+      "channelId": "UCY-tdARd6LWf-R8RQA2XP9w",
+      "publishedAt": "2026-12-01T01:49:40Z",
+      "url": "https://www.youtube.com/watch?v=2z9AJlIXlCk",
+      "duration": "PT3H6S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
+          "views": 18,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 18,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 23,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "HyGbeNNrDE8",
+      "manualSubmission": false,
+      "title": "Body Talk — body talk says what words can't 🔥#dancemusic   #edm   #deephouse   #house   #ukgarage",
+      "channel": "LowKii MusiK",
+      "channelId": "UCNjOVemDgKhx3554BesVUbQ",
+      "publishedAt": "2026-12-01T01:00:19Z",
+      "url": "https://www.youtube.com/watch?v=HyGbeNNrDE8",
+      "duration": "PT23S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "3po0vKpz24c",
+      "manualSubmission": false,
+      "title": "Minimal Tech House Groove 🌴 Hypnotic Underground Sounds #TechHouse #Shorts",
+      "channel": "SUMMIT SETS",
+      "channelId": "UCh5zej-4k2s-UM2XyUMx_UQ",
+      "publishedAt": "2026-11-30T23:29:16Z",
+      "url": "https://www.youtube.com/watch?v=3po0vKpz24c",
+      "duration": "PT44S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 28,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "vNAWKpBviW4",
+      "manualSubmission": false,
+      "title": "SCHRANZ INDUSTRIAL SOUND 🔥 Maximale Eskalation für echte Hard-Techno-Fans!",
+      "channel": "HARD TECHNO AUS BERLIN",
+      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
+      "publishedAt": "2026-11-30T23:28:03Z",
+      "url": "https://www.youtube.com/watch?v=vNAWKpBviW4",
+      "duration": "PT3H6S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "1zWS0TJo8i8",
+      "manualSubmission": false,
+      "title": "Rise of the Golden Sun | Peak-Time Afro House Festival Anthem",
+      "channel": "Saffron Pulse House",
+      "channelId": "UCJ25EKTE4xK2CnaMaX7fdlQ",
+      "publishedAt": "2026-11-30T23:00:38Z",
+      "url": "https://www.youtube.com/watch?v=1zWS0TJo8i8",
+      "duration": "PT1H5M24S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "acv9_wLQp4Q",
+      "manualSubmission": false,
+      "title": "The Summer Never Leaves Us | Nostalgic Afro House",
+      "channel": "Daylume Afro House",
+      "channelId": "UCOR6PjzTGuDrqCyEu2RH1LA",
+      "publishedAt": "2026-11-30T23:00:33Z",
+      "url": "https://www.youtube.com/watch?v=acv9_wLQp4Q",
+      "duration": "PT57M17S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "CEa-gkp16Ow",
+      "manualSubmission": false,
+      "title": "Tech House Club Vibes in 4K | HIGH FREQUENCY",
+      "channel": "VEXORA",
+      "channelId": "UCBqbM2C1If9OenBhqYbYAvA",
+      "publishedAt": "2026-11-30T23:00:23Z",
+      "url": "https://www.youtube.com/watch?v=CEa-gkp16Ow",
+      "duration": "PT32M49S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "VCUIUNouC9E",
+      "manualSubmission": false,
+      "title": "Tech House Club Mix",
+      "channel": "ZORVEX",
+      "channelId": "UCo8UVbAMBx4RDU8BPyZclwg",
+      "publishedAt": "2026-11-30T23:00:15Z",
+      "url": "https://www.youtube.com/watch?v=VCUIUNouC9E",
+      "duration": "PT33M26S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "oDt1Ghg5Oog",
+      "manualSubmission": false,
+      "title": "Christmas Cocktail & Party House 🥂  2+ Hours of Chic, Stylish & Festive Beats⚡ | HOUSE DANCE STATION",
+      "channel": "HOUSE DANCE STATION - DJ KATIKA",
+      "channelId": "UCxw97Vcex0ePk66qycr4-kw",
+      "publishedAt": "2026-11-30T23:00:09Z",
+      "url": "https://www.youtube.com/watch?v=oDt1Ghg5Oog",
+      "duration": "PT2H11M24S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "I5urlXwMLCU",
+      "manualSubmission": false,
+      "title": "BLACKCODE Exclusive Interview at ADE 2026 | Progressive House & EDM 🔥",
+      "channel": "Radio Emotions Official",
+      "channelId": "UCUOLerJGuEzUyomKnWRxALA",
+      "publishedAt": "2026-11-30T23:00:03Z",
+      "url": "https://www.youtube.com/watch?v=I5urlXwMLCU",
+      "duration": "PT14M1S",
+      "embeddable": true,
+      "searchQueries": [
+        "progressive house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "f3WnGeVWGFo",
+      "manualSubmission": false,
+      "title": "Sahel Drift - First Rain -  Organic Afro House & Amapiano 2026",
+      "channel": "Sahel Drift",
+      "channelId": "UCQkviBldJAvuaDnH_o9N58g",
+      "publishedAt": "2026-11-30T23:00:03Z",
+      "url": "https://www.youtube.com/watch?v=f3WnGeVWGFo",
+      "duration": "PT2M43S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "TLD3o2uQ2WY",
+      "manualSubmission": false,
+      "title": "nomoa_ NMA004 — live house session #djset #housemusic #techhouse  #djset #techno #housemusic",
+      "channel": "nomoa_",
+      "channelId": "UCjRp7X4uN7CB_uF3rtQ09gg",
+      "publishedAt": "2026-11-30T22:09:56Z",
+      "url": "https://www.youtube.com/watch?v=TLD3o2uQ2WY",
+      "duration": "PT13S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 127,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
     {
       "id": "wNH5u_H6xB0",
       "manualSubmission": false,
@@ -38,6 +470,181 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "_LL5x2MyOO0",
+      "manualSubmission": false,
+      "title": "Bassline Mayhem 2026 | Tech House Club Vibes Mix by VØLTREX | HIGH FREQUENCY | 140 BPM",
+      "channel": "VØLTREX",
+      "channelId": "UCV6g9w2ekaFj0Bi2SjPy4eg",
+      "publishedAt": "2026-11-30T21:30:16Z",
+      "url": "https://www.youtube.com/watch?v=_LL5x2MyOO0",
+      "duration": "PT1H11M25S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "eVjm2JnLdYM",
+      "manualSubmission": false,
+      "title": "Aynı Frekansta (Original Mix) | Melodic Techno • Deep House • Electronic Music",
+      "channel": "Night Pulse Music Official",
+      "channelId": "UCZJwTVrbQjFdYE0azMOKzDQ",
+      "publishedAt": "2026-11-30T21:30:13Z",
+      "url": "https://www.youtube.com/watch?v=eVjm2JnLdYM",
+      "duration": "PT17S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic house new release",
+        "melodic techno new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 17,
+          "likes": 1,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "LZB1nu2pSCY",
+      "manualSubmission": false,
+      "title": "🖤 DARK MATTER 🔥 | Deep Underground #techhouse  #Shorts DJ Turns a Packed Dance Floor Into a Party",
+      "channel": "Kin Hora",
+      "channelId": "UCTNOfasQErvSVrtXvo6LmXw",
+      "publishedAt": "2026-11-30T21:30:05Z",
+      "url": "https://www.youtube.com/watch?v=LZB1nu2pSCY",
+      "duration": "PT22S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 803,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "uO_Sjlu0gXQ",
+      "manualSubmission": false,
+      "title": "Cinematic Melodic Techno Mix 2026 🌌 2H Deep & Emotional Journey",
+      "channel": "Melodic Code",
+      "channelId": "UCB_cGUjr0mVXZVVfZTUtpPQ",
+      "publishedAt": "2026-11-30T21:14:37Z",
+      "url": "https://www.youtube.com/watch?v=uO_Sjlu0gXQ",
+      "duration": "PT2H22M35S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic techno new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 19,
+          "likes": 2,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "bVXMi5TlVY0",
+      "manualSubmission": false,
+      "title": "Taking the new release to upper management 🌋😂 #EcstaticDance #AfroHouse #ubud",
+      "channel": "EXUBERANCE",
+      "channelId": "UC4mPb8kbsYfOpgYB0L5Czzw",
+      "publishedAt": "2026-11-30T21:14:10Z",
+      "url": "https://www.youtube.com/watch?v=bVXMi5TlVY0",
+      "duration": "PT17S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "oj3bKI9zqMI",
+      "manualSubmission": false,
+      "title": "M.A.J.O. – PAUSE THE WORLD / 3 days left…",
+      "channel": "M.A.J.O.",
+      "channelId": "UC5iAR_qzwRsFLhfFxzAho8Q",
+      "publishedAt": "2026-11-30T21:10:57Z",
+      "url": "https://www.youtube.com/watch?v=oj3bKI9zqMI",
+      "duration": "PT20S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "vMpWRV2s6og",
+      "manualSubmission": false,
+      "title": "Echoes of You 🌅 | Sunset Afro House #shorts",
+      "channel": "ShadowStorm Music",
+      "channelId": "UCmDXC7dP1spOYp9iahAI1gQ",
+      "publishedAt": "2026-11-30T21:00:27Z",
+      "url": "https://www.youtube.com/watch?v=vMpWRV2s6og",
+      "duration": "PT15S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 438,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -61,6 +668,132 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 3,
           "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 44,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "VRs_u1-AQL8",
+      "manualSubmission": false,
+      "title": "Tech House Mix 2026 | Heavy Bass & Late Night Energy 🔥VOL55 #shorts  #techhouse #techhouse2026",
+      "channel": "NOCTE THEORY",
+      "channelId": "UCyPc-MqJkIhb6xArFZd8j2w",
+      "publishedAt": "2026-11-30T21:00:14Z",
+      "url": "https://www.youtube.com/watch?v=VRs_u1-AQL8",
+      "duration": "PT16S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "TfpqcNwYukA",
+      "manualSubmission": false,
+      "title": "GRAVENN -STAY WITH ME| Melodic Techno (Music Video)",
+      "channel": "GRAVENN",
+      "channelId": "UCmhwdWsY6pUps10YQj6tZTA",
+      "publishedAt": "2026-11-30T20:30:18Z",
+      "url": "https://www.youtube.com/watch?v=TfpqcNwYukA",
+      "duration": "PT3M42S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic techno new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "PeV7wh6C7eg",
+      "manualSubmission": false,
+      "title": "KONSTANTIN SIBOLD – NEW ID 🔥 Melodic Techno 2026",
+      "channel": "Raf Fender",
+      "channelId": "UCB_i7laXYFEaa1IqPbWAT_Q",
+      "publishedAt": "2026-11-30T20:30:10Z",
+      "url": "https://www.youtube.com/watch?v=PeV7wh6C7eg",
+      "duration": "PT28S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic techno new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 410,
+          "likes": 5,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "UwyAixcvuZg",
+      "manualSubmission": false,
+      "title": "Igor Pumphonia & Dmitry Isaev - Absolute Earth — release 12.12.2026 (Melodic House & Techno)",
+      "channel": "Igor Pumphonia ",
+      "channelId": "UCjbyy0JGEJiBSAXRPIlIpAw",
+      "publishedAt": "2026-11-30T20:25:25Z",
+      "url": "https://www.youtube.com/watch?v=UwyAixcvuZg",
+      "duration": null,
+      "embeddable": true,
+      "searchQueries": [
+        "melodic house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "if0pr6qXmfs",
+      "manualSubmission": false,
+      "title": "Afro Essence: Deep Melodic Afro House & Amapiano Journey",
+      "channel": "Afro Essence Sessions",
+      "channelId": "UCiw_t-oDOGrH-IHWiNYzw3Q",
+      "publishedAt": "2026-11-30T20:04:43Z",
+      "url": "https://www.youtube.com/watch?v=if0pr6qXmfs",
+      "duration": "PT37M37S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 35,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -86,6 +819,12 @@
           "views": 115,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 140,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -110,6 +849,84 @@
           "views": 32,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 89,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "8LuWiGq-T6g",
+      "manualSubmission": false,
+      "title": "Mixing House Music I've Never Heard 🤯 Live DJ Mix | Deep, Tech & Afro House | Kappa #shorts",
+      "channel": "Kappa",
+      "channelId": "UCu-qJx9ZoO4kYJ_wDsUvgCQ",
+      "publishedAt": "2026-11-30T19:51:01Z",
+      "url": "https://www.youtube.com/watch?v=8LuWiGq-T6g",
+      "duration": "PT56S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 10,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "xL4bfe351F8",
+      "manualSubmission": false,
+      "title": "NVibeM - FUEGO LENTO (Flamenco Afro House)",
+      "channel": "NVibeM",
+      "channelId": "UCXW2YKo5_o3l31kjrUB1JPg",
+      "publishedAt": "2026-11-30T19:30:26Z",
+      "url": "https://www.youtube.com/watch?v=xL4bfe351F8",
+      "duration": "PT4M15S",
+      "embeddable": true,
+      "searchQueries": [
+        "afro house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 14,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "ZKqIWFw59mk",
+      "manualSubmission": false,
+      "title": "Tony Grym – Every Second ♾️ | Melodic Electro House & Dance Music",
+      "channel": "Tony Grym",
+      "channelId": "UC9ENetRfajrLHf6r4cf8tiA",
+      "publishedAt": "2026-11-30T19:30:06Z",
+      "url": "https://www.youtube.com/watch?v=ZKqIWFw59mk",
+      "duration": "PT4M53S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 11,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -133,6 +950,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 44,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 56,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -164,6 +987,12 @@
           "views": 56,
           "likes": 5,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 73,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -194,6 +1023,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "czT2y5Rf0wY",
+      "manualSubmission": false,
+      "title": "When The Club Lights Hit 🔥🍾 | #techno #house #housemusic",
+      "channel": "Music Astronaut ",
+      "channelId": "UCvgkTWvJ01fU9yNerYNxNaA",
+      "publishedAt": "2026-11-30T19:00:09Z",
+      "url": "https://www.youtube.com/watch?v=czT2y5Rf0wY",
+      "duration": "PT17S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1141,
+          "likes": 25,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -210,6 +1069,7 @@
       "duration": "PT2H3M14S",
       "embeddable": true,
       "searchQueries": [
+        "melodic house new release",
         "melodic techno new release",
         "progressive house new release",
         "tech house deep house new music"
@@ -243,6 +1103,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 28,
           "likes": 5,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 43,
+          "likes": 6,
           "comments": 1
         }
       ],
@@ -292,6 +1158,12 @@
           "views": 125,
           "likes": 19,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 263,
+          "likes": 21,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -321,6 +1193,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 304,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 489,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -352,6 +1230,12 @@
           "views": 42,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 52,
+          "likes": 2,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -382,6 +1266,12 @@
           "views": 12,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 26,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -403,6 +1293,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 21,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 21,
           "likes": 1,
           "comments": 0
@@ -436,6 +1332,12 @@
           "views": 24,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 26,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -463,6 +1365,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -496,6 +1404,36 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "sYQm4W7pKQU",
+      "manualSubmission": false,
+      "title": "MITCH OLIVER - DJ Set at Mad Radio New York | House, Deep House",
+      "channel": "MAD RADIO NYC",
+      "channelId": "UC95GXR9M6nrJVYQqVyRH69Q",
+      "publishedAt": "2026-11-30T18:00:07Z",
+      "url": "https://www.youtube.com/watch?v=sYQm4W7pKQU",
+      "duration": "PT2H1M8S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 21,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -525,6 +1463,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 13,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 25,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -556,6 +1500,12 @@
           "views": 84,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 86,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -578,6 +1528,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 31,
           "likes": 0,
           "comments": 0
         }
@@ -604,6 +1560,12 @@
           "views": 189,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 253,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -625,6 +1587,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 6,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 6,
           "likes": 1,
           "comments": 0
@@ -650,6 +1618,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 60,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 83,
           "likes": 1,
           "comments": 0
         }
@@ -682,6 +1656,12 @@
           "views": 1,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 3,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -711,6 +1691,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 124,
           "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 182,
+          "likes": 3,
           "comments": 0
         }
       ],
@@ -742,6 +1728,12 @@
           "views": 418,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 711,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -772,6 +1764,12 @@
           "views": 497,
           "likes": 38,
           "comments": 11
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 977,
+          "likes": 50,
+          "comments": 20
         }
       ],
       "releaseDateVerified": false,
@@ -794,6 +1792,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 5,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 7,
           "likes": 1,
           "comments": 0
         }
@@ -826,6 +1830,12 @@
           "views": 43,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 58,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -856,6 +1866,12 @@
           "views": 36,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 54,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -878,6 +1894,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 36,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 45,
           "likes": 3,
           "comments": 0
         }
@@ -911,6 +1933,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -933,6 +1961,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 2,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 3,
           "likes": 1,
           "comments": 0
         }
@@ -962,6 +1996,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 74,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 74,
           "likes": 1,
           "comments": 0
@@ -995,6 +2035,12 @@
           "views": 3,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -1022,6 +2068,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -1055,6 +2107,12 @@
           "views": 47,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 56,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1085,6 +2143,12 @@
           "views": 19,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 95,
+          "likes": 11,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1113,6 +2177,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1056,
+          "likes": 12,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1147,
           "likes": 12,
           "comments": 1
         }
@@ -1145,6 +2215,12 @@
           "views": 105,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 124,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1162,7 +2238,8 @@
       "embeddable": true,
       "searchQueries": [
         "melodic techno new release",
-        "progressive house new release"
+        "progressive house new release",
+        "tech house deep house new music"
       ],
       "metricsHistory": [
         {
@@ -1176,6 +2253,12 @@
           "views": 300,
           "likes": 40,
           "comments": 7
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 443,
+          "likes": 44,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -1203,6 +2286,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -1237,6 +2326,12 @@
           "views": 10,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 22,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1266,6 +2361,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 30,
           "likes": 3,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 41,
+          "likes": 4,
           "comments": 2
         }
       ],
@@ -1297,6 +2398,12 @@
           "views": 173,
           "likes": 17,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 233,
+          "likes": 19,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -1323,6 +2430,10 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 36
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 37
         }
       ],
       "releaseDateVerified": false,
@@ -1353,6 +2464,12 @@
           "views": 15,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 48,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1381,6 +2498,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 27,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 42,
           "likes": 2,
           "comments": 0
         }
@@ -1413,6 +2536,12 @@
           "views": 54,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 71,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1436,6 +2565,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 37,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 56,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -1464,6 +2599,11 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 24,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 61,
           "comments": 0
         }
       ],
@@ -1495,6 +2635,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1522,6 +2668,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -1561,6 +2713,12 @@
           "views": 14,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 18,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1596,6 +2754,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 12,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 19,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -1645,6 +2809,12 @@
           "views": 5,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 13,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1675,6 +2845,12 @@
           "views": 1133,
           "likes": 28,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1534,
+          "likes": 32,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -1702,6 +2878,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -1736,6 +2918,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1765,6 +2953,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 120,
           "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 144,
+          "likes": 6,
           "comments": 0
         }
       ],
@@ -1802,6 +2996,12 @@
           "views": 40,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 53,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1832,6 +3032,12 @@
           "views": 32,
           "likes": 2,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 57,
+          "likes": 4,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -1860,6 +3066,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 268,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 290,
           "likes": 4,
           "comments": 0
         }
@@ -1892,6 +3104,12 @@
           "views": 10,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 22,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1920,6 +3138,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 29,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 30,
           "likes": 0,
           "comments": 0
         }
@@ -1952,6 +3176,12 @@
           "views": 71,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 75,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1980,6 +3210,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 50,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 75,
           "likes": 1,
           "comments": 0
         }
@@ -2011,6 +3247,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 0,
           "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
+          "likes": 1,
           "comments": 0
         }
       ],
@@ -2048,6 +3290,12 @@
           "views": 229,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 332,
+          "likes": 5,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2084,6 +3332,36 @@
           "views": 16,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 19,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "MhCzbmnz2NM",
+      "manualSubmission": false,
+      "title": "I Let a Friend Behind the Decks Before the Drop | Tech House Live",
+      "channel": "Nick Sancilio",
+      "channelId": "UCb-JnUqG1cEQWN1NjINoPZg",
+      "publishedAt": "2026-11-30T14:33:31Z",
+      "url": "https://www.youtube.com/watch?v=MhCzbmnz2NM",
+      "duration": "PT58S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1094,
+          "likes": 15,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2120,6 +3398,12 @@
           "views": 96,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 133,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2150,6 +3434,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2177,6 +3467,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 4,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 4,
           "likes": 2,
           "comments": 0
@@ -2216,6 +3512,12 @@
           "views": 240,
           "likes": 12,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 315,
+          "likes": 13,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -2252,6 +3554,12 @@
           "views": 71,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 120,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2282,6 +3590,12 @@
           "views": 6,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 9,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2310,6 +3624,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 17,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 21,
           "likes": 0,
           "comments": 0
         }
@@ -2348,6 +3668,12 @@
           "views": 32,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 48,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2384,6 +3710,12 @@
           "views": 14,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2412,6 +3744,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 133,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 145,
           "likes": 1,
           "comments": 0
         }
@@ -2450,6 +3788,12 @@
           "views": 261,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 455,
+          "likes": 11,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2486,6 +3830,12 @@
           "views": 39,
           "likes": 6,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 46,
+          "likes": 6,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -2513,6 +3863,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 128,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 128,
           "likes": 2,
           "comments": 0
@@ -2552,6 +3908,12 @@
           "views": 56,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 57,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2586,6 +3948,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 92,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 93,
           "likes": 2,
           "comments": 0
         }
@@ -2636,6 +4004,36 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 9,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "TL5eQ0s8pcg",
+      "manualSubmission": false,
+      "title": "background music for a house party that isn't boring | LA MuDANZA",
+      "channel": "Arjintina (DE)",
+      "channelId": "UCVZ_0A7tD0h5i5QrLWsNoDA",
+      "publishedAt": "2026-11-30T13:00:14Z",
+      "url": "https://www.youtube.com/watch?v=TL5eQ0s8pcg",
+      "duration": "PT11S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1022,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2684,6 +4082,12 @@
           "views": 76,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 91,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2713,6 +4117,35 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 9,
           "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 42,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "REgTA-cToaQ",
+      "manualSubmission": false,
+      "title": "4BEL - #ForYou #Shorts #DeepHouse #HouseMusic #TechHouse #FY #ViralVideos #TikTok #Sky #Kite #Edit",
+      "channel": "4BEL",
+      "channelId": "UCIMxhUgijb87NZa-ofHBX1g",
+      "publishedAt": "2026-11-30T12:45:14Z",
+      "url": "https://www.youtube.com/watch?v=REgTA-cToaQ",
+      "duration": "PT6S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1303,
           "comments": 0
         }
       ],
@@ -2750,6 +4183,12 @@
           "views": 10,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 40,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2784,6 +4223,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 109,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 139,
           "likes": 0,
           "comments": 0
         }
@@ -2834,6 +4279,12 @@
           "views": 5,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2869,6 +4320,36 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 15,
           "likes": 4,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 20,
+          "likes": 4,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "QlVfg9pQVBA",
+      "manualSubmission": false,
+      "title": "TECH HOUSE SESSION 2026 | Underground Beats All Night | CLUB FREQUENCY",
+      "channel": "CLUB FREQUENCY",
+      "channelId": "UCQJXpRVf_Qde9RSMIlntgdw",
+      "publishedAt": "2026-11-30T12:00:10Z",
+      "url": "https://www.youtube.com/watch?v=QlVfg9pQVBA",
+      "duration": "PT1H18M1S",
+      "embeddable": true,
+      "searchQueries": [
+        "tech house deep house new music"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 380,
+          "likes": 2,
           "comments": 1
         }
       ],
@@ -2916,6 +4397,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 7,
           "likes": 0,
           "comments": 0
         }
@@ -2966,6 +4453,12 @@
           "views": 129,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 191,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3000,6 +4493,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 69,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 73,
           "likes": 0,
           "comments": 0
         }
@@ -3050,6 +4549,12 @@
           "views": 25,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 38,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3097,6 +4602,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 69,
           "likes": 5,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 176,
+          "likes": 7,
           "comments": 1
         }
       ],
@@ -3146,6 +4657,12 @@
           "views": 151,
           "likes": 11,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 231,
+          "likes": 12,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3179,6 +4696,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 11,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 11,
           "likes": 1,
           "comments": 0
@@ -3218,6 +4741,12 @@
           "views": 32,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 47,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3242,6 +4771,12 @@
           "views": 279,
           "likes": 23,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 340,
+          "likes": 24,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -3290,6 +4825,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3326,6 +4867,12 @@
           "views": 20,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 33,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3355,6 +4902,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1701,
           "likes": 28,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2156,
+          "likes": 33,
           "comments": 2
         }
       ],
@@ -3401,6 +4954,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -3453,6 +5012,12 @@
           "views": 387,
           "likes": 15,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 503,
+          "likes": 18,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3481,6 +5046,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 266,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 280,
           "likes": 4,
           "comments": 0
         }
@@ -3531,6 +5102,12 @@
           "views": 16,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 42,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -3554,6 +5131,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 47,
           "likes": 6,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 77,
+          "likes": 7,
           "comments": 1
         }
       ],
@@ -3591,6 +5174,12 @@
           "views": 18,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 18,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3619,6 +5208,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 113,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 163,
           "likes": 2,
           "comments": 0
         }
@@ -3669,6 +5264,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3705,6 +5306,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3726,6 +5333,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 7,
           "likes": 0,
           "comments": 0
@@ -3765,6 +5378,12 @@
           "views": 247,
           "likes": 5,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 256,
+          "likes": 5,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3795,6 +5414,12 @@
           "views": 167,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 195,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3817,6 +5442,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 24,
+          "likes": 2,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 42,
           "likes": 2,
           "comments": 1
         }
@@ -3855,6 +5486,12 @@
           "views": 87,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 93,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3883,6 +5520,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 166,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 225,
           "likes": 3,
           "comments": 0
         }
@@ -3918,6 +5561,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 8,
           "likes": 0,
           "comments": 0
@@ -3969,6 +5618,12 @@
           "views": 56,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 59,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3990,6 +5645,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4022,6 +5683,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 227,
           "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 292,
+          "likes": 4,
           "comments": 0
         }
       ],
@@ -4071,6 +5738,12 @@
           "views": 47,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 62,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4093,6 +5766,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 9,
           "likes": 0,
           "comments": 0
         }
@@ -4143,6 +5822,12 @@
           "views": 24,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 32,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4179,6 +5864,12 @@
           "views": 67,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 84,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4213,6 +5904,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 32,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 33,
           "likes": 2,
           "comments": 0
         }
@@ -4263,6 +5960,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 61,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4298,6 +6001,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 271,
           "likes": 8,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 309,
+          "likes": 9,
           "comments": 0
         }
       ],
@@ -4347,6 +6056,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4369,6 +6084,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 11,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 14,
           "likes": 0,
           "comments": 0
         }
@@ -4401,6 +6122,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 46,
           "likes": 3,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 62,
+          "likes": 4,
           "comments": 3
         }
       ],
@@ -4450,6 +6177,12 @@
           "views": 86,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 93,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4486,6 +6219,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4507,6 +6246,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4546,6 +6291,12 @@
           "views": 9,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 9,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4567,6 +6318,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4606,6 +6363,12 @@
           "views": 10,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4636,6 +6399,12 @@
           "views": 4401,
           "likes": 100,
           "comments": 11
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4948,
+          "likes": 112,
+          "comments": 11
         }
       ],
       "releaseDateVerified": false,
@@ -4649,7 +6418,7 @@
       "channelId": "UCXm2454UnkNdTnI9EsnhXow",
       "publishedAt": "2026-11-30T07:33:40Z",
       "url": "https://www.youtube.com/watch?v=dOZ68tSW-GE",
-      "duration": "P0D",
+      "duration": "PT3H17S",
       "embeddable": true,
       "searchQueries": [
         "hard techno schranz industrial techno"
@@ -4672,6 +6441,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4685,7 +6460,7 @@
       "channelId": "UCXm2454UnkNdTnI9EsnhXow",
       "publishedAt": "2026-11-30T07:30:46Z",
       "url": "https://www.youtube.com/watch?v=ChPiBG7iBv8",
-      "duration": "P0D",
+      "duration": "PT3H11S",
       "embeddable": true,
       "searchQueries": [
         "hard techno schranz industrial techno"
@@ -4694,6 +6469,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
           "likes": 0,
           "comments": 0
         }
@@ -4744,6 +6525,12 @@
           "views": 1265,
           "likes": 31,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1509,
+          "likes": 47,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -4757,7 +6544,7 @@
       "channelId": "UCXm2454UnkNdTnI9EsnhXow",
       "publishedAt": "2026-11-30T07:28:37Z",
       "url": "https://www.youtube.com/watch?v=33fhbcWtgJg",
-      "duration": "P0D",
+      "duration": "PT3H12S",
       "embeddable": true,
       "searchQueries": [
         "hard techno schranz industrial techno"
@@ -4777,6 +6564,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -4801,6 +6594,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -4840,6 +6639,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4874,6 +6679,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
           "likes": 0,
           "comments": 0
         }
@@ -4924,6 +6735,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4946,6 +6763,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
           "likes": 0,
           "comments": 0
         }
@@ -4972,6 +6795,12 @@
           "views": 10,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4993,6 +6822,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -5030,6 +6865,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 104,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 115,
           "likes": 5,
           "comments": 0
         }
@@ -5080,6 +6921,12 @@
           "views": 168,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 188,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5125,6 +6972,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -5176,6 +7029,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5221,6 +7080,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 160,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 160,
           "likes": 2,
           "comments": 0
@@ -5272,6 +7137,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5305,6 +7176,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 12,
           "likes": 0,
           "comments": 0
@@ -5344,6 +7221,12 @@
           "views": 12,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5371,6 +7254,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 3,
           "likes": 0,
           "comments": 0
@@ -5403,6 +7292,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 84,
           "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 108,
+          "likes": 5,
           "comments": 0
         }
       ],
@@ -5452,41 +7347,11 @@
           "views": 97,
           "likes": 3,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "2z9AJlIXlCk",
-      "manualSubmission": false,
-      "title": "Die Nacht voller Beats 2026 🔥 Der ultimative Hard Techno & Rave Mix!",
-      "channel": "Noir R&B Hits",
-      "channelId": "UCY-tdARd6LWf-R8RQA2XP9w",
-      "publishedAt": "2026-11-30T05:38:58Z",
-      "url": "https://www.youtube.com/watch?v=2z9AJlIXlCk",
-      "duration": "PT3H11S",
-      "embeddable": true,
-      "searchQueries": [
-        "hard techno schranz industrial techno"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
-          "views": 18,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
-          "views": 18,
-          "likes": 0,
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 110,
+          "likes": 4,
           "comments": 0
         }
       ],
@@ -5536,6 +7401,12 @@
           "views": 578,
           "likes": 11,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 697,
+          "likes": 12,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5570,6 +7441,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 71,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 78,
           "likes": 3,
           "comments": 0
         }
@@ -5620,6 +7497,12 @@
           "views": 41,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 45,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5666,6 +7549,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 126,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 134,
           "likes": 0,
           "comments": 0
         }
@@ -5716,6 +7605,12 @@
           "views": 87,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 91,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5761,6 +7656,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 30,
           "likes": 0,
           "comments": 0
@@ -5812,6 +7713,12 @@
           "views": 117,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 120,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5857,6 +7764,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -5908,6 +7821,12 @@
           "views": 56,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 65,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5941,6 +7860,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 5,
           "likes": 0,
           "comments": 0
@@ -5978,6 +7903,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 860,
+          "likes": 10,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 883,
           "likes": 10,
           "comments": 0
         }
@@ -6025,6 +7956,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -6076,6 +8013,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6124,6 +8067,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6157,6 +8106,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 4,
           "likes": 0,
           "comments": 0
@@ -6196,6 +8151,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6209,7 +8170,7 @@
       "channelId": "UCXm2454UnkNdTnI9EsnhXow",
       "publishedAt": "2026-11-30T03:07:00Z",
       "url": "https://www.youtube.com/watch?v=QmISu8NDhko",
-      "duration": "PT3H9S",
+      "duration": "PT3H6S",
       "embeddable": true,
       "searchQueries": [
         "hard techno schranz industrial techno"
@@ -6229,6 +8190,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 5,
           "likes": 0,
           "comments": 0
@@ -6268,6 +8235,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6304,41 +8277,11 @@
           "views": 33,
           "likes": 3,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "gsJzk8onIQ0",
-      "manualSubmission": false,
-      "title": "SCHRANZ 150 BPM 🔥 Voller Druck und Energie | Hard Techno Mix 2026",
-      "channel": "HARD TECHNO AUS BERLIN",
-      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
-      "publishedAt": "2026-11-30T03:01:35Z",
-      "url": "https://www.youtube.com/watch?v=gsJzk8onIQ0",
-      "duration": "PT3H13S",
-      "embeddable": true,
-      "searchQueries": [
-        "hard techno schranz industrial techno"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
-          "views": 3,
-          "likes": 0,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
-          "views": 3,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
-          "views": 4,
-          "likes": 0,
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 38,
+          "likes": 4,
           "comments": 0
         }
       ],
@@ -6388,40 +8331,10 @@
           "views": 2,
           "likes": 0,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "c5qMg01iQds",
-      "manualSubmission": false,
-      "title": "SCHRANZ 2026 🔥 155–160 BPM Hard Techno – Der Sound für endlose Rave-Nächte!",
-      "channel": "HARD TECHNO AUS BERLIN",
-      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
-      "publishedAt": "2026-11-30T02:54:10Z",
-      "url": "https://www.youtube.com/watch?v=c5qMg01iQds",
-      "duration": "PT3H11S",
-      "embeddable": true,
-      "searchQueries": [
-        "hard techno schranz industrial techno"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
-          "views": 1,
-          "likes": 0,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
-          "views": 1,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
-          "views": 1,
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 6,
           "likes": 0,
           "comments": 0
         }
@@ -6472,41 +8385,11 @@
           "views": 44,
           "likes": 3,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "vNAWKpBviW4",
-      "manualSubmission": false,
-      "title": "SCHRANZ INDUSTRIAL SOUND 🔥 Maximale Eskalation für echte Hard-Techno-Fans!",
-      "channel": "HARD TECHNO AUS BERLIN",
-      "channelId": "UCXm2454UnkNdTnI9EsnhXow",
-      "publishedAt": "2026-11-30T02:48:31Z",
-      "url": "https://www.youtube.com/watch?v=vNAWKpBviW4",
-      "duration": "PT3H11S",
-      "embeddable": true,
-      "searchQueries": [
-        "hard techno schranz industrial techno"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-11-30T16:24:16.002129+00:00",
-          "views": 4,
-          "likes": 0,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-11-30T19:27:43.282180+00:00",
-          "views": 4,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-11-30T22:24:16.001119+00:00",
-          "views": 4,
-          "likes": 0,
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 47,
+          "likes": 3,
           "comments": 0
         }
       ],
@@ -6542,6 +8425,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 19,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 20,
           "likes": 0,
           "comments": 0
         }
@@ -6592,6 +8481,12 @@
           "views": 128,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 136,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6640,6 +8535,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6673,6 +8574,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -6710,6 +8617,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 149,
+          "likes": 5,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 176,
           "likes": 5,
           "comments": 1
         }
@@ -6760,6 +8673,12 @@
           "views": 72,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 73,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6796,6 +8715,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6829,6 +8754,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 21,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 21,
           "likes": 0,
           "comments": 0
@@ -6880,6 +8811,12 @@
           "views": 445,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 456,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6926,6 +8863,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 137,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 143,
           "likes": 3,
           "comments": 0
         }
@@ -6976,6 +8919,12 @@
           "views": 106,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 132,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7024,6 +8973,12 @@
           "views": 757,
           "likes": 16,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 841,
+          "likes": 16,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7057,6 +9012,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 4,
           "likes": 0,
           "comments": 0
@@ -7109,6 +9070,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -7155,6 +9122,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1387,
+          "likes": 15,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1401,
           "likes": 15,
           "comments": 0
         }
@@ -7205,6 +9178,12 @@
           "views": 12,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 13,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7253,6 +9232,12 @@
           "views": 4,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -7289,6 +9274,12 @@
           "views": 14,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 14,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7316,6 +9307,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -7367,6 +9364,12 @@
           "views": 2,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7412,6 +9415,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -7463,6 +9472,12 @@
           "views": 70,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 74,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7508,6 +9523,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 80,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 80,
           "likes": 1,
           "comments": 0
@@ -7559,6 +9580,12 @@
           "views": 965,
           "likes": 4,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1014,
+          "likes": 5,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -7608,6 +9635,12 @@
           "views": 19,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 21,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7642,6 +9675,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 59,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 60,
           "likes": 6,
           "comments": 0
         }
@@ -7692,6 +9731,12 @@
           "views": 845,
           "likes": 37,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1036,
+          "likes": 40,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -7740,6 +9785,12 @@
           "views": 427,
           "likes": 14,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 427,
+          "likes": 14,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -7774,6 +9825,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 12,
           "likes": 0,
           "comments": 0
@@ -7825,6 +9882,12 @@
           "views": 39,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 42,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7859,6 +9922,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 31,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 36,
           "likes": 1,
           "comments": 0
         }
@@ -7907,6 +9976,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 68,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 69,
           "likes": 1,
           "comments": 0
         }
@@ -7958,6 +10033,12 @@
           "views": 28,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 29,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8005,6 +10086,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 3386,
           "likes": 40,
+          "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 3640,
+          "likes": 43,
           "comments": 9
         }
       ],
@@ -8054,6 +10141,12 @@
           "views": 38,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 38,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8100,6 +10193,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 62,
+          "likes": 5,
+          "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 66,
           "likes": 5,
           "comments": 4
         }
@@ -8152,6 +10251,12 @@
           "views": 50,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 53,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -8179,6 +10284,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 19,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 19,
           "likes": 2,
           "comments": 0
@@ -8230,6 +10341,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8278,6 +10395,12 @@
           "views": 1300,
           "likes": 27,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1336,
+          "likes": 27,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -8323,6 +10446,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 133,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 133,
           "likes": 1,
           "comments": 0
@@ -8374,6 +10503,12 @@
           "views": 4,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8420,6 +10555,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 523,
+          "likes": 8,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 526,
           "likes": 8,
           "comments": 0
         }
@@ -8470,6 +10611,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8504,6 +10651,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1193,
+          "likes": 14,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1196,
           "likes": 14,
           "comments": 1
         }
@@ -8554,6 +10707,12 @@
           "views": 33,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 33,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8597,6 +10756,35 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 51,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 92,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "PbuDiZFCwOA",
+      "manualSubmission": false,
+      "title": "ALIA - Get High (Extended Mix)",
+      "channel": "Aphelion Music",
+      "channelId": "UC-0tVXD8PHrPf4z4yokCkZg",
+      "publishedAt": "2026-11-29T16:45:13Z",
+      "url": "https://www.youtube.com/watch?v=PbuDiZFCwOA",
+      "duration": "PT5M55S",
+      "embeddable": true,
+      "searchQueries": [
+        "progressive house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 421,
+          "likes": 24,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -8633,6 +10821,12 @@
           "views": 43,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 44,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -8666,6 +10860,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 42,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 42,
           "likes": 1,
           "comments": 1
@@ -8711,6 +10911,11 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1381,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1436,
           "comments": 1
         }
       ],
@@ -8760,6 +10965,12 @@
           "views": 81,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 83,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8806,6 +11017,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 197,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 204,
           "likes": 1,
           "comments": 0
         }
@@ -8857,6 +11074,12 @@
           "views": 617,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 627,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8905,6 +11128,12 @@
           "views": 76,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 79,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8950,6 +11179,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -9001,6 +11236,12 @@
           "views": 121,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 122,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9047,6 +11288,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1109,
+          "likes": 17,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1139,
           "likes": 17,
           "comments": 2
         }
@@ -9097,6 +11344,12 @@
           "views": 334,
           "likes": 15,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 350,
+          "likes": 16,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -9131,6 +11384,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 100,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 123,
           "likes": 0,
           "comments": 0
         }
@@ -9181,6 +11440,12 @@
           "views": 252,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 255,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9227,6 +11492,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 487,
+          "likes": 12,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 503,
           "likes": 12,
           "comments": 0
         }
@@ -9277,6 +11548,12 @@
           "views": 69450,
           "likes": 1493,
           "comments": 22
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 73902,
+          "likes": 1594,
+          "comments": 22
         }
       ],
       "releaseDateVerified": false,
@@ -9324,6 +11601,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 436,
           "likes": 24,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 464,
+          "likes": 25,
           "comments": 2
         }
       ],
@@ -9374,6 +11657,12 @@
           "views": 38,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 38,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9410,6 +11699,36 @@
           "views": 116,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 133,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "RIimP_AuwCc",
+      "manualSubmission": false,
+      "title": "Miss Monique Style 💚 Lost in the Frequency 💚 Powerful Melodic Techno Mix 2026",
+      "channel": "Deep Melodic Mixes",
+      "channelId": "UCMWBBVTgQe5gsID1nG3KXWw",
+      "publishedAt": "2026-11-29T13:00:05Z",
+      "url": "https://www.youtube.com/watch?v=RIimP_AuwCc",
+      "duration": "PT1H33M41S",
+      "embeddable": true,
+      "searchQueries": [
+        "melodic techno new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2536,
+          "likes": 66,
+          "comments": 11
         }
       ],
       "releaseDateVerified": false,
@@ -9458,6 +11777,12 @@
           "views": 50,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 51,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -9504,6 +11829,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 82,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 88,
           "likes": 3,
           "comments": 0
         }
@@ -9557,6 +11888,12 @@
           "views": 141,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 141,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9605,6 +11942,12 @@
           "views": 79,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 83,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9639,6 +11982,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 81,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 82,
           "likes": 0,
           "comments": 0
         }
@@ -9689,6 +12038,12 @@
           "views": 7214,
           "likes": 63,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 7347,
+          "likes": 65,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -9735,6 +12090,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 132,
+          "likes": 12,
+          "comments": 5
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 138,
           "likes": 12,
           "comments": 5
         }
@@ -9785,6 +12146,12 @@
           "views": 66,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 68,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9833,6 +12200,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9867,6 +12240,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 98,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 100,
           "likes": 0,
           "comments": 1
         }
@@ -9917,6 +12296,12 @@
           "views": 61,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 61,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -9947,6 +12332,10 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1190
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1195
         }
       ],
       "releaseDateVerified": false,
@@ -9995,6 +12384,12 @@
           "views": 43,
           "likes": 0,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 45,
+          "likes": 0,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -10029,6 +12424,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 85,
+          "likes": 2,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 86,
           "likes": 2,
           "comments": 1
         }
@@ -10076,6 +12477,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -10127,6 +12534,12 @@
           "views": 41,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 46,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -10175,6 +12588,12 @@
           "views": 82,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 83,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10209,6 +12628,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 71,
+          "likes": 5,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 75,
           "likes": 5,
           "comments": 1
         }
@@ -10259,6 +12684,12 @@
           "views": 109,
           "likes": 9,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 116,
+          "likes": 10,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10304,6 +12735,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 134,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 134,
           "likes": 3,
           "comments": 0
@@ -10355,6 +12792,12 @@
           "views": 53,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 65,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10388,6 +12831,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -10440,6 +12889,12 @@
           "views": 95,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 96,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10473,6 +12928,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 6,
           "likes": 0,
           "comments": 0
@@ -10524,6 +12985,12 @@
           "views": 211,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 217,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10572,6 +13039,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10608,6 +13081,12 @@
           "views": 75,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 78,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10641,6 +13120,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 71,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 71,
           "likes": 1,
           "comments": 0
@@ -10692,6 +13177,12 @@
           "views": 35,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 35,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10740,6 +13231,12 @@
           "views": 77,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 77,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10773,6 +13270,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1059,
+          "likes": 22,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1059,
           "likes": 22,
           "comments": 1
@@ -10824,6 +13327,12 @@
           "views": 14,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 14,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -10869,6 +13378,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 51,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 51,
           "likes": 1,
           "comments": 0
@@ -10920,6 +13435,12 @@
           "views": 1243,
           "likes": 13,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1258,
+          "likes": 14,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10954,6 +13475,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 27,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 30,
           "likes": 1,
           "comments": 0
         }
@@ -11001,6 +13528,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 111,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 111,
           "likes": 3,
           "comments": 0
@@ -11052,6 +13585,12 @@
           "views": 85,
           "likes": 2,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 86,
+          "likes": 2,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -11098,6 +13637,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 133,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 134,
           "likes": 0,
           "comments": 1
         }
@@ -11148,6 +13693,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11193,6 +13744,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 8,
           "likes": 0,
           "comments": 1
@@ -11245,6 +13802,12 @@
           "views": 545,
           "likes": 10,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 571,
+          "likes": 11,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -11278,6 +13841,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 34,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 34,
           "likes": 1,
           "comments": 0
@@ -11329,6 +13898,12 @@
           "views": 597,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 608,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11374,6 +13949,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 82,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 82,
           "likes": 1,
           "comments": 1
@@ -11426,6 +14007,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11471,6 +14058,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -11523,6 +14116,12 @@
           "views": 263,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 267,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11571,6 +14170,12 @@
           "views": 183,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 185,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11604,6 +14209,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 62,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 62,
           "likes": 2,
           "comments": 0
@@ -11655,6 +14266,12 @@
           "views": 14,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 14,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11689,6 +14306,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 178,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 179,
           "likes": 2,
           "comments": 0
         }
@@ -11739,6 +14362,12 @@
           "views": 170019,
           "likes": 5549,
           "comments": 183
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 175474,
+          "likes": 5636,
+          "comments": 192
         }
       ],
       "releaseDateVerified": false,
@@ -11785,6 +14414,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1226,
+          "likes": 29,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1266,
           "likes": 29,
           "comments": 3
         }
@@ -11835,6 +14470,12 @@
           "views": 155,
           "likes": 22,
           "comments": 8
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 159,
+          "likes": 22,
+          "comments": 8
         }
       ],
       "releaseDateVerified": false,
@@ -11883,6 +14524,12 @@
           "views": 274,
           "likes": 11,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 275,
+          "likes": 11,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11913,6 +14560,36 @@
           "views": 154,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 155,
+          "likes": 7,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "rh7zr5c92hI",
+      "manualSubmission": false,
+      "title": "Darude – Sandstorm (THUMPNOX Version) | Progressive Bass Music",
+      "channel": "DJ K Trash Music Poland",
+      "channelId": "UCF4SM0_2WhNL0J1yoqSYdjw",
+      "publishedAt": "2026-11-28T19:37:18Z",
+      "url": "https://www.youtube.com/watch?v=rh7zr5c92hI",
+      "duration": "PT5M31S",
+      "embeddable": true,
+      "searchQueries": [
+        "progressive house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1148,
+          "likes": 50,
+          "comments": 26
         }
       ],
       "releaseDateVerified": false,
@@ -11959,6 +14636,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 336,
+          "likes": 7,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 339,
           "likes": 7,
           "comments": 0
         }
@@ -12009,6 +14692,12 @@
           "views": 8,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 9,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -12057,6 +14746,12 @@
           "views": 19,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 19,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -12099,6 +14794,11 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 90,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 93,
           "comments": 0
         }
       ],
@@ -12146,6 +14846,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 649,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 681,
           "likes": 6,
           "comments": 0
         }
@@ -12196,6 +14902,12 @@
           "views": 144,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 146,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -12229,6 +14941,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 117,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 117,
           "likes": 1,
           "comments": 0
@@ -12280,6 +14998,12 @@
           "views": 381,
           "likes": 19,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 385,
+          "likes": 19,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -12325,6 +15049,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 109,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 109,
           "likes": 2,
           "comments": 0
@@ -12376,6 +15106,12 @@
           "views": 1059,
           "likes": 23,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1085,
+          "likes": 23,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -12421,6 +15157,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 18,
+          "likes": 3,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 18,
           "likes": 3,
           "comments": 2
@@ -12472,6 +15214,12 @@
           "views": 32,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 33,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -12518,6 +15266,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 147,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 159,
           "likes": 0,
           "comments": 0
         }
@@ -12569,6 +15323,12 @@
           "views": 68,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 70,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -12616,6 +15376,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 22,
+          "likes": 4,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 23,
           "likes": 4,
           "comments": 3
         }
@@ -12666,6 +15432,12 @@
           "views": 421,
           "likes": 17,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 439,
+          "likes": 17,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -12711,6 +15483,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 566,
+          "likes": 11,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 566,
           "likes": 11,
           "comments": 0
@@ -12762,6 +15540,12 @@
           "views": 629,
           "likes": 32,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 637,
+          "likes": 33,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -12809,6 +15593,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1386,
           "likes": 37,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1407,
+          "likes": 39,
           "comments": 3
         }
       ],
@@ -12858,6 +15648,12 @@
           "views": 57,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 58,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -12900,6 +15696,11 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 576,
+          "comments": 20
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 594,
           "comments": 20
         }
       ],
@@ -12949,6 +15750,12 @@
           "views": 134,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 143,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -12994,6 +15801,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -13045,6 +15858,12 @@
           "views": 25,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 25,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13091,6 +15910,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 212,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 215,
           "likes": 3,
           "comments": 0
         }
@@ -13141,6 +15966,12 @@
           "views": 17991,
           "likes": 554,
           "comments": 26
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 18316,
+          "likes": 559,
+          "comments": 26
         }
       ],
       "releaseDateVerified": false,
@@ -13186,6 +16017,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -13237,6 +16074,12 @@
           "views": 29,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 29,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13285,6 +16128,12 @@
           "views": 76,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 78,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13320,6 +16169,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 2122,
           "likes": 54,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2242,
+          "likes": 55,
           "comments": 1
         }
       ],
@@ -13370,6 +16225,36 @@
           "views": 57,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 57,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "G85tyIQ52DM",
+      "manualSubmission": false,
+      "title": "TANÉ — Behind The Smile | Melodic Progressive House & Deep Vocal Mix",
+      "channel": "TANÉ",
+      "channelId": "UC38SHzv4_tocd2DuG1DDmmg",
+      "publishedAt": "2026-11-28T13:15:03Z",
+      "url": "https://www.youtube.com/watch?v=G85tyIQ52DM",
+      "duration": "PT14M43S",
+      "embeddable": true,
+      "searchQueries": [
+        "progressive house new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 27,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13417,6 +16302,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 455,
           "likes": 13,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 458,
+          "likes": 14,
           "comments": 3
         }
       ],
@@ -13466,6 +16357,12 @@
           "views": 60,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 62,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -13512,6 +16409,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 31,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 31,
           "likes": 0,
           "comments": 0
@@ -13564,6 +16467,12 @@
           "views": 39,
           "likes": 5,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 39,
+          "likes": 5,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -13610,6 +16519,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 671,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 671,
           "likes": 6,
           "comments": 0
@@ -13661,6 +16576,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13694,6 +16615,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -13731,6 +16658,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 501,
+          "likes": 10,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 515,
           "likes": 10,
           "comments": 0
         }
@@ -13778,6 +16711,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 22,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 22,
           "likes": 0,
           "comments": 0
@@ -13829,6 +16768,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13875,6 +16820,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 145,
+          "likes": 9,
+          "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 148,
           "likes": 9,
           "comments": 4
         }
@@ -13925,6 +16876,12 @@
           "views": 63,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 68,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -13970,6 +16927,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 6,
           "likes": 0,
           "comments": 0
@@ -14021,6 +16984,12 @@
           "views": 86,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 96,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14069,6 +17038,12 @@
           "views": 79,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 79,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14102,6 +17077,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -14139,6 +17120,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1073,
+          "likes": 19,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1070,
           "likes": 19,
           "comments": 0
         }
@@ -14189,6 +17176,12 @@
           "views": 89,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 89,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14223,6 +17216,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 985,
+          "likes": 13,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 987,
           "likes": 13,
           "comments": 0
         }
@@ -14273,6 +17272,12 @@
           "views": 118,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 120,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -14319,6 +17324,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 183,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 185,
           "likes": 3,
           "comments": 0
         }
@@ -14369,6 +17380,12 @@
           "views": 16,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14403,6 +17420,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 241,
+          "likes": 14,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 244,
           "likes": 14,
           "comments": 0
         }
@@ -14453,6 +17476,12 @@
           "views": 33,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 36,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14498,6 +17527,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 21,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 21,
           "likes": 1,
           "comments": 0
@@ -14549,6 +17584,12 @@
           "views": 308,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 308,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14597,6 +17638,12 @@
           "views": 474,
           "likes": 23,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 480,
+          "likes": 24,
+          "comments": 9
         }
       ],
       "releaseDateVerified": false,
@@ -14642,6 +17689,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 468,
+          "likes": 10,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 468,
           "likes": 10,
           "comments": 1
@@ -14693,6 +17746,12 @@
           "views": 119,
           "likes": 6,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 119,
+          "likes": 6,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -14738,6 +17797,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 88,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 88,
           "likes": 0,
           "comments": 0
@@ -14789,6 +17854,12 @@
           "views": 132,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 133,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14837,6 +17908,12 @@
           "views": 121,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 121,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14873,6 +17950,12 @@
           "views": 902,
           "likes": 36,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 927,
+          "likes": 37,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14906,6 +17989,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 97,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 97,
           "likes": 0,
           "comments": 0
@@ -14945,6 +18034,12 @@
           "views": 343,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 343,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -14981,6 +18076,12 @@
           "views": 546,
           "likes": 30,
           "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 550,
+          "likes": 30,
+          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -15008,6 +18109,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1,
           "likes": 1,
           "comments": 0
@@ -15060,6 +18167,12 @@
           "views": 27,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 27,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -15105,6 +18218,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 211,
+          "likes": 10,
+          "comments": 5
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 211,
           "likes": 10,
           "comments": 5
@@ -15156,6 +18275,12 @@
           "views": 49,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 49,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -15204,6 +18329,12 @@
           "views": 42,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 42,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -15237,6 +18368,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -15288,6 +18425,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -15336,6 +18479,12 @@
           "views": 5,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 5,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -15377,6 +18526,11 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 32,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 32,
           "comments": 0
         }
@@ -15427,6 +18581,12 @@
           "views": 197,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 203,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -15472,6 +18632,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 16,
           "likes": 1,
           "comments": 0
@@ -15523,6 +18689,12 @@
           "views": 47,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 47,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -15569,6 +18741,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 72,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 73,
           "likes": 1,
           "comments": 0
         }
@@ -15620,6 +18798,12 @@
           "views": 37,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 37,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -15665,6 +18849,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 21,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 21,
           "likes": 0,
           "comments": 0
@@ -15716,6 +18906,12 @@
           "views": 574,
           "likes": 25,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 583,
+          "likes": 25,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -15761,6 +18957,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 10,
           "likes": 0,
           "comments": 0
@@ -15812,6 +19014,12 @@
           "views": 128,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 128,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -15857,6 +19065,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 24,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 24,
           "likes": 0,
           "comments": 0
@@ -15908,6 +19122,12 @@
           "views": 876,
           "likes": 33,
           "comments": 15
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 939,
+          "likes": 33,
+          "comments": 15
         }
       ],
       "releaseDateVerified": false,
@@ -15956,6 +19176,12 @@
           "views": 178,
           "likes": 7,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 180,
+          "likes": 7,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -15989,6 +19215,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 38,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 38,
           "likes": 1,
           "comments": 0
@@ -16042,6 +19274,12 @@
           "views": 66,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 66,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16087,6 +19325,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 197,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 197,
           "likes": 0,
           "comments": 0
@@ -16139,6 +19383,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16184,6 +19434,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 12,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 12,
           "likes": 1,
           "comments": 0
@@ -16235,6 +19491,12 @@
           "views": 430,
           "likes": 17,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 432,
+          "likes": 17,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16283,6 +19545,12 @@
           "views": 20,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 20,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16317,6 +19585,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 584,
+          "likes": 23,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 586,
           "likes": 23,
           "comments": 3
         }
@@ -16364,6 +19638,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 172,
+          "likes": 8,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 172,
           "likes": 8,
           "comments": 1
@@ -16415,6 +19695,12 @@
           "views": 21,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 21,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16463,6 +19749,12 @@
           "views": 82,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 84,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16494,6 +19786,11 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 11,
+          "likes": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 11,
           "likes": 2
         }
@@ -16544,6 +19841,12 @@
           "views": 630,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 630,
+          "likes": 8,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -16577,6 +19880,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 77,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 77,
           "likes": 2,
           "comments": 0
@@ -16616,6 +19925,12 @@
           "views": 115,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 115,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16649,6 +19964,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 448,
+          "likes": 7,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 448,
           "likes": 7,
           "comments": 0
@@ -16700,6 +20021,12 @@
           "views": 10,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16743,6 +20070,11 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 2177,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2207,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -16773,6 +20105,10 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 2551
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2552
         }
       ],
       "releaseDateVerified": false,
@@ -16806,6 +20142,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 107,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 107,
           "likes": 3,
           "comments": 1
@@ -16857,6 +20199,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16905,6 +20253,12 @@
           "views": 0,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -16950,6 +20304,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 4,
           "comments": 0
@@ -17002,6 +20362,12 @@
           "views": 93,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 93,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -17038,6 +20404,12 @@
           "views": 4,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -17071,6 +20443,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 13,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 13,
           "likes": 0,
           "comments": 1
@@ -17110,6 +20488,12 @@
           "views": 112,
           "likes": 8,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 113,
+          "likes": 8,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -17144,6 +20528,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 379,
+          "likes": 9,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 380,
           "likes": 9,
           "comments": 1
         }
@@ -17191,6 +20581,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 125,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 125,
           "likes": 1,
           "comments": 0
@@ -17242,6 +20638,12 @@
           "views": 149,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 150,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -17276,6 +20678,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 68,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 69,
           "likes": 4,
           "comments": 0
         }
@@ -17326,6 +20734,12 @@
           "views": 61,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 61,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -17360,6 +20774,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 128,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 129,
           "likes": 6,
           "comments": 0
         }
@@ -17398,6 +20818,12 @@
           "views": 194,
           "likes": 12,
           "comments": 8
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 199,
+          "likes": 12,
+          "comments": 8
         }
       ],
       "releaseDateVerified": false,
@@ -17431,6 +20857,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 114,
+          "likes": 5,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 114,
           "likes": 5,
           "comments": 2
@@ -17468,6 +20900,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 790,
+          "likes": 17,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 806,
           "likes": 17,
           "comments": 1
         }
@@ -17516,6 +20954,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 450,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 455,
           "likes": 6,
           "comments": 0
         }
@@ -17567,6 +21011,12 @@
           "views": 69,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 71,
+          "likes": 1,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -17600,6 +21050,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 173,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 173,
           "likes": 1,
           "comments": 0
@@ -17651,6 +21107,12 @@
           "views": 324,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 325,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -17687,6 +21149,12 @@
           "views": 798,
           "likes": 17,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 807,
+          "likes": 17,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -17709,6 +21177,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 66,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 68,
           "likes": 3,
           "comments": 0
         }
@@ -17745,6 +21219,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 1070,
+          "likes": 30,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1071,
           "likes": 30,
           "comments": 1
         }
@@ -17795,6 +21275,12 @@
           "views": 103,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 104,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -17828,6 +21314,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -17879,6 +21371,12 @@
           "views": 58,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 58,
+          "likes": 2,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -17912,6 +21410,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 39,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 39,
           "likes": 3,
           "comments": 0
@@ -17951,6 +21455,12 @@
           "views": 1061,
           "likes": 26,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1072,
+          "likes": 26,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -17986,6 +21496,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 8496,
           "likes": 149,
+          "comments": 11
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 8611,
+          "likes": 151,
           "comments": 11
         }
       ],
@@ -18023,6 +21539,12 @@
           "views": 464,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 464,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -18054,6 +21576,11 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 841,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 841,
           "comments": 0
         }
@@ -18092,6 +21619,12 @@
           "views": 637,
           "likes": 23,
           "comments": 8
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 640,
+          "likes": 23,
+          "comments": 8
         }
       ],
       "releaseDateVerified": false,
@@ -18127,6 +21660,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 858,
           "likes": 34,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 870,
+          "likes": 35,
           "comments": 2
         }
       ],
@@ -18164,6 +21703,12 @@
           "views": 8275,
           "likes": 282,
           "comments": 44
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 8505,
+          "likes": 288,
+          "comments": 45
         }
       ],
       "releaseDateVerified": false,
@@ -18197,6 +21742,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 139,
+          "likes": 6,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 139,
           "likes": 6,
           "comments": 1
@@ -18236,6 +21787,12 @@
           "views": 6,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 6,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -18269,6 +21826,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 44,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 44,
           "likes": 1,
           "comments": 1
@@ -18320,6 +21883,12 @@
           "views": 367,
           "likes": 19,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 370,
+          "likes": 20,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -18368,6 +21937,12 @@
           "views": 114,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 114,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -18396,6 +21971,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 911,
+          "likes": 10,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 920,
           "likes": 10,
           "comments": 0
         }
@@ -18434,6 +22015,12 @@
           "views": 63,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 63,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -18462,6 +22049,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 69,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 70,
           "likes": 1,
           "comments": 0
         }
@@ -18497,6 +22090,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 81,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 81,
           "likes": 0,
           "comments": 0
@@ -18536,6 +22135,12 @@
           "views": 250,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 255,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -18572,6 +22177,12 @@
           "views": 897,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 910,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -18605,6 +22216,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 143,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 143,
           "likes": 2,
           "comments": 0
@@ -18644,6 +22261,12 @@
           "views": 3930,
           "likes": 80,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 3980,
+          "likes": 80,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -18679,6 +22302,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 2387,
           "likes": 53,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2401,
+          "likes": 54,
           "comments": 1
         }
       ],
@@ -18716,6 +22345,12 @@
           "views": 1326,
           "likes": 38,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1332,
+          "likes": 38,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -18749,6 +22384,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 134,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 134,
           "likes": 0,
           "comments": 0
@@ -18788,6 +22429,12 @@
           "views": 2783,
           "likes": 64,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 2876,
+          "likes": 67,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -18822,6 +22469,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 404,
+          "likes": 14,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 406,
           "likes": 14,
           "comments": 0
         }
@@ -18860,6 +22513,12 @@
           "views": 6014,
           "likes": 164,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 6878,
+          "likes": 182,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -18896,6 +22555,12 @@
           "views": 1018,
           "likes": 18,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 1019,
+          "likes": 18,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -18929,6 +22594,12 @@
         },
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
+          "views": 1140,
+          "likes": 21,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
           "views": 1140,
           "likes": 21,
           "comments": 0
@@ -18968,6 +22639,12 @@
           "views": 473,
           "likes": 21,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 476,
+          "likes": 21,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -19005,6 +22682,12 @@
           "views": 141,
           "likes": 7,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 142,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -19039,6 +22722,12 @@
         {
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 271,
+          "likes": 5,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 273,
           "likes": 5,
           "comments": 1
         }
@@ -19081,6 +22770,12 @@
           "views": 120376,
           "likes": 2741,
           "comments": 102
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 120708,
+          "likes": 2743,
+          "comments": 102
         }
       ],
       "releaseDateVerified": false,
@@ -19114,6 +22809,12 @@
           "measuredAt": "2026-11-30T22:24:16.001119+00:00",
           "views": 522218,
           "likes": 8297,
+          "comments": 177
+        },
+        {
+          "measuredAt": "2026-12-01T02:18:14.647863+00:00",
+          "views": 523314,
+          "likes": 8310,
           "comments": 177
         }
       ],
