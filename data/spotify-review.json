@@ -116,6 +116,28 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
+    "title": "Someone I Can't Forget",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/4gL2GLOwMCbqBTG6ZMoSmW",
+    "album_id": "4gL2GLOwMCbqBTG6ZMoSmW",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273528fbf722ddb0788de2cac1c",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "2ww6dU2QGZ4ZYW5LFrHy8B",
+        "title": "Someone I Can't Forget",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/2ww6dU2QGZ4ZYW5LFrHy8B",
+        "duration_ms": 232720
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
     "title": "Still Can't Forget You",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
