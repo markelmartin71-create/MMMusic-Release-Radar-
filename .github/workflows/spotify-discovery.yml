@@ -7,7 +7,7 @@ on:
     paths:
       - '.github/workflows/spotify-discovery.yml'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: spotify-discovery
   cancel-in-progress: false
@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - name: Discover recent releases for review
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
@@ -63,6 +64,19 @@ jobs:
                   time.sleep(0.5)
           print('Review candidates:',len(candidates))
           PY
+      - name: Persist discovery queue
+        run: |
+          test -s spotify-review.json
+          mkdir -p data
+          cp spotify-review.json data/spotify-review.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/spotify-review.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh Spotify discovery queue'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - name: Save review candidates
         if: always()
         uses: actions/upload-artifact@v4
