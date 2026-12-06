@@ -1,0 +1,37 @@
+name: Spotify API connection test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/spotify-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Spotify authentication and search
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: |
+          python - <<'PY'
+          import os, urllib.request, urllib.parse, urllib.error, json, base64
+          cid = os.environ.get('SPOTIFY_CLIENT_ID')
+          secret = os.environ.get('SPOTIFY_CLIENT_SECRET')
+          if not cid or not secret:
+              raise SystemExit('Missing Spotify credentials')
+          auth = base64.b64encode((cid+':'+secret).encode()).decode()
+          try:
+              req = urllib.request.Request('https://accounts.spotify.com/api/token', data=b'grant_type=client_credentials', headers={'Authorization':'Basic '+auth,'Content-Type':'application/x-www-form-urlencoded'})
+              with urllib.request.urlopen(req, timeout=30) as res:
+                  token = json.load(res)['access_token']
+              print('Spotify authentication successful')
+              q = urllib.parse.urlencode({'q':'artist:Anyma','type':'track','limit':5,'market':'CZ'})
+              req = urllib.request.Request('https://api.spotify.com/v1/search?'+q, headers={'Authorization':'Bearer '+token})
+              with urllib.request.urlopen(req, timeout=30) as res:
+                  data = json.load(res)
+              print('Spotify search successful; results:',len(data['tracks']['items']))
+          except urllib.error.HTTPError as e:
+              raise SystemExit('Spotify HTTP status: '+str(e.code)) from None
+          PY
