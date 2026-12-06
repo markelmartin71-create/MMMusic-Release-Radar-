@@ -1,0 +1,55 @@
+name: Spotify release discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 6,18 * * *'
+  push:
+    paths:
+      - '.github/workflows/spotify-discovery.yml'
+permissions:
+  contents: read
+concurrency:
+  group: spotify-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Discover recent releases for review
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: |
+          python - <<'PY'
+          import os,json,base64,urllib.request,urllib.parse,urllib.error,time
+          from datetime import datetime,timezone,timedelta
+          auth=base64.b64encode((os.environ['SPOTIFY_CLIENT_ID']+':'+os.environ['SPOTIFY_CLIENT_SECRET']).encode()).decode()
+          req=urllib.request.Request('https://accounts.spotify.com/api/token',data=b'grant_type=client_credentials',headers={'Authorization':'Basic '+auth,'Content-Type':'application/x-www-form-urlencoded'})
+          with urllib.request.urlopen(req,timeout=20) as r: token=json.load(r)['access_token']
+          now=datetime.now(timezone.utc)
+          cutoff=(now-timedelta(days=7)).date().isoformat()
+          groups={'electronic':['Anyma','Boris Brejcha','Carl Cox','UMEK','Black Coffee','Solomun','ARTBAT','Adam Beyer','Charlotte de Witte','Amelie Lens','Guy J','Hernan Cattaneo'],'hiphop':['Separ','Rytmus','Hasan','Majself','Viktor Sheen','Central Cee','Headie One','Dave','Skepta','Little Simz'],'mix':['Black Coffee','Carl Cox','Boris Brejcha','Anyma','UMEK']}
+          seen=set()
+          for group,artists in groups.items():
+              print('GROUP',group)
+              for artist in artists:
+                  q=urllib.parse.urlencode({'q':'artist:"'+artist+'" year:'+str(now.year),'type':'album','limit':10,'market':'CZ'})
+                  req=urllib.request.Request('https://api.spotify.com/v1/search?'+q,headers={'Authorization':'Bearer '+token})
+                  try:
+                      with urllib.request.urlopen(req,timeout=20) as r: items=json.load(r)['albums']['items']
+                  except urllib.error.HTTPError as e:
+                      if e.code==429:
+                          print('Rate limit reached; stopping safely')
+                          raise SystemExit(0)
+                      print('Search HTTP',e.code,artist)
+                      continue
+                  for a in items:
+                      if a.get('release_date_precision')!='day' or not cutoff<=a.get('release_date','')<=now.date().isoformat(): continue
+                      if not any(x['name'].casefold()==artist.casefold() for x in a['artists']): continue
+                      if (group,a['id']) in seen: continue
+                      seen.add((group,a['id']))
+                      print(json.dumps({'group':group,'artist':artist,'title':a['name'],'date':a['release_date'],'url':a['external_urls']['spotify']},ensure_ascii=False))
+                  time.sleep(0.5)
+          print('Review candidates:',len(seen))
+          PY
