@@ -56,7 +56,7 @@ jobs:
                       if (group,a['id']) in seen: continue
                       seen.add((group,a['id']))
                       if group=='mix' and not any(word in a['name'].casefold() for word in ('dj mix','mixed by','live set','megamix','continuous mix')): continue
-                      candidate={'group':group,'artist':artist,'title':a['name'],'date':a['release_date'],'url':a['external_urls']['spotify'],'album_id':a['id'],'review_required':True}
+                      candidate={'group':group,'artist':artist,'title':a['name'],'date':a['release_date'],'url':a['external_urls']['spotify'],'album_id':a['id'],'thumbnail':next((img['url'] for img in a.get('images',[]) if img.get('url')),''),'review_required':True}
                       candidates.append(candidate)
                       save()
                       print(json.dumps(candidate,ensure_ascii=False))
