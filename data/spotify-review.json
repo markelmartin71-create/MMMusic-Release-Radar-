@@ -7,7 +7,82 @@
     "url": "https://open.spotify.com/album/04fU6KFLR3mePJnJuX9oUH",
     "album_id": "04fU6KFLR3mePJnJuX9oUH",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c77005bb37939ac8679237ae",
-    "review_required": true
+    "review_required": true,
+    "artist_ids": [
+      "6caPJFLv1wesmM7gwK1ACy"
+    ],
+    "tracks": [
+      {
+        "id": "3oGAI0AXN40PPcPQ69U9bc",
+        "title": "Flip-Flop",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/3oGAI0AXN40PPcPQ69U9bc",
+        "duration_ms": 424320
+      },
+      {
+        "id": "2UV90tZx7jbPnhPHWwl3tu",
+        "title": "Dragons",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/2UV90tZx7jbPnhPHWwl3tu",
+        "duration_ms": 385920
+      },
+      {
+        "id": "6jGNM9TFnAixEYrmBXguVh",
+        "title": "Obsidian",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/6jGNM9TFnAixEYrmBXguVh",
+        "duration_ms": 401280
+      },
+      {
+        "id": "2KgQUMRCiZajbbBsZCRZFT",
+        "title": "Seraphis",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/2KgQUMRCiZajbbBsZCRZFT",
+        "duration_ms": 447360
+      },
+      {
+        "id": "6TBqbKnU8oJUMiZBtkG1Hk",
+        "title": "The Hidden Path",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/6TBqbKnU8oJUMiZBtkG1Hk",
+        "duration_ms": 414720
+      },
+      {
+        "id": "15HanQSzU9RXY3edgpvTy7",
+        "title": "Alright",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/15HanQSzU9RXY3edgpvTy7",
+        "duration_ms": 397440
+      },
+      {
+        "id": "014ryLbFy3e9P2MJ4hXX4w",
+        "title": "Night & Day",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/014ryLbFy3e9P2MJ4hXX4w",
+        "duration_ms": 401280
+      },
+      {
+        "id": "1gIcqOPEgWzneHtF9Vb6KC",
+        "title": "June",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/1gIcqOPEgWzneHtF9Vb6KC",
+        "duration_ms": 495360
+      },
+      {
+        "id": "2hKvfuuAeXhXyHEkA3TlUZ",
+        "title": "Yellow Star",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/2hKvfuuAeXhXyHEkA3TlUZ",
+        "duration_ms": 495360
+      },
+      {
+        "id": "51uOR40f7MKNdC8si10rXa",
+        "title": "Luminous Drift",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/51uOR40f7MKNdC8si10rXa",
+        "duration_ms": 401280
+      }
+    ]
   },
   {
     "group": "electronic",
@@ -17,7 +92,48 @@
     "url": "https://open.spotify.com/album/4m8FVOMDtkEDVaMCYQqUqw",
     "album_id": "4m8FVOMDtkEDVaMCYQqUqw",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b2732ef97d2b9ba1fa533c6fbfae",
-    "review_required": true
+    "review_required": true,
+    "artist_ids": [
+      "5Hini2nQyoglzpdKe41cZt"
+    ],
+    "tracks": [
+      {
+        "id": "4r2tn2pP4UfiltRt0LprAC",
+        "title": "Gatex - Deas Remix",
+        "artist": "UMEK, Deas",
+        "url": "https://open.spotify.com/track/4r2tn2pP4UfiltRt0LprAC",
+        "duration_ms": 349411
+      },
+      {
+        "id": "3Ix2ncQ6wFp04iia9thYFF",
+        "title": "Gatex - Hertz Remix",
+        "artist": "UMEK, Hertz",
+        "url": "https://open.spotify.com/track/3Ix2ncQ6wFp04iia9thYFF",
+        "duration_ms": 358285
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "Someone I Can't Forget",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/4gL2GLOwMCbqBTG6ZMoSmW",
+    "album_id": "4gL2GLOwMCbqBTG6ZMoSmW",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273528fbf722ddb0788de2cac1c",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "2ww6dU2QGZ4ZYW5LFrHy8B",
+        "title": "Someone I Can't Forget",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/2ww6dU2QGZ4ZYW5LFrHy8B",
+        "duration_ms": 232720
+      }
+    ]
   },
   {
     "group": "electronic",
@@ -27,7 +143,19 @@
     "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
     "album_id": "2HFq0KcbpkyylN6ceH6aH5",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f33fa63bcbc3f97543015f58",
-    "review_required": true
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "1y1DcEeoMiWfoPCY7r0sY8",
+        "title": "Still Can't Forget You",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/1y1DcEeoMiWfoPCY7r0sY8",
+        "duration_ms": 177400
+      }
+    ]
   },
   {
     "group": "hiphop",
@@ -37,7 +165,96 @@
     "url": "https://open.spotify.com/album/1WXHZEFf9G0xbp8IZuIXsN",
     "album_id": "1WXHZEFf9G0xbp8IZuIXsN",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b27307a78b65ebe97b1ad58fe46b",
-    "review_required": true
+    "review_required": true,
+    "artist_ids": [
+      "2AHugDX8XYbm2SNxbvptQW"
+    ],
+    "tracks": [
+      {
+        "id": "3ynclKpdZzmV68BiqNK5OD",
+        "title": "Tma & Světlo",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/3ynclKpdZzmV68BiqNK5OD",
+        "duration_ms": 142545
+      },
+      {
+        "id": "3Z5TJdz7LEzKDwv1Ea9KXs",
+        "title": "Záplaty",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/3Z5TJdz7LEzKDwv1Ea9KXs",
+        "duration_ms": 170880
+      },
+      {
+        "id": "3PNuXaPBa0SGYAKiU3lZaL",
+        "title": "Praha/Paříž",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/3PNuXaPBa0SGYAKiU3lZaL",
+        "duration_ms": 143636
+      },
+      {
+        "id": "67T5k130sfHwJRF9qSrhkT",
+        "title": "Výjimečný",
+        "artist": "Hasan, WEN",
+        "url": "https://open.spotify.com/track/67T5k130sfHwJRF9qSrhkT",
+        "duration_ms": 171428
+      },
+      {
+        "id": "6zhluvkgouPUtmjkRrGhxD",
+        "title": "Hello",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/6zhluvkgouPUtmjkRrGhxD",
+        "duration_ms": 136615
+      },
+      {
+        "id": "32CmC81ei6wWmdSmHixVih",
+        "title": "Nepodstatný",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/32CmC81ei6wWmdSmHixVih",
+        "duration_ms": 131707
+      },
+      {
+        "id": "10bmnGfDEwr4QeYOXaWQ6M",
+        "title": "Dlouho",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/10bmnGfDEwr4QeYOXaWQ6M",
+        "duration_ms": 148767
+      },
+      {
+        "id": "0elQyNBeP08SISwgCBDyKC",
+        "title": "Zrychlit",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/0elQyNBeP08SISwgCBDyKC",
+        "duration_ms": 128000
+      },
+      {
+        "id": "4UNWWKcoK5V7ZfdniPiNr5",
+        "title": "Pobřeží",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/4UNWWKcoK5V7ZfdniPiNr5",
+        "duration_ms": 135000
+      },
+      {
+        "id": "7m1GjmqICAaJnU8e0WQSfX",
+        "title": "Time zone",
+        "artist": "Hasan, 13Many",
+        "url": "https://open.spotify.com/track/7m1GjmqICAaJnU8e0WQSfX",
+        "duration_ms": 173333
+      },
+      {
+        "id": "3R58gZ60hzTSh4tvGKliJv",
+        "title": "No love song",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/3R58gZ60hzTSh4tvGKliJv",
+        "duration_ms": 228705
+      },
+      {
+        "id": "14DIWetcOkx1sHmAaFmw75",
+        "title": "Relaps?",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/14DIWetcOkx1sHmAaFmw75",
+        "duration_ms": 168000
+      }
+    ]
   },
   {
     "group": "hiphop",
@@ -47,7 +264,19 @@
     "url": "https://open.spotify.com/album/5FCRYZfWiosD9NzgW7EnuY",
     "album_id": "5FCRYZfWiosD9NzgW7EnuY",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b27349833aab27a4cd5d2504f87c",
-    "review_required": true
+    "review_required": true,
+    "artist_ids": [
+      "2AHugDX8XYbm2SNxbvptQW"
+    ],
+    "tracks": [
+      {
+        "id": "1CBG6mE1QoqZYxG3bSQXDj",
+        "title": "Tma & Světlo",
+        "artist": "Hasan",
+        "url": "https://open.spotify.com/track/1CBG6mE1QoqZYxG3bSQXDj",
+        "duration_ms": 142545
+      }
+    ]
   },
   {
     "group": "hiphop",
@@ -57,6 +286,60 @@
     "url": "https://open.spotify.com/album/6Ubk8lLdIvBYFP6mBEazuS",
     "album_id": "6Ubk8lLdIvBYFP6mBEazuS",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b273884779c3b22f5a7d1d26dc0a",
-    "review_required": true
+    "review_required": true,
+    "artist_ids": [
+      "4uGlaZn0LSybHkHFEKBOV2"
+    ],
+    "tracks": [
+      {
+        "id": "3MO7ifdh0Rur9m0X8sv0PS",
+        "title": "Popcorn",
+        "artist": "Majself, Fillipian",
+        "url": "https://open.spotify.com/track/3MO7ifdh0Rur9m0X8sv0PS",
+        "duration_ms": 197560
+      },
+      {
+        "id": "2YrLof148vTueyokdGxiCk",
+        "title": "Tlieskaj",
+        "artist": "Majself",
+        "url": "https://open.spotify.com/track/2YrLof148vTueyokdGxiCk",
+        "duration_ms": 155760
+      },
+      {
+        "id": "4cxdtEWzIUKW3dW1wLDFCI",
+        "title": "Zelený čaj",
+        "artist": "Majself",
+        "url": "https://open.spotify.com/track/4cxdtEWzIUKW3dW1wLDFCI",
+        "duration_ms": 183599
+      },
+      {
+        "id": "1AG3m3QVvQmDkOSWLkJUW5",
+        "title": "Míny",
+        "artist": "Majself, Fillipian",
+        "url": "https://open.spotify.com/track/1AG3m3QVvQmDkOSWLkJUW5",
+        "duration_ms": 198400
+      },
+      {
+        "id": "3kjTVABX5Jm5ddOIaFL5Uk",
+        "title": "Góly",
+        "artist": "Majself",
+        "url": "https://open.spotify.com/track/3kjTVABX5Jm5ddOIaFL5Uk",
+        "duration_ms": 144761
+      },
+      {
+        "id": "7IXaDPNNdLII2IjzDgwXNv",
+        "title": "Kus zo mňa",
+        "artist": "Majself",
+        "url": "https://open.spotify.com/track/7IXaDPNNdLII2IjzDgwXNv",
+        "duration_ms": 202931
+      },
+      {
+        "id": "0qOT7FdvO6Tl9BynPt29hW",
+        "title": "Nalej",
+        "artist": "Majself, Fillipian",
+        "url": "https://open.spotify.com/track/0qOT7FdvO6Tl9BynPt29hW",
+        "duration_ms": 137076
+      }
+    ]
   }
 ]
