@@ -31,6 +31,11 @@ jobs:
           cutoff=(now-timedelta(days=7)).date().isoformat()
           groups={'electronic':['Anyma','Boris Brejcha','Carl Cox','UMEK','Black Coffee','Solomun','ARTBAT','Adam Beyer','Charlotte de Witte','Amelie Lens','Guy J','Hernan Cattaneo'],'hiphop':['Separ','Rytmus','Hasan','Majself','Viktor Sheen','Central Cee','Headie One','Dave','Skepta','Little Simz'],'mix':['Black Coffee','Carl Cox','Boris Brejcha','Anyma','UMEK']}
           seen=set()
+          candidates=[]
+          def save():
+              with open('spotify-review.json','w',encoding='utf-8') as out:
+                  json.dump(candidates,out,ensure_ascii=False,indent=2)
+          save()
           for group,artists in groups.items():
               print('GROUP',group)
               for artist in artists:
@@ -41,6 +46,7 @@ jobs:
                   except urllib.error.HTTPError as e:
                       if e.code==429:
                           print('Rate limit reached; stopping safely')
+                          save()
                           raise SystemExit(0)
                       print('Search HTTP',e.code,artist)
                       continue
@@ -49,7 +55,19 @@ jobs:
                       if not any(x['name'].casefold()==artist.casefold() for x in a['artists']): continue
                       if (group,a['id']) in seen: continue
                       seen.add((group,a['id']))
-                      print(json.dumps({'group':group,'artist':artist,'title':a['name'],'date':a['release_date'],'url':a['external_urls']['spotify']},ensure_ascii=False))
+                      if group=='mix' and not any(word in a['name'].casefold() for word in ('dj mix','mixed by','live set','megamix','continuous mix')): continue
+                      candidate={'group':group,'artist':artist,'title':a['name'],'date':a['release_date'],'url':a['external_urls']['spotify'],'album_id':a['id'],'review_required':True}
+                      candidates.append(candidate)
+                      save()
+                      print(json.dumps(candidate,ensure_ascii=False))
                   time.sleep(0.5)
-          print('Review candidates:',len(seen))
+          print('Review candidates:',len(candidates))
           PY
+      - name: Save review candidates
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: spotify-review
+          path: spotify-review.json
+          retention-days: 7
+          if-no-files-found: warn
