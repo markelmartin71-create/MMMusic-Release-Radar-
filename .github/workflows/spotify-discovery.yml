@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - '.github/workflows/spotify-discovery.yml'
+      - 'data/spotify-approved.json'
 permissions:
   contents: write
 concurrency:
@@ -82,6 +83,32 @@ jobs:
                   time.sleep(0.5)
           print('Review candidates:',len(candidates))
           PY
+      - name: Publish approved Spotify releases
+        run: |
+          python - <<'PY'
+          import json,re,pathlib
+          from datetime import date,timedelta
+          path=pathlib.Path('data/spotify-published.json')
+          approved=pathlib.Path('data/spotify-approved.json')
+          rules=json.loads(approved.read_text()) if approved.exists() else {}
+          rows=json.loads(path.read_text()) if path.exists() else []
+          seen={x['url'] for x in rows}
+          for a in json.loads(pathlib.Path('spotify-review.json').read_text()):
+              rule=rules.get(a['album_id'])
+              if not rule or rule.get('artist_id') not in a.get('artist_ids',[]) or rule.get('group')!=a['group']: continue
+              if not (date.today()-timedelta(days=7)<=date.fromisoformat(a['date'])<=date.today()): continue
+              if re.search(r'\b(ai.generated|suno|udio|artificial intelligence)\b',a['title'],re.I): continue
+              items=[dict(id=a['album_id'],title=a['title'],artist=a['artist'],url=a['url'])] if a['group']=='mix' else a.get('tracks',[])
+              for t in items:
+                  if t['id'] not in rule.get('approved_ids',[]): continue
+                  kind='album' if a['group']=='mix' else 'track'
+                  if not re.fullmatch(r'https://open\.spotify\.com/'+kind+r'/[A-Za-z0-9]{22}',t['url']) or t['url'] in seen: continue
+                  if re.search(r'\b(ai.generated|suno|udio|artificial intelligence)\b',t['title'],re.I): continue
+                  rows.append(dict(t,group=a['group'],verified=True,published=a['date'],thumbnail=a.get('thumbnail',''),genre=rule.get('genre',''),categories=rule.get('categories',[])))
+                  seen.add(t['url'])
+          path.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          print('Published catalog:',len(rows))
+          PY
       - name: Persist discovery queue
         run: |
           test -s spotify-review.json
@@ -89,7 +116,7 @@ jobs:
           cp spotify-review.json data/spotify-review.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/spotify-review.json
+          git add data/spotify-review.json data/spotify-published.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh Spotify discovery queue'
             git pull --rebase origin main
