@@ -32,6 +32,10 @@ jobs:
           cutoff=(now-timedelta(days=7)).date().isoformat()
           groups={'electronic':['Anyma','Boris Brejcha','Carl Cox','UMEK','Black Coffee','Solomun','ARTBAT','Adam Beyer','Charlotte de Witte','Amelie Lens','Guy J','Hernan Cattaneo'],'hiphop':['Separ','Rytmus','Hasan','Majself','Viktor Sheen','Central Cee','Headie One','Dave','Skepta','Little Simz'],'mix':['Black Coffee','Carl Cox','Boris Brejcha','Anyma','UMEK']}
           seen=set()
+          def get_json(path):
+              req=urllib.request.Request('https://api.spotify.com/v1/'+path,headers={'Authorization':'Bearer '+token})
+              with urllib.request.urlopen(req,timeout=20) as response: return json.load(response)
+
           candidates=[]
           def save():
               with open('spotify-review.json','w',encoding='utf-8') as out:
@@ -58,6 +62,20 @@ jobs:
                       seen.add((group,a['id']))
                       if group=='mix' and not any(word in a['name'].casefold() for word in ('dj mix','mixed by','live set','megamix','continuous mix')): continue
                       candidate={'group':group,'artist':artist,'title':a['name'],'date':a['release_date'],'url':a['external_urls']['spotify'],'album_id':a['id'],'thumbnail':next((img['url'] for img in a.get('images',[]) if img.get('url')),''),'review_required':True}
+                      candidate['artist_ids']=[x['id'] for x in a['artists'] if x['name'].casefold()==artist.casefold()]
+                      candidate['tracks']=[]
+                      try:
+                          for track in get_json('albums/'+a['id']+'/tracks?market=CZ&limit=50').get('items',[]):
+                              if track.get('is_local') or track.get('is_playable') is False: continue
+                              if not any(x.get('id') in candidate['artist_ids'] for x in track.get('artists',[])): continue
+                              if not track.get('external_urls',{}).get('spotify'): continue
+                              candidate['tracks'].append({'id':track['id'],'title':track['name'],'artist':', '.join(x['name'] for x in track['artists']),'url':track['external_urls']['spotify'],'duration_ms':track.get('duration_ms',0)})
+                      except urllib.error.HTTPError as e:
+                          print('Album tracks HTTP',e.code)
+                          if e.code==429:
+                              candidates.append(candidate)
+                              save()
+                              raise SystemExit(0)
                       candidates.append(candidate)
                       save()
                       print(json.dumps(candidate,ensure_ascii=False))
