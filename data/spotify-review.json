@@ -116,28 +116,6 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "Someone I Can't Forget",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/4gL2GLOwMCbqBTG6ZMoSmW",
-    "album_id": "4gL2GLOwMCbqBTG6ZMoSmW",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273528fbf722ddb0788de2cac1c",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "2ww6dU2QGZ4ZYW5LFrHy8B",
-        "title": "Someone I Can't Forget",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/2ww6dU2QGZ4ZYW5LFrHy8B",
-        "duration_ms": 232720
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
     "title": "Still Can't Forget You",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
@@ -154,6 +132,50 @@
         "artist": "black coffee",
         "url": "https://open.spotify.com/track/1y1DcEeoMiWfoPCY7r0sY8",
         "duration_ms": 177400
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "A Love I Can't Put Into Words",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/3CfrzEEs5zp7Dn6UH0AYZU",
+    "album_id": "3CfrzEEs5zp7Dn6UH0AYZU",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ce2821644f510c3a27008b99",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "5lfdrKBvXztvx4rAY7DXFM",
+        "title": "A Love I Can't Put Into Words",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/5lfdrKBvXztvx4rAY7DXFM",
+        "duration_ms": 281960
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "The Night I Think of You Again",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/6PtN1scK4jzot6A9QNLMle",
+    "album_id": "6PtN1scK4jzot6A9QNLMle",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b2739a30358d67dc6e338b2f22fd",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "2flgA6HepUIHMe1GWKa5Yk",
+        "title": "The Night I Think of You Again",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/2flgA6HepUIHMe1GWKa5Yk",
+        "duration_ms": 194680
       }
     ]
   },
