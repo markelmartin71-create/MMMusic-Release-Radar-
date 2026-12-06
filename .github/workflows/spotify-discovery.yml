@@ -1,11 +1,6 @@
 name: Spotify release discovery
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '35 6,18 * * *'
-  push:
-    paths:
-      - '.github/workflows/spotify-discovery.yml'
 permissions:
   contents: read
 concurrency:
