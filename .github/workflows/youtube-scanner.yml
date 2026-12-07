@@ -6,6 +6,9 @@ on:
         description: 'YouTube video IDs, separated by commas (optional)'
         required: false
         type: string
+  push:
+    paths:
+      - '.github/workflows/youtube-scanner.yml'
   schedule:
     - cron: '10 */3 * * *'
 permissions:
@@ -50,7 +53,7 @@ jobs:
           selected_queries = [label_queries[(offset+i)%len(label_queries)] for i in range(5)]
           if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
               selected_queries = ['Hospital Records','Liquicity','Drumcode','Anjunadeep','Anjunabeats','Defected Records','Toolroom Records','Armada Music','Spinnin\' Records','Black Hole Recordings']
-          selected_queries = selected_queries[:5]
+          selected_queries = selected_queries[:5] + [queries[(slot*2+i)%len(queries)] for i in range(2)]
           path = Path('data/youtube-scanner.json')
           old = json.loads(path.read_text()) if path.exists() else {}
           manual = set(old.get('manualVideoIds',[])) | {'VlyXVW-4ATE'}
@@ -63,7 +66,7 @@ jobs:
           for q in selected_queries:
               # Search label name alone; official uploads rarely say 'new release'.
               term=q.replace(' new release','').strip('"')
-              for item in api('search',part='snippet',type='video',videoCategoryId='10',order='relevance',maxResults=50,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),q=term):
+              for item in api('search',part='snippet',type='video',videoCategoryId='10',order='date',maxResults=50,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),q=term):
                   found.setdefault(item['id']['videoId'],set()).add(q)
           ids = sorted(set(records)|set(found)|manual)
           for i in range(0,len(ids),50):
