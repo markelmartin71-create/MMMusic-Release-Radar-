@@ -15,7 +15,7 @@ concurrency:
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Discover recent releases for review
@@ -95,7 +95,25 @@ jobs:
           seen={x['url'] for x in rows}
           for a in json.loads(pathlib.Path('spotify-review.json').read_text()):
               rule=rules.get(a['album_id'])
-              if not rule or rule.get('artist_id') not in a.get('artist_ids',[]) or rule.get('group')!=a['group']: continue
+              if not rule:
+                  # Established artist discovery: independently match Apple catalog identity and release date.
+                  import urllib.request,urllib.parse,time,unicodedata
+                  genres={'Anyma':'Melodic Techno','Boris Brejcha':'Techno','Carl Cox':'Techno','UMEK':'Techno','Black Coffee':'Afro House','Solomun':'Melodic House','ARTBAT':'Melodic Techno','Adam Beyer':'Techno','Charlotte de Witte':'Techno','Amelie Lens':'Techno','Guy J':'Progressive House','Hernan Cattaneo':'Progressive House'}
+                  if a['group']!='electronic' or a['artist'] not in genres: continue
+                  def norm(s): return ''.join(x for x in unicodedata.normalize('NFKD',s.casefold()) if x.isalnum())
+                  ids=[]
+                  for t in a.get('tracks',[]):
+                      if not 90000<=t.get('duration_ms',0)<=1200000: continue
+                      if re.search(r'\\b(ai.generated|suno|udio|ai cover|sample pack|loop kit|preview|snippet|podcast|interview|teaser|trailer)\\b',t['title'],re.I): continue
+                      try:
+                          time.sleep(3)
+                          q=urllib.parse.urlencode({'term':a['artist']+' '+t['title'],'entity':'song','limit':15,'country':'cz'})
+                          with urllib.request.urlopen('https://itunes.apple.com/search?'+q,timeout=10) as f: matches=json.load(f).get('results',[])
+                          if any(norm(m.get('trackName',''))==norm(t['title']) and norm(m.get('artistName',''))==norm(t['artist']) and m.get('releaseDate','')[:10]==a['date'] and re.search(r'dance|electronic|house|techno',m.get('primaryGenreName',''),re.I) for m in matches): ids.append(t['id'])
+                      except (OSError,ValueError): continue
+                  if not ids: continue
+                  rule={'artist_id':next(iter(a.get('artist_ids',[])),None),'group':'electronic','genre':genres[a['artist']],'approved_ids':ids}
+              if rule.get('artist_id') not in a.get('artist_ids',[]) or rule.get('group')!=a['group']: continue
               if not (date.today()-timedelta(days=7)<=date.fromisoformat(a['date'])<=date.today()): continue
               if re.search(r'\b(ai.generated|suno|udio|artificial intelligence)\b',a['title'],re.I): continue
               items=[dict(id=a['album_id'],title=a['title'],artist=a['artist'],url=a['url'])] if a['group']=='mix' else a.get('tracks',[])
