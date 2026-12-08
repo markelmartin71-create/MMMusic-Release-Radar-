@@ -24,6 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Discover releases and collect statistics
+        continue-on-error: true
         env:
           MANUAL_VIDEO_IDS: ${{ inputs.video_ids }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
