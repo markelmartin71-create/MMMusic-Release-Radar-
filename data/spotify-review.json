@@ -201,66 +201,22 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "A Night Without a Reply",
+    "title": "Still Can't Forget You",
     "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
-    "album_id": "2WtKyNZMcsi1ngvyhQiO5M",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b639bdda6504c1d4aea00aeb",
+    "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
+    "album_id": "2HFq0KcbpkyylN6ceH6aH5",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f33fa63bcbc3f97543015f58",
     "review_required": true,
     "artist_ids": [
       "6g38iushSuewFdiRLAkdsZ"
     ],
     "tracks": [
       {
-        "id": "4GDxfyItFR1av0wkmppOCZ",
-        "title": "A Night Without a Reply",
+        "id": "1y1DcEeoMiWfoPCY7r0sY8",
+        "title": "Still Can't Forget You",
         "artist": "black coffee",
-        "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
-        "duration_ms": 218320
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
-    "title": "If We Had Stayed As We Were",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/5p1IBSIiiaNnqL6hD8QRrY",
-    "album_id": "5p1IBSIiiaNnqL6hD8QRrY",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f9a5d9ecd3becd485830a29f",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "4hbAhRN16BZBthLDg4S7yi",
-        "title": "If We Had Stayed As We Were",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/4hbAhRN16BZBthLDg4S7yi",
-        "duration_ms": 236320
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
-    "title": "Someone I Can't Forget",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/4gL2GLOwMCbqBTG6ZMoSmW",
-    "album_id": "4gL2GLOwMCbqBTG6ZMoSmW",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273528fbf722ddb0788de2cac1c",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "2ww6dU2QGZ4ZYW5LFrHy8B",
-        "title": "Someone I Can't Forget",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/2ww6dU2QGZ4ZYW5LFrHy8B",
-        "duration_ms": 232720
+        "url": "https://open.spotify.com/track/1y1DcEeoMiWfoPCY7r0sY8",
+        "duration_ms": 177400
       }
     ]
   },
