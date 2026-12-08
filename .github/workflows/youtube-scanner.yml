@@ -9,6 +9,7 @@ on:
   push:
     paths:
       - '.github/workflows/youtube-scanner.yml'
+      - 'ai_audit.py'
   schedule:
     - cron: '10 */3 * * *'
 permissions:
