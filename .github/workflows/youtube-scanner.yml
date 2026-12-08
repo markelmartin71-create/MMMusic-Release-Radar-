@@ -87,11 +87,15 @@ jobs:
           path.write_text(json.dumps({'updatedAt':now.isoformat(),'manualVideoIds':sorted(manual),'unavailableManualIds':sorted(manual-set(records)),'note':'Discovery candidates; upload date is not verified release date. Search queries are not verified genres.','videos':sorted(records.values(),key=lambda v:v['publishedAt'],reverse=True)},ensure_ascii=False,indent=2)+'\n')
           print('Candidates stored:',len(records))
           PY
+      - name: Audit existing and newly discovered AI content
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 ai_audit.py
       - name: Save scanner results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/youtube-scanner.json
+          git add data/youtube-scanner.json blacklist.json
           if ! git diff --cached --quiet; then
             git commit -m "Update YouTube scanner candidates"
             git pull --rebase
