@@ -4,91 +4,6 @@
     "artist": "Boris Brejcha",
     "title": "Christmas Mix 2025",
     "date": "2026-12-01",
-    "url": "https://open.spotify.com/album/04fU6KFLR3mePJnJuX9oUH",
-    "album_id": "04fU6KFLR3mePJnJuX9oUH",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c77005bb37939ac8679237ae",
-    "review_required": true,
-    "artist_ids": [
-      "6caPJFLv1wesmM7gwK1ACy"
-    ],
-    "tracks": [
-      {
-        "id": "3oGAI0AXN40PPcPQ69U9bc",
-        "title": "Flip-Flop",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/3oGAI0AXN40PPcPQ69U9bc",
-        "duration_ms": 424320
-      },
-      {
-        "id": "2UV90tZx7jbPnhPHWwl3tu",
-        "title": "Dragons",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/2UV90tZx7jbPnhPHWwl3tu",
-        "duration_ms": 385920
-      },
-      {
-        "id": "6jGNM9TFnAixEYrmBXguVh",
-        "title": "Obsidian",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/6jGNM9TFnAixEYrmBXguVh",
-        "duration_ms": 401280
-      },
-      {
-        "id": "2KgQUMRCiZajbbBsZCRZFT",
-        "title": "Seraphis",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/2KgQUMRCiZajbbBsZCRZFT",
-        "duration_ms": 447360
-      },
-      {
-        "id": "6TBqbKnU8oJUMiZBtkG1Hk",
-        "title": "The Hidden Path",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/6TBqbKnU8oJUMiZBtkG1Hk",
-        "duration_ms": 414720
-      },
-      {
-        "id": "15HanQSzU9RXY3edgpvTy7",
-        "title": "Alright",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/15HanQSzU9RXY3edgpvTy7",
-        "duration_ms": 397440
-      },
-      {
-        "id": "014ryLbFy3e9P2MJ4hXX4w",
-        "title": "Night & Day",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/014ryLbFy3e9P2MJ4hXX4w",
-        "duration_ms": 401280
-      },
-      {
-        "id": "1gIcqOPEgWzneHtF9Vb6KC",
-        "title": "June",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/1gIcqOPEgWzneHtF9Vb6KC",
-        "duration_ms": 495360
-      },
-      {
-        "id": "2hKvfuuAeXhXyHEkA3TlUZ",
-        "title": "Yellow Star",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/2hKvfuuAeXhXyHEkA3TlUZ",
-        "duration_ms": 495360
-      },
-      {
-        "id": "51uOR40f7MKNdC8si10rXa",
-        "title": "Luminous Drift",
-        "artist": "Boris Brejcha",
-        "url": "https://open.spotify.com/track/51uOR40f7MKNdC8si10rXa",
-        "duration_ms": 401280
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Boris Brejcha",
-    "title": "Christmas Mix 2025",
-    "date": "2026-12-01",
     "url": "https://open.spotify.com/album/4VmBksixNfxoKTFm6kH4jt",
     "album_id": "4VmBksixNfxoKTFm6kH4jt",
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b27382ee63a63e44b627bc0b88db",
@@ -171,6 +86,91 @@
   },
   {
     "group": "electronic",
+    "artist": "Boris Brejcha",
+    "title": "Christmas Mix 2025",
+    "date": "2026-12-01",
+    "url": "https://open.spotify.com/album/04fU6KFLR3mePJnJuX9oUH",
+    "album_id": "04fU6KFLR3mePJnJuX9oUH",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c77005bb37939ac8679237ae",
+    "review_required": true,
+    "artist_ids": [
+      "6caPJFLv1wesmM7gwK1ACy"
+    ],
+    "tracks": [
+      {
+        "id": "3oGAI0AXN40PPcPQ69U9bc",
+        "title": "Flip-Flop",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/3oGAI0AXN40PPcPQ69U9bc",
+        "duration_ms": 424320
+      },
+      {
+        "id": "2UV90tZx7jbPnhPHWwl3tu",
+        "title": "Dragons",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/2UV90tZx7jbPnhPHWwl3tu",
+        "duration_ms": 385920
+      },
+      {
+        "id": "6jGNM9TFnAixEYrmBXguVh",
+        "title": "Obsidian",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/6jGNM9TFnAixEYrmBXguVh",
+        "duration_ms": 401280
+      },
+      {
+        "id": "2KgQUMRCiZajbbBsZCRZFT",
+        "title": "Seraphis",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/2KgQUMRCiZajbbBsZCRZFT",
+        "duration_ms": 447360
+      },
+      {
+        "id": "6TBqbKnU8oJUMiZBtkG1Hk",
+        "title": "The Hidden Path",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/6TBqbKnU8oJUMiZBtkG1Hk",
+        "duration_ms": 414720
+      },
+      {
+        "id": "15HanQSzU9RXY3edgpvTy7",
+        "title": "Alright",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/15HanQSzU9RXY3edgpvTy7",
+        "duration_ms": 397440
+      },
+      {
+        "id": "014ryLbFy3e9P2MJ4hXX4w",
+        "title": "Night & Day",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/014ryLbFy3e9P2MJ4hXX4w",
+        "duration_ms": 401280
+      },
+      {
+        "id": "1gIcqOPEgWzneHtF9Vb6KC",
+        "title": "June",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/1gIcqOPEgWzneHtF9Vb6KC",
+        "duration_ms": 495360
+      },
+      {
+        "id": "2hKvfuuAeXhXyHEkA3TlUZ",
+        "title": "Yellow Star",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/2hKvfuuAeXhXyHEkA3TlUZ",
+        "duration_ms": 495360
+      },
+      {
+        "id": "51uOR40f7MKNdC8si10rXa",
+        "title": "Luminous Drift",
+        "artist": "Boris Brejcha",
+        "url": "https://open.spotify.com/track/51uOR40f7MKNdC8si10rXa",
+        "duration_ms": 401280
+      }
+    ]
+  },
+  {
+    "group": "electronic",
     "artist": "UMEK",
     "title": "Gatex (25Y Remixes)",
     "date": "2026-12-04",
@@ -201,6 +201,50 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
+    "title": "A Night Without a Reply",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
+    "album_id": "2WtKyNZMcsi1ngvyhQiO5M",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b639bdda6504c1d4aea00aeb",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "4GDxfyItFR1av0wkmppOCZ",
+        "title": "A Night Without a Reply",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
+        "duration_ms": 218320
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "If We Had Stayed As We Were",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/5p1IBSIiiaNnqL6hD8QRrY",
+    "album_id": "5p1IBSIiiaNnqL6hD8QRrY",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f9a5d9ecd3becd485830a29f",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "4hbAhRN16BZBthLDg4S7yi",
+        "title": "If We Had Stayed As We Were",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/4hbAhRN16BZBthLDg4S7yi",
+        "duration_ms": 236320
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
     "title": "Still Can't Forget You",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
@@ -217,6 +261,28 @@
         "artist": "black coffee",
         "url": "https://open.spotify.com/track/1y1DcEeoMiWfoPCY7r0sY8",
         "duration_ms": 177400
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "A Love I Can't Put Into Words",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/3CfrzEEs5zp7Dn6UH0AYZU",
+    "album_id": "3CfrzEEs5zp7Dn6UH0AYZU",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ce2821644f510c3a27008b99",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "5lfdrKBvXztvx4rAY7DXFM",
+        "title": "A Love I Can't Put Into Words",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/5lfdrKBvXztvx4rAY7DXFM",
+        "duration_ms": 281960
       }
     ]
   },
