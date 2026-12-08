@@ -6,7 +6,7 @@ rows=raw['videos'] if isinstance(raw,dict) else raw
 bp=Path('blacklist.json')
 blocked=set(json.loads(bp.read_text()) if bp.exists() else [])
 blocked.update(["EbNM7m3BFtc","PYWw77yHOCA","8h6RGUt12Wk","UCV1GTOyI1cKtPVbmDKFJCYw","SkcU4GGxCNw","UC92krST3pnNcllloV-ztDqA","LNVjFVliX5I","UC4CwkWV-OOiO0zxaeR5cvRw","FS6qERjG1K8","UCyIMPFuovh4iLqBYzbIksMw","MNymWTOiLUY","VvQu3gfikn8","UCy-UUN1zLpsWI7bbcEPlykg","7tlYZFgkYzY","UCzbAii29VCEddNveHklcuTA"])
-blocked.update(['3gnfT8X1siU','5tx1Q21aPzg','C52q6_w4mSQ','_jf-HpEAlWA'])
+blocked.update(['TIkocqrDBOU','UCzFUmE-flukXzxBdKFggkoA','3gnfT8X1siU','5tx1Q21aPzg','C52q6_w4mSQ','_jf-HpEAlWA'])
 pattern=re.compile(r'\b(?:ai[- ]generated|ai music|ai cover|ai remix|ai vocals|synthetic vocals|generated (?:with|by) (?:ai|suno|udio)|suno ai|udio ai)\b',re.I)
 key=os.environ['YOUTUBE_API_KEY']
 meta={}
