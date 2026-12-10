@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Progressive Empire",
+    "seed_video_url": "https://www.youtube.com/watch?v=9jLhpFz8Lqo",
+    "genre": "Remix",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "KREAM",
+    "seed_video_url": "https://www.youtube.com/watch?v=tvfeSBXJg30",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Voices Source",
+    "seed_video_url": "https://www.youtube.com/watch?v=m3GGMMFeDoY",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "X CLUB.",
+    "seed_video_url": "https://www.youtube.com/watch?v=uvA0EP66vao",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Elderbrook",
+    "seed_video_url": "https://www.youtube.com/watch?v=6Li0mctex7g",
+    "genre": "Melodic House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Charlotte Lucretia a Ian Sargent Film",
+    "seed_video_url": "https://www.youtube.com/watch?v=TYQzHEo-hJk",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "UKF Drum & Bass",
+    "seed_video_url": "https://www.youtube.com/watch?v=ngUBX-frM_w",
+    "genre": "Liquid",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Afrojack",
+    "seed_video_url": "https://www.youtube.com/watch?v=aPhscf8Tc64",
+    "genre": "Tech House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Exclusive Hit Music",
+    "seed_video_url": "https://www.youtube.com/watch?v=9pR-GyypfQQ",
+    "genre": "Melodic House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Silver Panda",
+    "seed_video_url": "https://www.youtube.com/watch?v=Q6f6m_r3DNI",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Myth of NYX",
+    "seed_video_url": "https://www.youtube.com/watch?v=TsaDon9550s",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Dj-joseph",
+    "seed_video_url": "https://www.youtube.com/watch?v=CyGlbsu0Ua0",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Dj-joseph",
+    "seed_video_url": "https://www.youtube.com/watch?v=Y_J61bW00lI",
+    "genre": "Progressive House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Myth of NYX",
+    "seed_video_url": "https://www.youtube.com/watch?v=zANbcJZIkeI",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Black Hertz",
+    "seed_video_url": "https://www.youtube.com/watch?v=J0xI4h-4czg",
+    "genre": "Tech House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  },
+  {
+    "name": "Einmusik",
+    "seed_video_url": "https://www.youtube.com/watch?v=zEdmfzlEryQ",
+    "genre": "House",
+    "approved": false,
+    "verification": "Resolve exact channel ID, check existing source configuration and AI policy before enabling"
+  }
+]
