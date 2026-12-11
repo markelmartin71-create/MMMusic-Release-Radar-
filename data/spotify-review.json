@@ -31,28 +31,6 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "If We Had Stayed As We Were",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/5p1IBSIiiaNnqL6hD8QRrY",
-    "album_id": "5p1IBSIiiaNnqL6hD8QRrY",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f9a5d9ecd3becd485830a29f",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "4hbAhRN16BZBthLDg4S7yi",
-        "title": "If We Had Stayed As We Were",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/4hbAhRN16BZBthLDg4S7yi",
-        "duration_ms": 236320
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
     "title": "A Night Without a Reply",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
@@ -75,51 +53,44 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "The Night I Think of You Again",
+    "title": "Someone I Can't Forget",
     "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/6PtN1scK4jzot6A9QNLMle",
-    "album_id": "6PtN1scK4jzot6A9QNLMle",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b2739a30358d67dc6e338b2f22fd",
+    "url": "https://open.spotify.com/album/4gL2GLOwMCbqBTG6ZMoSmW",
+    "album_id": "4gL2GLOwMCbqBTG6ZMoSmW",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273528fbf722ddb0788de2cac1c",
     "review_required": true,
     "artist_ids": [
       "6g38iushSuewFdiRLAkdsZ"
     ],
     "tracks": [
       {
-        "id": "2flgA6HepUIHMe1GWKa5Yk",
-        "title": "The Night I Think of You Again",
+        "id": "2ww6dU2QGZ4ZYW5LFrHy8B",
+        "title": "Someone I Can't Forget",
         "artist": "black coffee",
-        "url": "https://open.spotify.com/track/2flgA6HepUIHMe1GWKa5Yk",
-        "duration_ms": 194680
+        "url": "https://open.spotify.com/track/2ww6dU2QGZ4ZYW5LFrHy8B",
+        "duration_ms": 232720
       }
     ]
   },
   {
-    "group": "hiphop",
-    "artist": "Hasan",
-    "title": "NOVA",
-    "date": "2026-12-11",
-    "url": "https://open.spotify.com/album/2zuoI9kaC4dZEQELc9N5fJ",
-    "album_id": "2zuoI9kaC4dZEQELc9N5fJ",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273bd45c196ea372370c6a5c009",
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "If We Had Stayed As We Were",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/5p1IBSIiiaNnqL6hD8QRrY",
+    "album_id": "5p1IBSIiiaNnqL6hD8QRrY",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f9a5d9ecd3becd485830a29f",
     "review_required": true,
     "artist_ids": [
-      "6C1xNieaVbGQhhYE4mciri"
+      "6g38iushSuewFdiRLAkdsZ"
     ],
     "tracks": [
       {
-        "id": "0v0czig19jXK5F95wdnoo8",
-        "title": "NOVA",
-        "artist": "HASAN",
-        "url": "https://open.spotify.com/track/0v0czig19jXK5F95wdnoo8",
-        "duration_ms": 171642
-      },
-      {
-        "id": "6RtCfcFbkSR3Cw7m5RTYvx",
-        "title": "NOVA - Slowed",
-        "artist": "HASAN",
-        "url": "https://open.spotify.com/track/6RtCfcFbkSR3Cw7m5RTYvx",
-        "duration_ms": 211285
+        "id": "4hbAhRN16BZBthLDg4S7yi",
+        "title": "If We Had Stayed As We Were",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/4hbAhRN16BZBthLDg4S7yi",
+        "duration_ms": 236320
       }
     ]
   },
@@ -219,6 +190,35 @@
         "artist": "Hasan",
         "url": "https://open.spotify.com/track/14DIWetcOkx1sHmAaFmw75",
         "duration_ms": 168000
+      }
+    ]
+  },
+  {
+    "group": "hiphop",
+    "artist": "Hasan",
+    "title": "NOVA",
+    "date": "2026-12-11",
+    "url": "https://open.spotify.com/album/2zuoI9kaC4dZEQELc9N5fJ",
+    "album_id": "2zuoI9kaC4dZEQELc9N5fJ",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273bd45c196ea372370c6a5c009",
+    "review_required": true,
+    "artist_ids": [
+      "6C1xNieaVbGQhhYE4mciri"
+    ],
+    "tracks": [
+      {
+        "id": "0v0czig19jXK5F95wdnoo8",
+        "title": "NOVA",
+        "artist": "HASAN",
+        "url": "https://open.spotify.com/track/0v0czig19jXK5F95wdnoo8",
+        "duration_ms": 171642
+      },
+      {
+        "id": "6RtCfcFbkSR3Cw7m5RTYvx",
+        "title": "NOVA - Slowed",
+        "artist": "HASAN",
+        "url": "https://open.spotify.com/track/6RtCfcFbkSR3Cw7m5RTYvx",
+        "duration_ms": 211285
       }
     ]
   },
