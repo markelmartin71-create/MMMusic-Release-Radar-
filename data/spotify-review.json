@@ -31,28 +31,6 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "A Night Without a Reply",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
-    "album_id": "2WtKyNZMcsi1ngvyhQiO5M",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b639bdda6504c1d4aea00aeb",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "4GDxfyItFR1av0wkmppOCZ",
-        "title": "A Night Without a Reply",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
-        "duration_ms": 218320
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
     "title": "If We Had Stayed As We Were",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/5p1IBSIiiaNnqL6hD8QRrY",
@@ -75,6 +53,28 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
+    "title": "A Night Without a Reply",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
+    "album_id": "2WtKyNZMcsi1ngvyhQiO5M",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b639bdda6504c1d4aea00aeb",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
+      {
+        "id": "4GDxfyItFR1av0wkmppOCZ",
+        "title": "A Night Without a Reply",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
+        "duration_ms": 218320
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
     "title": "The Night I Think of You Again",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/6PtN1scK4jzot6A9QNLMle",
@@ -91,6 +91,35 @@
         "artist": "black coffee",
         "url": "https://open.spotify.com/track/2flgA6HepUIHMe1GWKa5Yk",
         "duration_ms": 194680
+      }
+    ]
+  },
+  {
+    "group": "hiphop",
+    "artist": "Hasan",
+    "title": "NOVA",
+    "date": "2026-12-11",
+    "url": "https://open.spotify.com/album/2zuoI9kaC4dZEQELc9N5fJ",
+    "album_id": "2zuoI9kaC4dZEQELc9N5fJ",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273bd45c196ea372370c6a5c009",
+    "review_required": true,
+    "artist_ids": [
+      "6C1xNieaVbGQhhYE4mciri"
+    ],
+    "tracks": [
+      {
+        "id": "0v0czig19jXK5F95wdnoo8",
+        "title": "NOVA",
+        "artist": "HASAN",
+        "url": "https://open.spotify.com/track/0v0czig19jXK5F95wdnoo8",
+        "duration_ms": 171642
+      },
+      {
+        "id": "6RtCfcFbkSR3Cw7m5RTYvx",
+        "title": "NOVA - Slowed",
+        "artist": "HASAN",
+        "url": "https://open.spotify.com/track/6RtCfcFbkSR3Cw7m5RTYvx",
+        "duration_ms": 211285
       }
     ]
   },
@@ -190,6 +219,28 @@
         "artist": "Hasan",
         "url": "https://open.spotify.com/track/14DIWetcOkx1sHmAaFmw75",
         "duration_ms": 168000
+      }
+    ]
+  },
+  {
+    "group": "hiphop",
+    "artist": "Majself",
+    "title": "Vianoce zvládnem (cover Ďakujem)",
+    "date": "2026-12-11",
+    "url": "https://open.spotify.com/album/1HJDhk0pK6Wb9SCPAavBgI",
+    "album_id": "1HJDhk0pK6Wb9SCPAavBgI",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b77eb52f48996f61ed45481b",
+    "review_required": true,
+    "artist_ids": [
+      "4uGlaZn0LSybHkHFEKBOV2"
+    ],
+    "tracks": [
+      {
+        "id": "2vKY93S3srwBQPhsBcMwzo",
+        "title": "Vianoce zvládnem - cover Ďakujem",
+        "artist": "Majself, Rádio Expres, Kali",
+        "url": "https://open.spotify.com/track/2vKY93S3srwBQPhsBcMwzo",
+        "duration_ms": 182473
       }
     ]
   },
