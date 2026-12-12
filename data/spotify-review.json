@@ -2,28 +2,6 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "A Night Without a Reply",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
-    "album_id": "2WtKyNZMcsi1ngvyhQiO5M",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b639bdda6504c1d4aea00aeb",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "4GDxfyItFR1av0wkmppOCZ",
-        "title": "A Night Without a Reply",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
-        "duration_ms": 218320
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
     "title": "If We Had Stayed As We Were",
     "date": "2026-12-05",
     "url": "https://open.spotify.com/album/5p1IBSIiiaNnqL6hD8QRrY",
@@ -46,73 +24,44 @@
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "Still Can't Forget You",
+    "title": "A Night Without a Reply",
     "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
-    "album_id": "2HFq0KcbpkyylN6ceH6aH5",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f33fa63bcbc3f97543015f58",
+    "url": "https://open.spotify.com/album/2WtKyNZMcsi1ngvyhQiO5M",
+    "album_id": "2WtKyNZMcsi1ngvyhQiO5M",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b639bdda6504c1d4aea00aeb",
     "review_required": true,
     "artist_ids": [
       "6g38iushSuewFdiRLAkdsZ"
     ],
     "tracks": [
       {
-        "id": "1y1DcEeoMiWfoPCY7r0sY8",
-        "title": "Still Can't Forget You",
+        "id": "4GDxfyItFR1av0wkmppOCZ",
+        "title": "A Night Without a Reply",
         "artist": "black coffee",
-        "url": "https://open.spotify.com/track/1y1DcEeoMiWfoPCY7r0sY8",
-        "duration_ms": 177400
+        "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
+        "duration_ms": 218320
       }
     ]
   },
   {
     "group": "electronic",
     "artist": "Black Coffee",
-    "title": "A Love I Can't Put Into Words",
+    "title": "The Night I Think of You Again",
     "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/3CfrzEEs5zp7Dn6UH0AYZU",
-    "album_id": "3CfrzEEs5zp7Dn6UH0AYZU",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ce2821644f510c3a27008b99",
+    "url": "https://open.spotify.com/album/6PtN1scK4jzot6A9QNLMle",
+    "album_id": "6PtN1scK4jzot6A9QNLMle",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b2739a30358d67dc6e338b2f22fd",
     "review_required": true,
     "artist_ids": [
       "6g38iushSuewFdiRLAkdsZ"
     ],
     "tracks": [
       {
-        "id": "5lfdrKBvXztvx4rAY7DXFM",
-        "title": "A Love I Can't Put Into Words",
+        "id": "2flgA6HepUIHMe1GWKa5Yk",
+        "title": "The Night I Think of You Again",
         "artist": "black coffee",
-        "url": "https://open.spotify.com/track/5lfdrKBvXztvx4rAY7DXFM",
-        "duration_ms": 281960
-      }
-    ]
-  },
-  {
-    "group": "hiphop",
-    "artist": "Hasan",
-    "title": "NOVA",
-    "date": "2026-12-11",
-    "url": "https://open.spotify.com/album/2zuoI9kaC4dZEQELc9N5fJ",
-    "album_id": "2zuoI9kaC4dZEQELc9N5fJ",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273bd45c196ea372370c6a5c009",
-    "review_required": true,
-    "artist_ids": [
-      "6C1xNieaVbGQhhYE4mciri"
-    ],
-    "tracks": [
-      {
-        "id": "0v0czig19jXK5F95wdnoo8",
-        "title": "NOVA",
-        "artist": "HASAN",
-        "url": "https://open.spotify.com/track/0v0czig19jXK5F95wdnoo8",
-        "duration_ms": 171642
-      },
-      {
-        "id": "6RtCfcFbkSR3Cw7m5RTYvx",
-        "title": "NOVA - Slowed",
-        "artist": "HASAN",
-        "url": "https://open.spotify.com/track/6RtCfcFbkSR3Cw7m5RTYvx",
-        "duration_ms": 211285
+        "url": "https://open.spotify.com/track/2flgA6HepUIHMe1GWKa5Yk",
+        "duration_ms": 194680
       }
     ]
   },
