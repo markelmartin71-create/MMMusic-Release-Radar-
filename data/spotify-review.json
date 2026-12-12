@@ -1,35 +1,6 @@
 [
   {
     "group": "electronic",
-    "artist": "UMEK",
-    "title": "Gatex (25Y Remixes)",
-    "date": "2026-12-04",
-    "url": "https://open.spotify.com/album/4m8FVOMDtkEDVaMCYQqUqw",
-    "album_id": "4m8FVOMDtkEDVaMCYQqUqw",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b2732ef97d2b9ba1fa533c6fbfae",
-    "review_required": true,
-    "artist_ids": [
-      "5Hini2nQyoglzpdKe41cZt"
-    ],
-    "tracks": [
-      {
-        "id": "4r2tn2pP4UfiltRt0LprAC",
-        "title": "Gatex - Deas Remix",
-        "artist": "UMEK, Deas",
-        "url": "https://open.spotify.com/track/4r2tn2pP4UfiltRt0LprAC",
-        "duration_ms": 349411
-      },
-      {
-        "id": "3Ix2ncQ6wFp04iia9thYFF",
-        "title": "Gatex - Hertz Remix",
-        "artist": "UMEK, Hertz",
-        "url": "https://open.spotify.com/track/3Ix2ncQ6wFp04iia9thYFF",
-        "duration_ms": 358285
-      }
-    ]
-  },
-  {
-    "group": "electronic",
     "artist": "Black Coffee",
     "title": "A Night Without a Reply",
     "date": "2026-12-05",
@@ -47,28 +18,6 @@
         "artist": "black coffee",
         "url": "https://open.spotify.com/track/4GDxfyItFR1av0wkmppOCZ",
         "duration_ms": 218320
-      }
-    ]
-  },
-  {
-    "group": "electronic",
-    "artist": "Black Coffee",
-    "title": "Someone I Can't Forget",
-    "date": "2026-12-05",
-    "url": "https://open.spotify.com/album/4gL2GLOwMCbqBTG6ZMoSmW",
-    "album_id": "4gL2GLOwMCbqBTG6ZMoSmW",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273528fbf722ddb0788de2cac1c",
-    "review_required": true,
-    "artist_ids": [
-      "6g38iushSuewFdiRLAkdsZ"
-    ],
-    "tracks": [
-      {
-        "id": "2ww6dU2QGZ4ZYW5LFrHy8B",
-        "title": "Someone I Can't Forget",
-        "artist": "black coffee",
-        "url": "https://open.spotify.com/track/2ww6dU2QGZ4ZYW5LFrHy8B",
-        "duration_ms": 232720
       }
     ]
   },
@@ -95,101 +44,46 @@
     ]
   },
   {
-    "group": "hiphop",
-    "artist": "Hasan",
-    "title": "DETOX",
-    "date": "2026-12-04",
-    "url": "https://open.spotify.com/album/1WXHZEFf9G0xbp8IZuIXsN",
-    "album_id": "1WXHZEFf9G0xbp8IZuIXsN",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b27307a78b65ebe97b1ad58fe46b",
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "Still Can't Forget You",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/2HFq0KcbpkyylN6ceH6aH5",
+    "album_id": "2HFq0KcbpkyylN6ceH6aH5",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273f33fa63bcbc3f97543015f58",
     "review_required": true,
     "artist_ids": [
-      "2AHugDX8XYbm2SNxbvptQW"
+      "6g38iushSuewFdiRLAkdsZ"
     ],
     "tracks": [
       {
-        "id": "3ynclKpdZzmV68BiqNK5OD",
-        "title": "Tma & Světlo",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/3ynclKpdZzmV68BiqNK5OD",
-        "duration_ms": 142545
-      },
+        "id": "1y1DcEeoMiWfoPCY7r0sY8",
+        "title": "Still Can't Forget You",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/1y1DcEeoMiWfoPCY7r0sY8",
+        "duration_ms": 177400
+      }
+    ]
+  },
+  {
+    "group": "electronic",
+    "artist": "Black Coffee",
+    "title": "A Love I Can't Put Into Words",
+    "date": "2026-12-05",
+    "url": "https://open.spotify.com/album/3CfrzEEs5zp7Dn6UH0AYZU",
+    "album_id": "3CfrzEEs5zp7Dn6UH0AYZU",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ce2821644f510c3a27008b99",
+    "review_required": true,
+    "artist_ids": [
+      "6g38iushSuewFdiRLAkdsZ"
+    ],
+    "tracks": [
       {
-        "id": "3Z5TJdz7LEzKDwv1Ea9KXs",
-        "title": "Záplaty",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/3Z5TJdz7LEzKDwv1Ea9KXs",
-        "duration_ms": 170880
-      },
-      {
-        "id": "3PNuXaPBa0SGYAKiU3lZaL",
-        "title": "Praha/Paříž",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/3PNuXaPBa0SGYAKiU3lZaL",
-        "duration_ms": 143636
-      },
-      {
-        "id": "67T5k130sfHwJRF9qSrhkT",
-        "title": "Výjimečný",
-        "artist": "Hasan, WEN",
-        "url": "https://open.spotify.com/track/67T5k130sfHwJRF9qSrhkT",
-        "duration_ms": 171428
-      },
-      {
-        "id": "6zhluvkgouPUtmjkRrGhxD",
-        "title": "Hello",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/6zhluvkgouPUtmjkRrGhxD",
-        "duration_ms": 136615
-      },
-      {
-        "id": "32CmC81ei6wWmdSmHixVih",
-        "title": "Nepodstatný",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/32CmC81ei6wWmdSmHixVih",
-        "duration_ms": 131707
-      },
-      {
-        "id": "10bmnGfDEwr4QeYOXaWQ6M",
-        "title": "Dlouho",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/10bmnGfDEwr4QeYOXaWQ6M",
-        "duration_ms": 148767
-      },
-      {
-        "id": "0elQyNBeP08SISwgCBDyKC",
-        "title": "Zrychlit",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/0elQyNBeP08SISwgCBDyKC",
-        "duration_ms": 128000
-      },
-      {
-        "id": "4UNWWKcoK5V7ZfdniPiNr5",
-        "title": "Pobřeží",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/4UNWWKcoK5V7ZfdniPiNr5",
-        "duration_ms": 135000
-      },
-      {
-        "id": "7m1GjmqICAaJnU8e0WQSfX",
-        "title": "Time zone",
-        "artist": "Hasan, 13Many",
-        "url": "https://open.spotify.com/track/7m1GjmqICAaJnU8e0WQSfX",
-        "duration_ms": 173333
-      },
-      {
-        "id": "3R58gZ60hzTSh4tvGKliJv",
-        "title": "No love song",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/3R58gZ60hzTSh4tvGKliJv",
-        "duration_ms": 228705
-      },
-      {
-        "id": "14DIWetcOkx1sHmAaFmw75",
-        "title": "Relaps?",
-        "artist": "Hasan",
-        "url": "https://open.spotify.com/track/14DIWetcOkx1sHmAaFmw75",
-        "duration_ms": 168000
+        "id": "5lfdrKBvXztvx4rAY7DXFM",
+        "title": "A Love I Can't Put Into Words",
+        "artist": "black coffee",
+        "url": "https://open.spotify.com/track/5lfdrKBvXztvx4rAY7DXFM",
+        "duration_ms": 281960
       }
     ]
   },
@@ -241,70 +135,6 @@
         "artist": "Majself, Rádio Expres, Kali",
         "url": "https://open.spotify.com/track/2vKY93S3srwBQPhsBcMwzo",
         "duration_ms": 182473
-      }
-    ]
-  },
-  {
-    "group": "hiphop",
-    "artist": "Majself",
-    "title": "Aquarius",
-    "date": "2026-12-04",
-    "url": "https://open.spotify.com/album/6Ubk8lLdIvBYFP6mBEazuS",
-    "album_id": "6Ubk8lLdIvBYFP6mBEazuS",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273884779c3b22f5a7d1d26dc0a",
-    "review_required": true,
-    "artist_ids": [
-      "4uGlaZn0LSybHkHFEKBOV2"
-    ],
-    "tracks": [
-      {
-        "id": "3MO7ifdh0Rur9m0X8sv0PS",
-        "title": "Popcorn",
-        "artist": "Majself, Fillipian",
-        "url": "https://open.spotify.com/track/3MO7ifdh0Rur9m0X8sv0PS",
-        "duration_ms": 197560
-      },
-      {
-        "id": "2YrLof148vTueyokdGxiCk",
-        "title": "Tlieskaj",
-        "artist": "Majself",
-        "url": "https://open.spotify.com/track/2YrLof148vTueyokdGxiCk",
-        "duration_ms": 155760
-      },
-      {
-        "id": "4cxdtEWzIUKW3dW1wLDFCI",
-        "title": "Zelený čaj",
-        "artist": "Majself",
-        "url": "https://open.spotify.com/track/4cxdtEWzIUKW3dW1wLDFCI",
-        "duration_ms": 183599
-      },
-      {
-        "id": "1AG3m3QVvQmDkOSWLkJUW5",
-        "title": "Míny",
-        "artist": "Majself, Fillipian",
-        "url": "https://open.spotify.com/track/1AG3m3QVvQmDkOSWLkJUW5",
-        "duration_ms": 198400
-      },
-      {
-        "id": "3kjTVABX5Jm5ddOIaFL5Uk",
-        "title": "Góly",
-        "artist": "Majself",
-        "url": "https://open.spotify.com/track/3kjTVABX5Jm5ddOIaFL5Uk",
-        "duration_ms": 144761
-      },
-      {
-        "id": "7IXaDPNNdLII2IjzDgwXNv",
-        "title": "Kus zo mňa",
-        "artist": "Majself",
-        "url": "https://open.spotify.com/track/7IXaDPNNdLII2IjzDgwXNv",
-        "duration_ms": 202931
-      },
-      {
-        "id": "0qOT7FdvO6Tl9BynPt29hW",
-        "title": "Nalej",
-        "artist": "Majself, Fillipian",
-        "url": "https://open.spotify.com/track/0qOT7FdvO6Tl9BynPt29hW",
-        "duration_ms": 137076
       }
     ]
   }
