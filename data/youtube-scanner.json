@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:55:37.975022+00:00",
+  "updatedAt": "2026-12-14T16:40:00.130033+00:00",
   "manualVideoIds": [
     "VlyXVW-4ATE",
     "mXzNtTOlFdA"
@@ -8,25 +8,51 @@
   "note": "Discovery candidates; upload date is not verified release date. Search queries are not verified genres.",
   "videos": [
     {
-      "id": "9KlD3FUx1R4",
+      "id": "K6gtptlbiAY",
       "manualSubmission": false,
-      "title": "Jany Moz – Mbëggeel Du Jeex | Afro House & Live Djembe | 360° Experience",
-      "channel": "Jany Moz 360° experience",
-      "channelId": "UCYTcpZ3ih0C9_FxfUsICkKg",
-      "description": "Live percussion meets original Afro House production.\n\n“Mbëggeel Du Jeex” is the latest release by French DJ, producer and multi-instrumentalist Jany Moz.\n\nAn Afro House track at 125 BPM, featuring Wolof vocals and a message of everlasting love, blending deep basslines, organic rhythms and electronic textures.\n\nIn this intimate kitchen session, Jany Moz revisits his own production with live djembe, exploring new rhythmic variations and spontaneous musical arrangements.\n\nCOMING SOON — ONE HOUR OF ORIGINAL MUSIC\n\nA full 60-minute DJ set exclusively dedicated to the extended versions of Jany Moz’s original productions.\n\nLive percussion, electric guitar, guitar synth and other instruments will join the mix, bringing the musical universe of the 360° EXPERIENCE into a continuous performance.\n\nOne artist. One catalogue. One hour of music.\n\nSubscribe to discover the full session when it drops.\n\nMBËGGEEL DU JEEX — OUT NOW\n\nExtended Version & Radio Edit.\n\nDiscover the music, streaming platforms and download links:\nhttps://www.janymozmusic.com\n\nSpotify:\nhttps://open.spotify.com/artist/5OT5tH6UM4AU0H3qeiTTva\n\nApple Music:\nhttps://music.apple.com/fr/artist/jany-moz/1808276714\n\nDeezer:\nhttps://www.deezer.com/artist/319370431\n\nWorldwide bookings:\nbooking@janymozmusic.com\n\n#AfroHouse #LiveDJSet #Djembe #ElectronicMusic #JanyMoz",
+      "title": "HYFRA - Sillage | Schranz & Hard Techno Live Coding Strudel",
+      "channel": "HYFRA",
+      "channelId": "UCeFwwRmAnN7aBTmDfBjqgjw",
+      "description": "I built Sillage loop by loop in Strudel, sampling a French recording of Alice’s Adventures in Wonderland.",
       "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-14T13:33:46Z",
-      "url": "https://www.youtube.com/watch?v=9KlD3FUx1R4",
-      "duration": "PT1M25S",
+      "publishedAt": "2026-12-14T15:49:46Z",
+      "url": "https://www.youtube.com/watch?v=K6gtptlbiAY",
+      "duration": "PT2M28S",
       "embeddable": true,
       "searchQueries": [
-        "afro house new release"
+        "hard techno schranz industrial techno"
       ],
       "metricsHistory": [
         {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 10,
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
           "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "80QvCswRCKY",
+      "manualSubmission": false,
+      "title": "157 BPM of Pure SCHRANZ from Japan 🇯🇵🔥 | TKG – Schranz Solution #schranz #hardtechno",
+      "channel": "TKG Hardtechno Schranz",
+      "channelId": "UCzvSdAI4AL5mEwuVFVYK65Q",
+      "description": "🔥 SCHRANZ WILL NEVER DIE 🔥\n\n157 BPM of raw, relentless Schranz straight from Japan! 🇯🇵\n\nProud to be invited to join Red Cage’s new VA compilation “Undying” alongside Alex TB, Buchecha, Jason Little, Instigator, Sutura and many more!\n\n🎵 TKG – Schranz Solution\n⚡ 157 BPM | Hard Techno / Schranz\n💿 Red Cage – RCR001\n📅 Out December 20, 2026\n\n🛒 PRE-ORDER NOW ON BEATPORT\nhttps://www.beatport.com/track/schranz-solution/31474935\n\nWould you drop this in your DJ set? 😈\n\n#Schranz #HardTechno #IndustrialTechno #Techno",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-14T14:41:36Z",
+      "url": "https://www.youtube.com/watch?v=80QvCswRCKY",
+      "duration": "PT19S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 4,
+          "likes": 1,
           "comments": 0
         }
       ],
@@ -54,6 +80,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 79,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -79,6 +111,38 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 129,
           "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 322,
+          "likes": 6,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "hOlMQim0JaU",
+      "manualSubmission": false,
+      "title": "HARD TECHNO | Travis Scott - Burn This Sh*t Down (Lister & Anavax & Nik Sitz Remix)",
+      "channel": "Hard EDM Home - Channel",
+      "channelId": "UCsMdsRqPslZUPDrMY6vSRDA",
+      "description": "Travis Scott - Burn This Sh*t Down (Lister & Anavax & Nik Sitz Remix)\n\nYo Rave fam! Thank you so much for joining our content, we will post new remixes of popular songs and hard edm techno banger every week, make sure to don't miss them and stay tuned.\n\nSupport Lister 🔥: https://soundcloud.com/lister_aus\nSupport Anavax 🔥: https://soundcloud.com/anavax\nSupport Nik Sitz 🔥: https://soundcloud.com/nik-sitzoukis\n\nFollow our SoundCloud playlist: https://soundcloud.com/lost-in-rave-231540106/sets/hard-techno-remix-of-popular\nFollow our Spotify Playlist: https://open.spotify.com/playlist/5TNop0SjX3I6oXk9Ox9buY\n\nDon't forget to subscribe, share this video and put a like and a comment, it would be very appreciated 🖤​\n\nThese are some cool words to find us: \nhard techno - hard techno remix - industrial hard techno - hard techno 2026 - rave techno - warehouse techno - underground techno - industrial techno - schranz techno - techno rave mix - hard rave - warehouse rave - techno playlist - techno mix 2026 - hard techno mix - gym techno - workout techno - cardio techno - running techno - focus techno - studying techno - techno for gym - techno for workout - techno motivation - viral techno - tiktok techno - tiktok remix - viral remixes - rave music - underground rave - berlin techno - warehouse party - rave playlist - dark warehouse - techno bangers - industrial rave - 160 bpm - aggressive techno - hard dance - dj set techno - techno edit - bass boosted techno - hard kick techno - rave energy - no mercy techno - power techno - gym motivation music - afterhours techno - european techno - rave culture - melodic hard techno - techno driving mix - hard techno selection - techno compilation - industrial beats - hard techno playlist - techno gym playlist - techno focus music - hard techno viral remix - underground hard techno - techno trend 2026\n\nLet's keep raving! 🎶​\n#hardedm #remixesofpopularsongs #rave",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-14T13:00:23Z",
+      "url": "https://www.youtube.com/watch?v=hOlMQim0JaU",
+      "duration": "PT4M19S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 56,
+          "likes": 11,
           "comments": 0
         }
       ],
@@ -106,6 +170,38 @@
           "views": 48,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1010,
+          "likes": 7,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "UYySy5dSSVI",
+      "manualSubmission": false,
+      "title": "Hard Techno Has a BPM Obsession.",
+      "channel": "Schwein Factory",
+      "channelId": "UCMEboSC5DPmPZYfuv_143ww",
+      "description": "JOWI at IMPACT Nantes, Warehouse, France, on December 11–12, 2026. From Duisburg to the French dance floor, the German DJ brings a harder approach to techno that puts rhythmic movement alongside speed and intensity.\n\nJOWI — FAST BUT STILL GROOVY\nJowi Jane is a DJ and producer from Duisburg, Germany. Her booking agency identifies Verknipt Festival in 2024 as an important breakthrough, followed by appearances at Creamfields, Decibel, Kappa FuturFestival, Terminal V and Teletech. Her musical development has involved different branches of electronic music rather than a single fixed formula. Among the artists who influenced her are Amelie Lens, Charlotte de Witte, Nina Kraviz, Ben Klock, Dax J and I Hate Models.\n\nIn her interview with Playful Magazine, Jowi discussed the importance of finding music, developing her own productions and exploring different sounds. Her approach also includes music that is more hypnotic and groove-oriented than audiences might expect from her harder performances. In a June 2026 interview with C-Heads Magazine, she spoke about the interaction between the DJ and the dance floor and her solo release Submerged on KRAWALL Records, the label she co-founded with JAZZY and Zatox.\n\nTHE MUSIC — SPEED VERSUS GROOVE\nTempo is one part of the musical arrangement, but a BPM figure alone cannot explain why a record makes people dance. The placement of percussion, interaction between rhythmic layers, changes in accents and the space between sounds can give a track its character. A faster record can still have a compelling groove, while a slower record is not automatically more sophisticated. The distinction is worth considering when discussing contemporary hard techno and Schranz.\n\nThe contrast between a long, developing rhythmic pattern and a dramatic buildup is also relevant to short-form performance footage. A short excerpt can introduce listeners to a distinctive sound, but it cannot represent the full progression of an extended DJ set. This clip is an invitation to listen to the music and consider what gives harder techno its identity, rather than treating speed as a competition.\n\nJowi’s catalogue includes TAPE ON, a collaboration with VINO and JAZZY released in September 2024. Her work with KRAWALL Records includes Submerged and the collaboration FILTH with Zatox and JAZZY. These releases provide context for her production career; none is being identified as the track heard in this recording. The exact record, producer, version and live playba",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-14T11:52:44Z",
+      "url": "https://www.youtube.com/watch?v=UYySy5dSSVI",
+      "duration": "PT16S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 877,
+          "likes": 36,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -132,6 +228,12 @@
           "views": 16,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 42,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -156,6 +258,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3,
           "likes": 0,
           "comments": 0
         }
@@ -184,6 +292,12 @@
           "views": 0,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -209,6 +323,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 467,
           "likes": 8,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 704,
+          "likes": 10,
           "comments": 0
         }
       ],
@@ -240,6 +360,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 26,
           "likes": 0,
           "comments": 0
         }
@@ -274,6 +400,12 @@
           "views": 12,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -304,6 +436,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 9,
           "likes": 0,
           "comments": 0
         }
@@ -338,6 +476,12 @@
           "views": 71,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 80,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -370,6 +514,12 @@
           "views": 49,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 51,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -395,6 +545,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 4694,
           "likes": 14,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 5195,
+          "likes": 20,
           "comments": 0
         }
       ],
@@ -426,6 +582,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
           "likes": 0,
           "comments": 0
         }
@@ -460,6 +622,12 @@
           "views": 43,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 56,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -489,6 +657,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -530,6 +704,12 @@
           "views": 122,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 145,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -561,6 +741,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 251,
           "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 363,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -600,6 +786,12 @@
           "views": 40,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 73,
+          "likes": 10,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -632,6 +824,12 @@
           "views": 173,
           "likes": 7,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 282,
+          "likes": 10,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -663,6 +861,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 36,
           "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 156,
+          "likes": 5,
           "comments": 1
         }
       ],
@@ -700,6 +904,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 4,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 25,
           "likes": 3,
           "comments": 0
         }
@@ -740,6 +950,12 @@
           "views": 6,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 16,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -771,6 +987,38 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 3,
           "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "idHPuweqqiw",
+      "manualSubmission": false,
+      "title": "DON'T CRY – The sound of the Istanbul underground | Schranz Live @ Temple Istanbul #shorts",
+      "channel": "DON'T CRY | Hard Techno DJ",
+      "channelId": "UCWLS76AgDlLmV-ne7E9uVIw",
+      "description": "The sound of the Istanbul underground\nDON'T CRY live at No More Silence – Birthday Bash @ Temple Istanbul (15.08.2026). Hard techno, schranz & industrial energy from Istanbul's underground.\n\n▶ Full DON'T CRY set: https://youtu.be/cmF98aGO7I8\n🔔 Subscribe: https://www.youtube.com/channel/UCWLS76AgDlLmV-ne7E9uVIw?sub_confirmation=1\n🎬 More live sets: @nomoresilence-tm · @setbynms\n🇹🇷 Tam seti izle: https://youtu.be/cmF98aGO7I8\n\n📸 Instagram: @dontcry_techno · 🎥 @janishots · 🖤 @nomoresilence.tm\n📍 Temple Istanbul\n\n#hardtechno #schranz #industrialtechno #templeistanbul #shorts",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-14T07:02:13Z",
+      "url": "https://www.youtube.com/watch?v=idHPuweqqiw",
+      "duration": "PT31S",
+      "embeddable": true,
+      "searchQueries": [
+        "hard techno schranz industrial techno"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 10,
+          "likes": 1,
           "comments": 0
         }
       ],
@@ -804,6 +1052,12 @@
           "views": 100,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 168,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -835,6 +1089,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 568,
           "likes": 15,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 683,
+          "likes": 19,
           "comments": 0
         }
       ],
@@ -886,6 +1146,12 @@
           "views": 39,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 41,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -916,6 +1182,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 39,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 68,
           "likes": 0,
           "comments": 0
         }
@@ -953,6 +1225,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -994,6 +1272,12 @@
           "views": 44,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 51,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1032,6 +1316,12 @@
           "views": 186,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 189,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1062,6 +1352,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 29,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 45,
           "likes": 0,
           "comments": 0
         }
@@ -1096,6 +1392,12 @@
           "views": 17,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 18,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1128,6 +1430,12 @@
           "views": 5777,
           "likes": 206,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 10775,
+          "likes": 522,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -1164,6 +1472,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 8,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 83,
           "likes": 1,
           "comments": 0
         }
@@ -1204,44 +1518,12 @@
           "views": 282,
           "likes": 7,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "zQsRUJcJcCg",
-      "manualSubmission": false,
-      "title": "[KUUTE MANTE POP-UP] S.COUPS HAS LANDED 🛸",
-      "channel": "SEVENTEEN",
-      "channelId": "UCfkXDY7vwkcJ8ddFGz8KusA",
-      "description": "",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-14T05:00:07Z",
-      "url": "https://www.youtube.com/watch?v=zQsRUJcJcCg",
-      "duration": "PT47S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"COUP\" new release"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T08:19:32.835442+00:00",
-          "views": 6992,
-          "likes": 1894,
-          "comments": 40
         },
         {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 11110,
-          "likes": 2527,
-          "comments": 50
-        },
-        {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 15839,
-          "likes": 3193,
-          "comments": 53
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 437,
+          "likes": 11,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1272,6 +1554,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 7,
           "likes": 0,
           "comments": 0
         }
@@ -1312,6 +1600,12 @@
           "views": 1,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1341,6 +1635,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 12,
           "likes": 0,
           "comments": 0
@@ -1388,6 +1688,12 @@
           "views": 1231,
           "likes": 13,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1231,
+          "likes": 13,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1418,6 +1724,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 104,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 105,
           "likes": 1,
           "comments": 0
         }
@@ -1452,6 +1764,12 @@
           "views": 16,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 16,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1481,6 +1799,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 166,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 166,
           "likes": 3,
           "comments": 0
@@ -1528,6 +1852,12 @@
           "views": 1477,
           "likes": 39,
           "comments": 7
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1527,
+          "likes": 41,
+          "comments": 7
         }
       ],
       "releaseDateVerified": false,
@@ -1560,6 +1890,12 @@
           "views": 68,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 124,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1590,6 +1926,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 6,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 9,
           "likes": 1,
           "comments": 0
         }
@@ -1636,6 +1978,12 @@
           "views": 1036,
           "likes": 24,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1229,
+          "likes": 29,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1671,6 +2019,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -1718,6 +2072,12 @@
           "views": 49,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 57,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1762,6 +2122,12 @@
           "views": 16,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 23,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1799,6 +2165,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 526,
           "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 707,
+          "likes": 2,
           "comments": 0
         }
       ],
@@ -1838,6 +2210,12 @@
           "views": 4,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1867,6 +2245,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 8,
           "likes": 0,
           "comments": 0
@@ -1906,6 +2290,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 10,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 12,
           "likes": 4,
           "comments": 0
         }
@@ -1952,6 +2342,12 @@
           "views": 118,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 123,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -1982,6 +2378,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 160,
+          "likes": 7,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 212,
           "likes": 7,
           "comments": 1
         }
@@ -2016,32 +2418,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "wRKY9xRfRwo",
-      "manualSubmission": false,
-      "title": "Dance Mania Festival   DJ Guy Ferguson  Closing set",
-      "channel": "Guy Ferguson",
-      "channelId": "UCwRdDeWwd_Lyr9nxRrbQNCw",
-      "description": "What a way to finish the festival. \n\nAn absolute privilege to close the event and take the crowd right through to the final track. The energy, the atmosphere, and the support from everyone on the dance floor made it a night to remember.\n\nThank you to the organisersfellow DJs, and everyone who came along and shared the moment.\n\nUntil the next one !!",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-14T01:07:45Z",
-      "url": "https://www.youtube.com/watch?v=wRKY9xRfRwo",
-      "duration": "PT45S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"Dance Mania\" new release"
-      ],
-      "metricsHistory": [
+        },
         {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 4,
-          "likes": 1,
-          "comments": 0
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2092,6 +2474,12 @@
           "views": 74,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 100,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2122,6 +2510,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 22,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 24,
           "likes": 0,
           "comments": 0
         }
@@ -2162,6 +2556,12 @@
           "views": 3,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 4,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2197,6 +2597,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 9,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 9,
           "likes": 1,
           "comments": 0
@@ -2238,6 +2644,12 @@
           "views": 39,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 46,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2273,6 +2685,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 28,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 28,
           "likes": 1,
           "comments": 0
@@ -2314,6 +2732,12 @@
           "views": 39,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 50,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2352,6 +2776,12 @@
           "views": 0,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2388,6 +2818,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
           "likes": 0,
           "comments": 0
         }
@@ -2428,6 +2864,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2464,6 +2906,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 451,
+          "likes": 10,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 481,
           "likes": 10,
           "comments": 0
         }
@@ -2516,6 +2964,12 @@
           "views": 112,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 160,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2554,6 +3008,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2586,38 +3046,12 @@
           "views": 241,
           "likes": 7,
           "comments": 3
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "lt2T39osiUQ",
-      "manualSubmission": false,
-      "title": "Tech House Club Vibes MIX 2026 by DROVYX | HIGH FREQUENCY",
-      "channel": "DROVYX",
-      "channelId": "UCF7clUpu7UcGWag6gms2RGg",
-      "description": "Welcome to DROVYX, your destination for hypnotic grooves, deep basslines, underground rhythms, and powerful Tech House vibes.\n\nTurn up the volume and immerse yourself in the sound. 🔊\n\n🎵 Genre:\nTech House • House Music • Deep House • Electronic Music • Underground Beats\n\n👍 Don't forget to LIKE\n💬 COMMENT your favorite track\n🔔 SUBSCRIBE and turn on notifications for more Tech House music!\n\n━━━━━━━━━━━━━━━━━━━━━━\n\n📌 Follow & Support DROVYX\nSubscribe for regular Tech House mixes, DJ sets, underground sounds, and electronic music.\n\n© DROVYX TECH HOUSE\n\n━━━━━━━━━━━━━━━━━━━━━━\n\n#DROVYX #TechHouse #HouseMusic #EDM #DJMix #ElectronicMusic #DeepHouse #Techno #ClubMusic #DanceMusic",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-13T23:00:34Z",
-      "url": "https://www.youtube.com/watch?v=lt2T39osiUQ",
-      "duration": "PT1H33M6S",
-      "embeddable": true,
-      "searchQueries": [
-        "tech house deep house new music"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 1,
-          "likes": 1,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 1,
-          "likes": 1,
-          "comments": 0
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 261,
+          "likes": 6,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -2653,6 +3087,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 2,
           "likes": 1,
           "comments": 0
@@ -2700,6 +3140,12 @@
           "views": 772,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 778,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2736,6 +3182,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 37,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 38,
           "likes": 3,
           "comments": 0
         }
@@ -2776,6 +3228,12 @@
           "views": 98,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 175,
+          "likes": 5,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -2811,6 +3269,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -2852,6 +3316,12 @@
           "views": 16,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 19,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -2887,6 +3357,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 8,
           "likes": 0,
           "comments": 0
@@ -2940,6 +3416,12 @@
           "views": 2209,
           "likes": 61,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2546,
+          "likes": 66,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -2970,6 +3452,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 87,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 88,
           "likes": 2,
           "comments": 0
         }
@@ -3016,6 +3504,12 @@
           "views": 77,
           "likes": 4,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 78,
+          "likes": 4,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -3054,44 +3548,12 @@
           "views": 27,
           "likes": 3,
           "comments": 1
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "0YZlRF4pOV0",
-      "manualSubmission": false,
-      "title": "let me know where you're from #melodichouse #housemusic #electronicmusic",
-      "channel": "Charliminal",
-      "channelId": "UCaAKng1tITC_1DvKxGeCX6Q",
-      "description": "",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-13T21:05:44Z",
-      "url": "https://www.youtube.com/watch?v=0YZlRF4pOV0",
-      "duration": "PT35S",
-      "embeddable": true,
-      "searchQueries": [
-        "melodic house new release"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T08:19:32.835442+00:00",
-          "views": 770,
-          "likes": 8,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 783,
-          "likes": 9,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 784,
-          "likes": 9,
-          "comments": 0
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 33,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3129,6 +3591,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1269,
           "likes": 23,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1529,
+          "likes": 27,
           "comments": 0
         }
       ],
@@ -3168,6 +3636,12 @@
           "views": 20,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 20,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3200,6 +3674,38 @@
           "views": 63,
           "likes": 6,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 86,
+          "likes": 7,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "T2KaRuzR5cc",
+      "manualSubmission": false,
+      "title": "90도 넘는 컴퓨터를 물로 식히는 진짜 원리",
+      "channel": "잠깐궁금",
+      "channelId": "UC9Vv38qdd_pbF0uDyfpMSZA",
+      "description": "90도 넘는 컴퓨터를 물로 식히는 진짜 원리\n\n섭씨 90도를 넘나드는 뜨거운 컴퓨터 중앙 처리 장치 위에서 방수 격벽 너머의 자석 모터가 냉각수를 순환시키며 라디에이터 팬으로 열을 식히는 수냉 쿨러 원리를 정리했습니다.\n\n여러분은 어떻게 생각하십니까?\n\n#수냉쿨러 #컴퓨터원리 #잠깐궁금",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-13T21:00:21Z",
+      "url": "https://www.youtube.com/watch?v=T2KaRuzR5cc",
+      "duration": "PT37S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Central Processing Unit\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 64,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3244,6 +3750,12 @@
           "views": 2674,
           "likes": 384,
           "comments": 21
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2887,
+          "likes": 417,
+          "comments": 22
         }
       ],
       "releaseDateVerified": false,
@@ -3288,6 +3800,12 @@
           "views": 69817,
           "likes": 1206,
           "comments": 18
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 70585,
+          "likes": 1221,
+          "comments": 18
         }
       ],
       "releaseDateVerified": false,
@@ -3326,50 +3844,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "fJenBz2Du6o",
-      "manualSubmission": false,
-      "title": "White Christmas Cover Raw + Vibrato (sung as low as I can) pt. 2 #cover #singing #christmas",
-      "channel": "Erin-Nicole",
-      "channelId": "UCJLU3jyysvLHE4lmjoEdH3Q",
-      "description": "",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-13T20:43:52Z",
-      "url": "https://www.youtube.com/watch?v=fJenBz2Du6o",
-      "duration": "PT17S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"RAW\" new release"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T04:52:00.920414+00:00",
-          "views": 763,
-          "likes": 7,
-          "comments": 2
         },
         {
-          "measuredAt": "2026-12-14T08:19:32.835442+00:00",
-          "views": 766,
-          "likes": 7,
-          "comments": 2
-        },
-        {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 766,
-          "likes": 7,
-          "comments": 2
-        },
-        {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 770,
-          "likes": 8,
-          "comments": 2
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3414,6 +3894,12 @@
           "views": 1056,
           "likes": 10,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1068,
+          "likes": 10,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3452,6 +3938,12 @@
           "views": 883,
           "likes": 15,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 905,
+          "likes": 16,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -3487,6 +3979,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -3534,6 +4032,12 @@
           "views": 8,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3576,6 +4080,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 315,
+          "likes": 7,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 337,
           "likes": 7,
           "comments": 1
         }
@@ -3622,6 +4132,12 @@
           "views": 38,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 71,
+          "likes": 7,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3666,6 +4182,12 @@
           "views": 328,
           "likes": 9,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 341,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3702,6 +4224,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 389,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 392,
           "likes": 6,
           "comments": 0
         }
@@ -3742,6 +4270,12 @@
           "views": 49,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 49,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3774,6 +4308,12 @@
           "views": 12133,
           "likes": 106,
           "comments": 7
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 15269,
+          "likes": 121,
+          "comments": 8
         }
       ],
       "releaseDateVerified": false,
@@ -3810,6 +4350,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 34,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 33,
           "likes": 2,
           "comments": 0
         }
@@ -3862,6 +4408,12 @@
           "views": 13,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3900,6 +4452,12 @@
           "views": 124,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 124,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -3923,6 +4481,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 3,
           "likes": 0,
           "comments": 0
@@ -3971,6 +4535,12 @@
           "views": 8,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4012,6 +4582,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 29,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 29,
           "likes": 3,
           "comments": 0
@@ -4059,6 +4635,12 @@
           "views": 693,
           "likes": 8,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 681,
+          "likes": 8,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4103,6 +4685,12 @@
           "views": 84,
           "likes": 1,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 88,
+          "likes": 1,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -4141,6 +4729,12 @@
           "views": 350,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 356,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4177,6 +4771,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 11,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 11,
           "likes": 0,
           "comments": 0
@@ -4224,6 +4824,12 @@
           "views": 408,
           "likes": 31,
           "comments": 13
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 456,
+          "likes": 32,
+          "comments": 13
         }
       ],
       "releaseDateVerified": false,
@@ -4265,6 +4871,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 71,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 71,
           "likes": 1,
           "comments": 0
@@ -4312,6 +4924,12 @@
           "views": 44,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 50,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4343,6 +4961,10 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 69
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 69
         }
       ],
@@ -4388,6 +5010,12 @@
           "views": 1517,
           "likes": 38,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1593,
+          "likes": 40,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -4432,6 +5060,12 @@
           "views": 33175,
           "likes": 364,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 33726,
+          "likes": 376,
+          "comments": 10
         }
       ],
       "releaseDateVerified": false,
@@ -4470,6 +5104,12 @@
           "views": 958,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 959,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4500,6 +5140,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 8,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 11,
           "likes": 1,
           "comments": 0
         }
@@ -4546,6 +5192,12 @@
           "views": 1340,
           "likes": 35,
           "comments": 6
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1344,
+          "likes": 36,
+          "comments": 6
         }
       ],
       "releaseDateVerified": false,
@@ -4576,6 +5228,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 136,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 153,
           "likes": 2,
           "comments": 0
         }
@@ -4622,6 +5280,12 @@
           "views": 22,
           "likes": 0,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 25,
+          "likes": 0,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -4664,6 +5328,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 31,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 40,
           "likes": 0,
           "comments": 0
         }
@@ -4710,6 +5380,12 @@
           "views": 1056,
           "likes": 10,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1056,
+          "likes": 10,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4753,6 +5429,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 30822,
           "likes": 1170,
+          "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 31688,
+          "likes": 1203,
           "comments": 9
         }
       ],
@@ -4804,6 +5486,12 @@
           "views": 71,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 79,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4834,6 +5522,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 79,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 85,
           "likes": 1,
           "comments": 0
         }
@@ -4874,6 +5568,12 @@
           "views": 20,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 19,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -4904,6 +5604,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 138,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 140,
           "likes": 0,
           "comments": 0
         }
@@ -4938,6 +5644,12 @@
           "views": 422,
           "likes": 17,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 423,
+          "likes": 18,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -4970,6 +5682,12 @@
           "views": 1790,
           "likes": 49,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2042,
+          "likes": 56,
+          "comments": 6
         }
       ],
       "releaseDateVerified": false,
@@ -5011,6 +5729,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 295,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 295,
           "likes": 5,
           "comments": 0
@@ -5064,6 +5788,12 @@
           "views": 94,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 98,
+          "likes": 2,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5108,6 +5838,12 @@
           "views": 4006,
           "likes": 42,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 4457,
+          "likes": 47,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -5149,6 +5885,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -5195,6 +5937,11 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "comments": 0
         }
@@ -5247,6 +5994,12 @@
           "views": 2,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5291,6 +6044,12 @@
           "views": 1049,
           "likes": 35,
           "comments": 5
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1114,
+          "likes": 37,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -5332,6 +6091,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 1187,
+          "likes": 12,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 1187,
           "likes": 12,
           "comments": 0
@@ -5385,6 +6150,12 @@
           "views": 12,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5422,6 +6193,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 929,
           "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 932,
+          "likes": 7,
           "comments": 0
         }
       ],
@@ -5465,6 +6242,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1367,
+          "likes": 11,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1382,
           "likes": 11,
           "comments": 0
         }
@@ -5511,6 +6294,12 @@
           "views": 23157,
           "likes": 678,
           "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 23683,
+          "likes": 695,
+          "comments": 10
         }
       ],
       "releaseDateVerified": false,
@@ -5561,6 +6350,12 @@
           "views": 1991,
           "likes": 37,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2075,
+          "likes": 38,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -5584,6 +6379,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 102,
+          "likes": 4,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 102,
           "likes": 4,
           "comments": 0
@@ -5631,6 +6432,12 @@
           "views": 12,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 12,
+          "likes": 3,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -5681,6 +6488,12 @@
           "views": 14,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 15,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5722,6 +6535,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 1060,
+          "likes": 12,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 1060,
           "likes": 12,
           "comments": 0
@@ -5775,6 +6594,12 @@
           "views": 35,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 35,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5819,6 +6644,12 @@
           "views": 866,
           "likes": 11,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 879,
+          "likes": 13,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -5862,6 +6693,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1232,
           "likes": 81,
+          "comments": 13
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1287,
+          "likes": 82,
           "comments": 13
         }
       ],
@@ -5911,6 +6748,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 41,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 44,
           "likes": 2,
           "comments": 0
         }
@@ -5963,6 +6806,12 @@
           "views": 67,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 69,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6013,6 +6862,12 @@
           "views": 2,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6057,6 +6912,12 @@
           "views": 7992,
           "likes": 173,
           "comments": 7
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 8850,
+          "likes": 180,
+          "comments": 7
         }
       ],
       "releaseDateVerified": false,
@@ -6094,6 +6955,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1358,
           "likes": 32,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1451,
+          "likes": 33,
           "comments": 0
         }
       ],
@@ -6137,6 +7004,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 254,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 257,
           "likes": 3,
           "comments": 0
         }
@@ -6183,6 +7056,12 @@
           "views": 1481,
           "likes": 42,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1514,
+          "likes": 42,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6224,6 +7103,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 1419,
+          "likes": 19,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 1419,
           "likes": 19,
           "comments": 0
@@ -6271,6 +7156,12 @@
           "views": 23994,
           "likes": 475,
           "comments": 41
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 26294,
+          "likes": 499,
+          "comments": 44
         }
       ],
       "releaseDateVerified": false,
@@ -6318,6 +7209,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 11,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 11,
           "likes": 1,
           "comments": 0
@@ -6371,6 +7268,12 @@
           "views": 27,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 32,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6405,6 +7308,11 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 260,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 278,
           "comments": 1
         }
       ],
@@ -6441,6 +7349,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -6482,6 +7396,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6520,6 +7440,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6543,6 +7469,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 16,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 16,
           "likes": 0,
           "comments": 0
@@ -6570,6 +7502,11 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 8,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 7,
           "comments": 1
         }
       ],
@@ -6621,6 +7558,12 @@
           "views": 65,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 66,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6657,6 +7600,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 27,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 28,
           "likes": 2,
           "comments": 0
         }
@@ -6697,6 +7646,12 @@
           "views": 3329,
           "likes": 29,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3464,
+          "likes": 31,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -6732,6 +7687,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -6778,6 +7739,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 528,
           "likes": 29,
+          "comments": 4
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 537,
+          "likes": 30,
           "comments": 4
         }
       ],
@@ -6829,6 +7796,12 @@
           "views": 1,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6864,6 +7837,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 1218,
+          "likes": 17,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 1218,
           "likes": 17,
           "comments": 0
@@ -6905,6 +7884,12 @@
           "views": 23,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 24,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -6940,6 +7925,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 11,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 11,
           "likes": 1,
           "comments": 0
@@ -6984,6 +7975,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 88,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 88,
           "likes": 0,
           "comments": 0
@@ -7037,6 +8034,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7081,6 +8084,12 @@
           "views": 574,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 586,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7119,6 +8128,12 @@
           "views": 317,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 317,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -7149,6 +8164,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1071,
+          "likes": 81,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1093,
           "likes": 81,
           "comments": 3
         }
@@ -7189,6 +8210,38 @@
           "views": 1,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2,
+          "likes": 1,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "58MFsSq_9iU",
+      "manualSubmission": false,
+      "title": "Mote ‘round my bunker",
+      "channel": "1829K - Topic",
+      "channelId": "UCiY3B_v2Xi2ZrFfMqHsANHQ",
+      "description": "Provided to YouTube by DistroKid\n\nMote ‘round my bunker · 1829K\n\nAltered Form\n\n℗ Scum Trap Records\n\nReleased on: 2026-12-13\n\nMastering Engineer: 1829K\nStudio Producer: 1829K\nSynthesizer: 1829K\n\nAuto-generated by YouTube.",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-12T20:01:29Z",
+      "url": "https://www.youtube.com/watch?v=58MFsSq_9iU",
+      "duration": "PT1M27S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Bunker Records\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7225,6 +8278,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 50,
+          "likes": 3,
+          "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 52,
           "likes": 3,
           "comments": 2
         }
@@ -7271,6 +8330,12 @@
           "views": 868,
           "likes": 37,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 880,
+          "likes": 37,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -7315,6 +8380,12 @@
           "views": 484,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 490,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7350,6 +8421,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -7389,6 +8466,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 561,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 554,
           "likes": 2,
           "comments": 0
         }
@@ -7434,6 +8517,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 15957,
           "likes": 183,
+          "comments": 21
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 16483,
+          "likes": 184,
           "comments": 21
         }
       ],
@@ -7485,6 +8574,12 @@
           "views": 593,
           "likes": 8,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 643,
+          "likes": 8,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -7528,6 +8623,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 4989,
           "likes": 84,
+          "comments": 21
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 5124,
+          "likes": 85,
           "comments": 21
         }
       ],
@@ -7579,6 +8680,12 @@
           "views": 5,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 5,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7617,6 +8724,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7652,6 +8765,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -7705,6 +8824,12 @@
           "views": 121,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 127,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7740,6 +8865,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 135,
+          "likes": 3,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 135,
           "likes": 3,
           "comments": 0
@@ -7781,6 +8912,12 @@
           "views": 16145,
           "likes": 414,
           "comments": 54
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 16447,
+          "likes": 419,
+          "comments": 54
         }
       ],
       "releaseDateVerified": false,
@@ -7804,6 +8941,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 25,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 25,
           "likes": 0,
           "comments": 0
@@ -7833,6 +8976,12 @@
           "views": 18,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 18,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7859,6 +9008,12 @@
           "views": 13,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 14,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7882,6 +9037,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 10,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 10,
           "likes": 0,
           "comments": 0
@@ -7911,6 +9072,12 @@
           "views": 9,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 9,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7934,6 +9101,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 30,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 30,
           "likes": 0,
           "comments": 0
@@ -7963,6 +9136,12 @@
           "views": 8,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -7986,6 +9165,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 7,
           "likes": 0,
           "comments": 0
@@ -8015,6 +9200,12 @@
           "views": 8,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8038,6 +9229,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 4,
           "likes": 0,
           "comments": 0
@@ -8067,6 +9264,12 @@
           "views": 7,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 7,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8090,6 +9293,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 17,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 17,
           "likes": 1,
           "comments": 0
@@ -8119,6 +9328,12 @@
           "views": 12,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 12,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8142,6 +9357,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 13,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 13,
           "likes": 0,
           "comments": 0
@@ -8195,6 +9416,12 @@
           "views": 14,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 15,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8230,6 +9457,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 74,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 74,
           "likes": 3,
           "comments": 1
@@ -8277,6 +9510,12 @@
           "views": 708,
           "likes": 14,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 723,
+          "likes": 14,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -8320,6 +9559,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 842,
           "likes": 22,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 901,
+          "likes": 23,
           "comments": 0
         }
       ],
@@ -8371,6 +9616,12 @@
           "views": 164,
           "likes": 13,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 166,
+          "likes": 13,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8409,6 +9660,12 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8433,6 +9690,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 496,
+          "likes": 11,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 497,
           "likes": 11,
           "comments": 1
         }
@@ -8485,6 +9748,12 @@
           "views": 161,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 162,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8529,6 +9798,12 @@
           "views": 87,
           "likes": 5,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 87,
+          "likes": 5,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -8552,6 +9827,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 319,
+          "likes": 14,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 319,
           "likes": 14,
           "comments": 0
@@ -8605,6 +9886,12 @@
           "views": 43,
           "likes": 5,
           "comments": 7
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 43,
+          "likes": 5,
+          "comments": 7
         }
       ],
       "releaseDateVerified": false,
@@ -8655,6 +9942,12 @@
           "views": 66,
           "likes": 3,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 66,
+          "likes": 3,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -8693,6 +9986,12 @@
           "views": 1935,
           "likes": 27,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1970,
+          "likes": 27,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8719,6 +10018,12 @@
           "views": 102,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 106,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8742,6 +10047,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 12,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 12,
           "likes": 0,
           "comments": 1
@@ -8795,6 +10106,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8842,6 +10159,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -8895,6 +10218,12 @@
           "views": 6,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -8942,6 +10271,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -8995,6 +10330,12 @@
           "views": 33,
           "likes": 0,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 35,
+          "likes": 0,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -9033,6 +10374,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9068,6 +10415,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -9121,6 +10474,12 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9171,6 +10530,12 @@
           "views": 133,
           "likes": 5,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 137,
+          "likes": 5,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -9214,6 +10579,11 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 32,
+          "likes": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 32,
           "likes": 1
         }
@@ -9263,6 +10633,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -9316,6 +10692,12 @@
           "views": 6,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9363,6 +10745,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 8,
           "likes": 0,
           "comments": 0
@@ -9416,6 +10804,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9463,6 +10857,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 1,
           "likes": 0,
           "comments": 0
@@ -9516,6 +10916,12 @@
           "views": 59,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 59,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9551,6 +10957,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 109,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 109,
           "likes": 2,
           "comments": 0
@@ -9604,6 +11016,12 @@
           "views": 6,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9654,6 +11072,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9689,6 +11113,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 3,
           "likes": 0,
           "comments": 0
@@ -9730,6 +11160,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9753,6 +11189,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 5,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 5,
           "likes": 2,
           "comments": 0
@@ -9782,6 +11224,12 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -9808,6 +11256,38 @@
           "views": 363,
           "likes": 5,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 364,
+          "likes": 5,
+          "comments": 1
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "idLVpoLmMB4",
+      "manualSubmission": false,
+      "title": "Lets build a Budget PC in a shoebox!        #budget  #diy #diybuild #pchardware  #vans #vansskate",
+      "channel": "deadmans archive",
+      "channelId": "UCbhWEjj_YPGbIA3M75DclXg",
+      "description": "• Mini Itx ASUS H110-PLUS Motherboard\n•Crucial 8GB DDR4 3200MHz RAM\n•Kingston 256GB SATA SSD\n•500W SFX Power Supply (Brand Unknown)\n•NVIDIA 750 GTX Graphics Card (2GB GDDR5)\n•HDD Mounting Brackets",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-10T18:25:04Z",
+      "url": "https://www.youtube.com/watch?v=idLVpoLmMB4",
+      "duration": "PT45S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Central Processing Unit\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 879,
+          "likes": 9,
+          "comments": 2
         }
       ],
       "releaseDateVerified": false,
@@ -9850,6 +11330,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 805,
+          "likes": 12,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 810,
           "likes": 12,
           "comments": 0
         }
@@ -9896,6 +11382,12 @@
           "views": 3006,
           "likes": 83,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3035,
+          "likes": 84,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -9938,6 +11430,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 257,
+          "likes": 7,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 259,
           "likes": 7,
           "comments": 0
         }
@@ -9984,6 +11482,38 @@
           "views": 124,
           "likes": 8,
           "comments": 2
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 124,
+          "likes": 8,
+          "comments": 2
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "nkbh1FYFKpo",
+      "manualSubmission": false,
+      "title": "this was the 1st part fixing the pins of ryzen 5 processor.  #amd #ryzen #fixing #shorts",
+      "channel": "KhangKhing ",
+      "channelId": "UC-Bjm8DEjtOjr8-o5gh_edA",
+      "description": "",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-10T12:33:05Z",
+      "url": "https://www.youtube.com/watch?v=nkbh1FYFKpo",
+      "duration": "PT3M1S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Central Processing Unit\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 8,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10007,6 +11537,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 91,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 91,
           "likes": 0,
           "comments": 0
@@ -10054,6 +11590,12 @@
           "views": 360,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 366,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10095,6 +11637,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 64,
+          "likes": 6,
+          "comments": 9
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 64,
           "likes": 6,
           "comments": 9
@@ -10142,6 +11690,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10168,6 +11722,12 @@
           "views": 14,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 14,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10191,6 +11751,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 16,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 16,
           "likes": 1,
           "comments": 0
@@ -10232,32 +11798,12 @@
           "views": 3363,
           "likes": 70,
           "comments": 5
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "7w4qzaHhmXo",
-      "manualSubmission": false,
-      "title": "Elkin, A.Ni - Underground Resistance (Original Mix) Asia Experience",
-      "channel": "UndeRhythm",
-      "channelId": "UC194eCcbpr4vYUQfDnAfKCQ",
-      "description": "Underground Resistance\nElkin, A.Ni\nData di uscita 2026-12-05\nEtichetta Asia Experience\n\nBUY FROM https://www.beatport.com/it/release/underground-resistance/7684540\n\nSUPPORT \n\nUndeRhythm\nInstagram:  https://www.instagram.com/underhythm/\nSoundcloud: https://on.soundcloud.com/YWLJAaR8WGfSe8YFez\n\nAsia Experience\nBEATPORT https://www.beatport.com/label/asia-experience/127337",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-10T09:30:21Z",
-      "url": "https://www.youtube.com/watch?v=7w4qzaHhmXo",
-      "duration": "PT7M41S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"Underground Resistance\" new release"
-      ],
-      "metricsHistory": [
+        },
         {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 159,
-          "likes": 6,
-          "comments": 0
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3363,
+          "likes": 70,
+          "comments": 5
         }
       ],
       "releaseDateVerified": false,
@@ -10282,6 +11828,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 54,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 55,
           "likes": 0,
           "comments": 0
         }
@@ -10322,6 +11874,12 @@
           "views": 99,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 99,
+          "likes": 2,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10358,6 +11916,10 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 111
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 112
         }
       ],
       "releaseDateVerified": false,
@@ -10381,6 +11943,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 22,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 22,
           "likes": 2,
           "comments": 0
@@ -10422,6 +11990,12 @@
           "views": 672,
           "likes": 6,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 672,
+          "likes": 6,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10458,6 +12032,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 703,
+          "likes": 6,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 705,
           "likes": 6,
           "comments": 0
         }
@@ -10498,6 +12078,12 @@
           "views": 1065,
           "likes": 12,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1066,
+          "likes": 12,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10534,6 +12120,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 7538,
+          "likes": 16,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 7800,
           "likes": 16,
           "comments": 1
         }
@@ -10573,6 +12165,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 31475,
           "likes": 272,
+          "comments": 42
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 32485,
+          "likes": 273,
           "comments": 42
         }
       ],
@@ -10616,6 +12214,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 101,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 102,
           "likes": 3,
           "comments": 1
         }
@@ -10662,6 +12266,12 @@
           "views": 87,
           "likes": 2,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 87,
+          "likes": 2,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -10691,6 +12301,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 276,
+          "likes": 32,
+          "comments": 26
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 276,
           "likes": 32,
           "comments": 26
@@ -10726,6 +12342,12 @@
           "views": 339,
           "likes": 20,
           "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 341,
+          "likes": 20,
+          "comments": 3
         }
       ],
       "releaseDateVerified": false,
@@ -10755,6 +12377,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 380,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 380,
           "likes": 2,
           "comments": 0
@@ -10802,6 +12430,12 @@
           "views": 568,
           "likes": 11,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 572,
+          "likes": 11,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10846,6 +12480,12 @@
           "views": 7,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 7,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -10869,6 +12509,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 901,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 901,
           "likes": 1,
           "comments": 0
@@ -10898,44 +12544,12 @@
           "views": 228,
           "likes": 12,
           "comments": 10
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "CLoYVU7eCaw",
-      "manualSubmission": false,
-      "title": "Since When Did Raving Become So Serious?",
-      "channel": "Schwein Factory",
-      "channelId": "UCMEboSC5DPmPZYfuv_143ww",
-      "description": "Lola Cerise brings her genre-defying Neo Rave and Hard Dance identity to Teletech Bristol at The Prospect Building, United Kingdom, on \n 2026.\n\nFrench electronic music meets British warehouse rave culture, where musical intensity doesn’t have to come at the expense of personality.\n\nReturning to Bristol after a sold-out edition at The Underground, Teletech presented its biggest show in the city to date. The event brought together Restricted, JOWI, BØĘRY, Lola Cerise and LYRAAA, alongside a second area presented by Beatport.\n\nOriginally from France and based in Paris, Lola Cerise has developed an unconventional artistic identity that moves between fast techno, Hard Trance, Acid, Hard Bounce and psychedelic influences. Her releases on ARTCORE and GOTEC Label reflect an approach to electronic music that values experimentation over rigid genre boundaries.\n\nAs the international rave scene continues to evolve, the distinction between Techno, Neo Rave and Hard Dance becomes an increasingly interesting subject. Some listeners defend traditional musical structures, while others welcome the playful energy and creative freedom of contemporary productions.\n\nPerhaps the most interesting question isn’t how hard electronic music can become, but how much personality it can retain along the way.\n\nFrom the French underground scene to Bristol’s warehouse culture, this performance represents another perspective on what modern rave music can be.\n\nWhen did raving become so serious?\n\nSCHWEIN FACTORY — Too fast for the mainstream. 🐷\n\n#LolaCerise #Teletech #NeoRave #HardDance #HardTechno #HardBounce #HardTrance #BristolTechno #UKRave #FrenchTechno #UndergroundTechno #TheProspectBuilding #Gotec #RaveCulture #IDontCareIfItBurns #TechnoMusic #electronicmusic",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-09T13:55:14Z",
-      "url": "https://www.youtube.com/watch?v=CLoYVU7eCaw",
-      "duration": "PT16S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"Teletech\" new release"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T08:19:32.835442+00:00",
-          "views": 2478,
-          "likes": 52,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 2488,
-          "likes": 52,
-          "comments": 0
-        },
-        {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 2499,
-          "likes": 52,
-          "comments": 0
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 228,
+          "likes": 12,
+          "comments": 10
         }
       ],
       "releaseDateVerified": false,
@@ -10966,6 +12580,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 1321,
+          "likes": 20,
+          "comments": 3
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1323,
           "likes": 20,
           "comments": 3
         }
@@ -11012,6 +12632,12 @@
           "views": 728,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 730,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11054,6 +12680,12 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 524,
+          "likes": 18,
+          "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 528,
           "likes": 18,
           "comments": 1
         }
@@ -11100,6 +12732,12 @@
           "views": 230,
           "likes": 2,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 230,
+          "likes": 3,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11123,6 +12761,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 3,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 3,
           "likes": 0,
           "comments": 0
@@ -11170,6 +12814,12 @@
           "views": 244,
           "likes": 4,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 244,
+          "likes": 4,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11193,6 +12843,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 78,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 78,
           "likes": 2,
           "comments": 0
@@ -11231,6 +12887,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 6,
           "likes": 0,
           "comments": 0
@@ -11274,6 +12936,11 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 859,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 862,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11312,6 +12979,12 @@
           "views": 84,
           "likes": 3,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 84,
+          "likes": 3,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11335,6 +13008,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 24,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 24,
           "likes": 1,
           "comments": 0
@@ -11382,6 +13061,12 @@
           "views": 168,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 168,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11426,6 +13111,12 @@
           "views": 2863,
           "likes": 54,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 2891,
+          "likes": 54,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11464,6 +13155,38 @@
           "views": 1314,
           "likes": 3,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1315,
+          "likes": 3,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "eHMcEXjlo2g",
+      "manualSubmission": false,
+      "title": "🔥JUNGLE HARDCORE🔥 to mash up ya brain!!! 🔥1993-2026🔥",
+      "channel": "Hackney Sub Station",
+      "channelId": "UC-ZfR6k0tqSFl7MUjr4eDQA",
+      "description": "Underground jungle hardcore from 93 to the present day - Mixed down as the lord intended on Technics 1210s in the bunker building. Brain mashing adventure through the style.\n\n01 Fez The Kid & BRUK – Drifting Through The Mist • Rupture LDN | 2026\n02 Skan - Not Sorry • 24 Karat | 1994\n03 Cool Hand Flex – Hey Yeah • U No Dat | 1993\n04 Badd 102 – All Crew • Unatural Light | 1993\n05 2 Bad Mice – Mass Confusion (Rufige Kru Remix) • Moving Shadow | 1993\n06 Shogun Assassin – Demons Of The Dark (Part One) • Entity Records | 1993\n07 DJ Peshay – Warning • Reinforced Records | 1993\n08 Sacred – Bionics • Pursuit Records | 1994\n09 Wax Doctor – The Saint (Simon Templar Mix) • Reinforced Records | 1994\n10 Vertigo – Chemical Warfare • Underworld Vinyl | 1994\n11 Dillinja – Majestic B-Line (B1) • Deadly Vinyl | 1993\n12 Body Snatch – The Strength (Neuro Quest Mix) • Big City Records | 1993\n13 Kemistry & Storm – Signature • Reinforced Records | 1994\n14 Warped Kore – Smokin' (The Teacher) • White House Records | 1993\n15 Lick Back Organisation – Manic Musik • Suburban Base Records | 1994\n16 DJ Phantasy – Yeah, Roll Da Beats • Liquid Wax Recordings | 1993\n17 Orca – SpaceTek (Unreleased Mix) • Deep Jungle | 2024\n18 Foul Play – Being With You (Foul Play Remix) • Moving Shadow | 1994\n19 Simon Bassline Smith – Girls • Deep Jungle | 1994/2019\n20 Fez The Kid & BRUK – Original Secret • Rupture LDN | 2026\n21 Deadly D – Run Tingz • Flex Records | 1995\n22 Kool Crew 94.5FM – Junglist Massive • Soapbar | 1993\n23 DJ Massive – Final Conflict • Conqueror Records | 1995\n24 Fallen Angels – Hello Lover (Desired State Remix) • IQ Records | 1994\n25 Fez The Kid – Landing Zone • Creative Wax | 2026\n26 Flex Luthor – Appreciate • 7th Storey Projects | 2021\n27 Berty B & Dillinja – Lion Heart • Lion Heart | 1994\n\n#OldSkoolJungle #DarksideJungle #JungleHardcore",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-08T18:16:08Z",
+      "url": "https://www.youtube.com/watch?v=eHMcEXjlo2g",
+      "duration": "PT1H53M28S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Bunker Records\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 179,
+          "likes": 9,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11487,6 +13210,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 167,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 167,
           "likes": 5,
           "comments": 0
@@ -11534,6 +13263,12 @@
           "views": 1652,
           "likes": 35,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1661,
+          "likes": 35,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11572,6 +13307,12 @@
           "views": 6000,
           "likes": 283,
           "comments": 27
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 6078,
+          "likes": 286,
+          "comments": 28
         }
       ],
       "releaseDateVerified": false,
@@ -11610,6 +13351,12 @@
           "views": 136,
           "likes": 5,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 136,
+          "likes": 5,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11634,6 +13381,38 @@
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 20,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 20,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "mop30At3QBI",
+      "manualSubmission": false,
+      "title": "Computer architecture - Smart architectures - lecture 10b - Charles Fox -  University of Lincoln",
+      "channel": "Charles Fox",
+      "channelId": "UC_e0_9AADTucBIe_e4GOx_Q",
+      "description": "",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-08T14:13:27Z",
+      "url": "https://www.youtube.com/watch?v=mop30At3QBI",
+      "duration": "PT39M23S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Central Processing Unit\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 92,
           "likes": 0,
           "comments": 0
         }
@@ -11662,6 +13441,38 @@
           "views": 9102,
           "likes": 200,
           "comments": 26
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 9129,
+          "likes": 200,
+          "comments": 26
+        }
+      ],
+      "releaseDateVerified": false,
+      "fullPlaybackVerified": false
+    },
+    {
+      "id": "GIY6Ig7NBhg",
+      "manualSubmission": false,
+      "title": "DSPplug Envisions The Most Powerful CPU in History",
+      "channel": "DSPplug",
+      "channelId": "UCkAgjbF7DKihNa2Ur442kzQ",
+      "description": "3k tech / colour explanation:\nhttps://youtu.be/sPGB_16HsBs?si=C7QVRAuA6vtA_1zk\n\nhard drive colour storage broader explanation:\nhttps://youtu.be/Ia9UsZhkS8E?si=iDrtSm-1-INYsm2A\n\nmultiplication with divide:\nhttps://youtu.be/z3Amq4UAJSo?si=mJao7yQgpR2Xw-8Z\n\na better real time clock:\nhttps://youtu.be/lxBk0vNhRBM?si=hiPVuyTau3NoMS9M\n\nin the way of a real time clock, is there not a tiny piece of paper with a chemical on it which serves a conventional hard drive to calculate how long it will take for a cluster to decay and fail ultimately? It uses a kind of alkaline, made like a gem. I wonder if the timing of it cannot be recreated with a tiny power source for protected items - and for the hard drive, the only source of control to be shielded from IR. It may be that people have tech to exploit it, just like picks for doors.\n\nThe sooner we get chip guns off the streets the better but one cannot dismiss that one of the wireless routines such as NFC have a similar capability.\n\nTerrorists could exploit it so Asia will of course some oblige with safeguards. Surely they can and profit from the older chip style.\n\nI REMIND the chips are popular in space and might be useful for the space pivots and other space stuff. Ideal for space and they are priced better for that scheme.\n\nIf the processor never needs to flop, it never needs to draw power.\n\nexplaining colours and how that relates to memory:\nhttps://youtu.be/Xt_jRseBYZo?si=-hn7qmIBrqbRy4BR\n\nI've made history and designed the fastest computer ever envisioned. As long as the division and multiplication are perfectly balanced then there is a much simpler circuit required also.\n\nA perfect slice of pie for you from I.\n\nEither way you slice that pie you see. All they need do is gun existing PC's with the orange beam to make an even more powerful computer still, this mean even refurbished old PC's will be worth a fortune!\n\nHere is the same concept regarding internet speed, but please see the 3k tech now video to better understand changing data into multidimensional arrays and then finally into a mere number which can then be quantified to a shorter hex number:\nhttps://youtu.be/8SMtLT5piso?si=SZeKRtkseKd5vp0z\n\nUltimately however, lately everything I've been doing has something to do with the Stargate project (a Utopian project that would likely make a lot of money\n[especially in the way of a contest utilizing academic teams in the form of a worldwide tourney competition reality show]):\nhttps://youtube.com/playlist?list=PLG0k8s",
+      "containsSyntheticMedia": false,
+      "publishedAt": "2026-12-08T12:06:21Z",
+      "url": "https://www.youtube.com/watch?v=GIY6Ig7NBhg",
+      "duration": "PT10M24S",
+      "embeddable": true,
+      "searchQueries": [
+        "\"Central Processing Unit\" new release"
+      ],
+      "metricsHistory": [
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1106,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11703,6 +13514,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 2,
           "likes": 0,
           "comments": 0
@@ -11750,6 +13567,12 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11785,6 +13608,12 @@
         },
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -11832,6 +13661,12 @@
           "views": 98,
           "likes": 5,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 98,
+          "likes": 5,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11870,6 +13705,12 @@
           "views": 11,
           "likes": 0,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 11,
+          "likes": 0,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -11896,6 +13737,12 @@
           "views": 3271,
           "likes": 137,
           "comments": 10
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 3275,
+          "likes": 137,
+          "comments": 10
         }
       ],
       "releaseDateVerified": false,
@@ -11919,6 +13766,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 24,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 24,
           "likes": 1,
           "comments": 0
@@ -11948,6 +13801,12 @@
           "views": 14,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 14,
+          "likes": 1,
+          "comments": 0
         }
       ],
       "releaseDateVerified": false,
@@ -11971,6 +13830,12 @@
       "metricsHistory": [
         {
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
+          "views": 68,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
           "views": 68,
           "likes": 1,
           "comments": 0
@@ -12012,6 +13877,12 @@
           "views": 1318,
           "likes": 15,
           "comments": 1
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 1318,
+          "likes": 15,
+          "comments": 1
         }
       ],
       "releaseDateVerified": false,
@@ -12038,76 +13909,12 @@
           "views": 50,
           "likes": 1,
           "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "ufryOa6vhPA",
-      "manualSubmission": false,
-      "title": "Corridos Tumbados Records - Heridas con dolor sad boy (Lyrics)",
-      "channel": "Dusk Cloud",
-      "channelId": "UChsWQd8wbnMumi-NOEGzVhQ",
-      "description": "",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-07T16:31:21Z",
-      "url": "https://www.youtube.com/watch?v=ufryOa6vhPA",
-      "duration": "PT3M26S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"Dusk Records\" new release"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T08:19:32.835442+00:00",
-          "views": 7,
-          "likes": 1,
-          "comments": 0
         },
         {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 7,
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 50,
           "likes": 1,
           "comments": 0
-        },
-        {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 7,
-          "likes": 1,
-          "comments": 0
-        }
-      ],
-      "releaseDateVerified": false,
-      "fullPlaybackVerified": false
-    },
-    {
-      "id": "6PgVzYHWmq0",
-      "manualSubmission": false,
-      "title": "Paul Kalkbrenner-Since 1977🎛️Dubfire & Oliver Huntemann-Amor (Devoción Mix)",
-      "channel": "HAMMI ",
-      "channelId": "UCtA_2L68qpzH4pqrX8EevfQ",
-      "description": "Smooth transition bridging classic minimal/techno roots with driving modern techno 🔥🎧\n\nTracks in this mix:\n1️⃣ Paul Kalkbrenner – \"Since 77\" (from the album *Self*)\n• Label: BPitch Control | Released: March 1, 2004\n• About the producer: Berlin electronic icon Paul Kalkbrenner brings his signature emotional depth, crisp percussion, and hypnotic groove that helped shape the modern European club and festival sound.\n\n2️⃣ Dubfire & Oliver Huntemann – \"Amor (Devoción Mix)\" (from *Elements Series V: Amor*)\n• Label: Senso Sounds | Released: June 17, 2022\n• About the producers: Techno heavyweights Dubfire (Ali Shirazinia) and Oliver Huntemann deliver dark, punchy, and tightly engineered tension—renowned for surgical sound design and relentless floor energy.\n\nTurn up the volume, drop a comment if this transition hits for you, and let me know what pairing you want to hear next! Massive thank you to everyone tuning in, liking, and supporting the channel—your energy keeps these mixes going. 🙌🔊\n\n#DJMix #DJTransition #Techno #MinimalTechno #PaulKalkbrenner #Dubfire #OliverHuntemann #BPitchControl #SensoSounds #YouTubeShorts",
-      "containsSyntheticMedia": false,
-      "publishedAt": "2026-12-07T13:58:52Z",
-      "url": "https://www.youtube.com/watch?v=6PgVzYHWmq0",
-      "duration": "PT1M1S",
-      "embeddable": true,
-      "searchQueries": [
-        "\"Bpitch Control\" new release"
-      ],
-      "metricsHistory": [
-        {
-          "measuredAt": "2026-12-14T10:54:30.597151+00:00",
-          "views": 1355,
-          "likes": 27,
-          "comments": 4
-        },
-        {
-          "measuredAt": "2026-12-14T13:55:37.975022+00:00",
-          "views": 1355,
-          "likes": 27,
-          "comments": 4
         }
       ],
       "releaseDateVerified": false,
@@ -12156,6 +13963,12 @@
           "views": 146294,
           "likes": 3056,
           "comments": 104
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 146479,
+          "likes": 3058,
+          "comments": 104
         }
       ],
       "releaseDateVerified": false,
@@ -12203,6 +14016,12 @@
           "measuredAt": "2026-12-14T13:55:37.975022+00:00",
           "views": 619084,
           "likes": 9822,
+          "comments": 188
+        },
+        {
+          "measuredAt": "2026-12-14T16:40:00.130033+00:00",
+          "views": 620083,
+          "likes": 9846,
           "comments": 188
         }
       ],
