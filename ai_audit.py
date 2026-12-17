@@ -67,7 +67,8 @@ for x in rows:
     elif re.search(r'\b(?:dj\s*set|live\s*set|mega\s*mix|megamix|continuous mix|non[- ]?stop mix|dj mix|full set|live mix|festival set|radio show|podcast|mix session|mix compilation|\d+\s*(?:hour|hr|h|min|minute)s?\s+(?:dj\s+)?mix)\b', str(s.get('title',x.get('title',''))), re.I):
         continue
     elif vid in labels and (not v or labels[vid] != 'clear'):
-        continue
+        # A failed lookup is not evidence of AI or deletion.
+        keep.append(x)
     elif not v:
         keep.append(x)
     elif v.get('status',{}).get('privacyStatus') != 'public':
