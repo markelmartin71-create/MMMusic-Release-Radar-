@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "group": "electronic",
+    "artist": "Boris Brejcha",
+    "title": "Finer Things",
+    "date": "2026-12-18",
+    "url": "https://open.spotify.com/album/2upQgDg0owaqePBmqjHCOj",
+    "album_id": "2upQgDg0owaqePBmqjHCOj",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ea16e343df1676006357c28e",
+    "review_required": true,
+    "artist_ids": [
+      "6caPJFLv1wesmM7gwK1ACy"
+    ],
+    "tracks": [
+      {
+        "id": "2AKQhaGbtCfIz7HgzchRNY",
+        "title": "Finer Things",
+        "artist": "Boris Brejcha, bankr",
+        "url": "https://open.spotify.com/track/2AKQhaGbtCfIz7HgzchRNY",
+        "duration_ms": 172800
+      }
+    ]
+  },
+  {
+    "group": "hiphop",
+    "artist": "Headie One",
+    "title": "Make Money",
+    "date": "2026-12-18",
+    "url": "https://open.spotify.com/album/3lOnQyTOw49lzccJmFDUA9",
+    "album_id": "3lOnQyTOw49lzccJmFDUA9",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b8ec9f300cad1bf1e464f18a",
+    "review_required": true,
+    "artist_ids": [
+      "6UCQYrcJ6wab6gnQ89OJFh"
+    ],
+    "tracks": [
+      {
+        "id": "7b3n5N8uzxRyEafzVCBoXk",
+        "title": "Make Money",
+        "artist": "Headie One, Mavo",
+        "url": "https://open.spotify.com/track/7b3n5N8uzxRyEafzVCBoXk",
+        "duration_ms": 191359
+      }
+    ]
+  },
+  {
+    "group": "hiphop",
+    "artist": "Dave",
+    "title": "Meet Me After Midnight",
+    "date": "2026-12-18",
+    "url": "https://open.spotify.com/album/5hSeyFqS9fbpjsIl7UumAE",
+    "album_id": "5hSeyFqS9fbpjsIl7UumAE",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c4621413aba59454ee819c56",
+    "review_required": true,
+    "artist_ids": [
+      "3XpYR7W9fhHze6xIZyrsB4"
+    ],
+    "tracks": [
+      {
+        "id": "4iyncAsmQk9p3WVv7XApqM",
+        "title": "Meet Me After Midnight",
+        "artist": "DAVE",
+        "url": "https://open.spotify.com/track/4iyncAsmQk9p3WVv7XApqM",
+        "duration_ms": 146680
+      }
+    ]
+  }
+]
