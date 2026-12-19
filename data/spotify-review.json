@@ -42,27 +42,5 @@
         "duration_ms": 191359
       }
     ]
-  },
-  {
-    "group": "hiphop",
-    "artist": "Dave",
-    "title": "Meet Me After Midnight",
-    "date": "2026-12-18",
-    "url": "https://open.spotify.com/album/5hSeyFqS9fbpjsIl7UumAE",
-    "album_id": "5hSeyFqS9fbpjsIl7UumAE",
-    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c4621413aba59454ee819c56",
-    "review_required": true,
-    "artist_ids": [
-      "3XpYR7W9fhHze6xIZyrsB4"
-    ],
-    "tracks": [
-      {
-        "id": "4iyncAsmQk9p3WVv7XApqM",
-        "title": "Meet Me After Midnight",
-        "artist": "DAVE",
-        "url": "https://open.spotify.com/track/4iyncAsmQk9p3WVv7XApqM",
-        "duration_ms": 146680
-      }
-    ]
   }
 ]

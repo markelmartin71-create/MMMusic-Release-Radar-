@@ -423,5 +423,18 @@
     "thumbnail": "https://i.scdn.co/image/ab67616d0000b27382ee63a63e44b627bc0b88db",
     "genre": "Techno",
     "categories": []
+  },
+  {
+    "id": "2AKQhaGbtCfIz7HgzchRNY",
+    "title": "Finer Things",
+    "artist": "Boris Brejcha, bankr",
+    "url": "https://open.spotify.com/track/2AKQhaGbtCfIz7HgzchRNY",
+    "duration_ms": 172800,
+    "group": "electronic",
+    "verified": true,
+    "published": "2026-12-18",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ea16e343df1676006357c28e",
+    "genre": "Techno",
+    "categories": []
   }
 ]
