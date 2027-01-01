@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "group": "electronic",
+    "artist": "Carl Cox",
+    "title": "Snakes",
+    "date": "2027-01-01",
+    "url": "https://open.spotify.com/album/3KReS2s2N8xit3Ks7u4hfq",
+    "album_id": "3KReS2s2N8xit3Ks7u4hfq",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b2733902a41fd5296a5ef1116667",
+    "review_required": true,
+    "artist_ids": [
+      "6LnftpH4LWfg6QChPT8ekH"
+    ],
+    "tracks": [
+      {
+        "id": "7dF0meG70LLUiMZccJ1V00",
+        "title": "Snakes",
+        "artist": "Carl Cox",
+        "url": "https://open.spotify.com/track/7dF0meG70LLUiMZccJ1V00",
+        "duration_ms": 236095
+      }
+    ]
+  },
+  {
+    "group": "hiphop",
+    "artist": "Dave",
+    "title": "Play with fire",
+    "date": "2027-01-01",
+    "url": "https://open.spotify.com/album/25YPv9OKxGaKaz3pXr2Ar5",
+    "album_id": "25YPv9OKxGaKaz3pXr2Ar5",
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b27330d459c2fc135cb6a3586760",
+    "review_required": true,
+    "artist_ids": [
+      "3XpYR7W9fhHze6xIZyrsB4"
+    ],
+    "tracks": [
+      {
+        "id": "4IyC5zLgl0Gc7u8hWJBTjm",
+        "title": "Play with fire",
+        "artist": "DAVE",
+        "url": "https://open.spotify.com/track/4IyC5zLgl0Gc7u8hWJBTjm",
+        "duration_ms": 159880
+      }
+    ]
+  }
+]
